@@ -2205,6 +2205,81 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-apt-purge-0",
+    "type": "command",
+    "title": "apt-purge - Remove a package and its configuration files",
+    "content": "sudo apt purge {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-purge: Remove packages and their configuration files. Note: Does not remove user configurations stored in the home directory. (Remove a package and its configuration files)",
+    "tags": [
+      "linux",
+      "apt-purge",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-purge-1",
+    "type": "command",
+    "title": "apt-purge - Remove one or more packages and their configuration files",
+    "content": "sudo apt purge {{package1 package2 ...}}",
+    "group": "Linux Ops",
+    "description": "apt-purge: Remove packages and their configuration files. Note: Does not remove user configurations stored in the home directory. (Remove one or more packages and their configuration files)",
+    "tags": [
+      "linux",
+      "apt-purge",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-purge-2",
+    "type": "command",
+    "title": "apt-purge - Remove a package along with its configuration files and unused dependencies",
+    "content": "sudo apt purge --autoremove {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-purge: Remove packages and their configuration files. Note: Does not remove user configurations stored in the home directory. (Remove a package along with its configuration files and unused dependencies)",
+    "tags": [
+      "linux",
+      "apt-purge",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-purge-3",
+    "type": "command",
+    "title": "apt-purge - Simulate purging packages without making actual changes",
+    "content": "apt purge {{[-s|--simulate]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-purge: Remove packages and their configuration files. Note: Does not remove user configurations stored in the home directory. (Simulate purging packages without making actual changes)",
+    "tags": [
+      "linux",
+      "apt-purge",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-purge-4",
+    "type": "command",
+    "title": "apt-purge - Automatically answer yes to all prompts during package removal",
+    "content": "sudo apt purge {{[-y|--yes]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-purge: Remove packages and their configuration files. Note: Does not remove user configurations stored in the home directory. (Automatically answer yes to all prompts during package removal)",
+    "tags": [
+      "linux",
+      "apt-purge",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-uname26-0",
     "type": "command",
     "title": "uname26 - View documentation for the original command",
@@ -5559,6 +5634,126 @@
     "tags": [
       "linux",
       "systemctl-stop",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-0",
+    "type": "command",
+    "title": "systemd-sysinstall - Start the interactive installer and choose the target disk when prompted",
+    "content": "sudo systemd-sysinstall",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Start the interactive installer and choose the target disk when prompted)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-1",
+    "type": "command",
+    "title": "systemd-sysinstall - Install to a specific disk",
+    "content": "sudo systemd-sysinstall {{/dev/sdX}}",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Install to a specific disk)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-2",
+    "type": "command",
+    "title": "systemd-sysinstall - Erase the target disk and install without asking for confirmation",
+    "content": "sudo systemd-sysinstall --erase yes --confirm no {{/dev/sdX}}",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Erase the target disk and install without asking for confirmation)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-3",
+    "type": "command",
+    "title": "systemd-sysinstall - Register the boot loader in the firmware boot menu",
+    "content": "sudo systemd-sysinstall --variables yes {{/dev/sdX}}",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Register the boot loader in the firmware boot menu)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-4",
+    "type": "command",
+    "title": "systemd-sysinstall - Install a specific unified kernel image (UKI) instead of the currently booted one",
+    "content": "sudo systemd-sysinstall --kernel {{path/to/kernel.efi}} {{/dev/sdX}}",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Install a specific unified kernel image (UKI) instead of the currently booted one)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-5",
+    "type": "command",
+    "title": "systemd-sysinstall - Pass the root user's SSH authorized keys to the installed system",
+    "content": "sudo systemd-sysinstall --load-credential ssh.authorized_keys.root:{{path/to/file}} {{/dev/sdX}}",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Pass the root user's SSH authorized keys to the installed system)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-6",
+    "type": "command",
+    "title": "systemd-sysinstall - Display help",
+    "content": "systemd-sysinstall {{[-h|--help]}}",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Display help)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-systemd-sysinstall-7",
+    "type": "command",
+    "title": "systemd-sysinstall - Display version",
+    "content": "systemd-sysinstall --version",
+    "group": "Linux Ops",
+    "description": "systemd-sysinstall: A simple operating system installer. Meant to run interactively when booting from installation media, but can also be started from a shell. (Display version)",
+    "tags": [
+      "linux",
+      "systemd-sysinstall",
       "tldr",
       "en"
     ],
@@ -10068,7 +10263,7 @@
     "id": "tldr-en-linux-ukify-3",
     "type": "command",
     "title": "ukify - Build a UKI including CPU microcode",
-    "content": "ukify build --linux {{path/to/vmlinuz}} --initrd {{path/to/initrd.img}} --microcode {{path/to/microcode.img}} --cmdline \"{{root=UUID=xxxx}}\"",
+    "content": "ukify build --linux {{path/to/vmlinuz}} --initrd {{path/to/initrd.img}} --cmdline \"{{root=UUID=xxxx}} --microcode {{path/to/microcode.img}}\"",
     "group": "Linux Ops",
     "description": "ukify: Build and sign Unified Kernel Images (UKIs). (Build a UKI including CPU microcode)",
     "tags": [
@@ -14919,6 +15114,21 @@
     "tags": [
       "linux",
       "flashrom",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-arma-3-0",
+    "type": "command",
+    "title": "arma-3 - Start the server",
+    "content": "./arma3server_x64",
+    "group": "Linux Ops",
+    "description": "arma-3: Start a headless Starbound server. Must be launched inside the server directory. (Start the server)",
+    "tags": [
+      "linux",
+      "arma-3",
       "tldr",
       "en"
     ],
@@ -28209,6 +28419,21 @@
     "tags": [
       "linux",
       "ark-survival-evolved",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-scp-secret-laboratory-0",
+    "type": "command",
+    "title": "scp-secret-laboratory - Start the server",
+    "content": "{{path/to}}/LocalAdmin",
+    "group": "Linux Ops",
+    "description": "scp-secret-laboratory: Start a headless SCP: Secret Laboratory server. (Start the server)",
+    "tags": [
+      "linux",
+      "scp-secret-laboratory",
       "tldr",
       "en"
     ],
@@ -42557,10 +42782,10 @@
   {
     "id": "tldr-en-linux-blkid-1",
     "type": "command",
-    "title": "blkid - List all partitions in a table, including current mountpoints",
+    "title": "blkid - List all partitions in a user friendly table, including current mountpoints",
     "content": "sudo blkid {{[-o|--output]}} list",
     "group": "Linux Ops",
-    "description": "blkid: List all recognized partitions and their Universally Unique Identifier (UUID). (List all partitions in a table, including current mountpoints)",
+    "description": "blkid: List all recognized partitions and their Universally Unique Identifier (UUID). (List all partitions in a user friendly table, including current mountpoints)",
     "tags": [
       "linux",
       "blkid",
@@ -42571,6 +42796,36 @@
   },
   {
     "id": "tldr-en-linux-blkid-2",
+    "type": "command",
+    "title": "blkid - Print only a specific tag",
+    "content": "sudo blkid {{[-s|--match-tag]}} {{UUID|TYPE|LABEL|...}}",
+    "group": "Linux Ops",
+    "description": "blkid: List all recognized partitions and their Universally Unique Identifier (UUID). (Print only a specific tag)",
+    "tags": [
+      "linux",
+      "blkid",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-blkid-3",
+    "type": "command",
+    "title": "blkid - List devices with a specific filesystem type",
+    "content": "sudo blkid {{[-t|--match-token]}} TYPE={{ext4}}",
+    "group": "Linux Ops",
+    "description": "blkid: List all recognized partitions and their Universally Unique Identifier (UUID). (List devices with a specific filesystem type)",
+    "tags": [
+      "linux",
+      "blkid",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-blkid-4",
     "type": "command",
     "title": "blkid - Get the UUID of the filesystem on a partition",
     "content": "sudo blkid {{[-s|--match-tag]}} UUID {{[-o|--output]}} value {{/dev/sdXY}}",
@@ -45090,6 +45345,81 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-grub-mkstandalone-0",
+    "type": "command",
+    "title": "grub-mkstandalone - Create a standalone GRUB image for a UEFI system, embedding a configuration file",
+    "content": "grub-mkstandalone {{[-O|--format]}} {{x86_64-efi}} {{[-o|--output]}} {{path/to/grub.efi}} \"boot/grub/grub.cfg={{path/to/grub.cfg}}\"",
+    "group": "Linux Ops",
+    "description": "grub-mkstandalone: Generate a standalone GRUB image containing all modules (and optionally files like grub.cfg) in a memory disk. (Create a standalone GRUB image for a UEFI system, embedding a configuration file)",
+    "tags": [
+      "linux",
+      "grub-mkstandalone",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkstandalone-1",
+    "type": "command",
+    "title": "grub-mkstandalone - Pre-load specific modules",
+    "content": "grub-mkstandalone {{[-O|--format]}} {{x86_64-efi}} --modules \"{{part_gpt ext2}}\" --output {{path/to/grub.efi}} \"boot/grub/grub.cfg={{path/to/grub.cfg}}\"",
+    "group": "Linux Ops",
+    "description": "grub-mkstandalone: Generate a standalone GRUB image containing all modules (and optionally files like grub.cfg) in a memory disk. (Pre-load specific modules)",
+    "tags": [
+      "linux",
+      "grub-mkstandalone",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkstandalone-2",
+    "type": "command",
+    "title": "grub-mkstandalone - Print verbose messages while creating the image",
+    "content": "grub-mkstandalone {{[-v|--verbose]}} {{[-O|--format]}} {{x86_64-efi}} {{[-o|--output]}} {{path/to/grub.efi}} \"boot/grub/grub.cfg={{path/to/grub.cfg}}\"",
+    "group": "Linux Ops",
+    "description": "grub-mkstandalone: Generate a standalone GRUB image containing all modules (and optionally files like grub.cfg) in a memory disk. (Print verbose messages while creating the image)",
+    "tags": [
+      "linux",
+      "grub-mkstandalone",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkstandalone-3",
+    "type": "command",
+    "title": "grub-mkstandalone - Display help",
+    "content": "grub-mkstandalone {{[-?|--help]}}",
+    "group": "Linux Ops",
+    "description": "grub-mkstandalone: Generate a standalone GRUB image containing all modules (and optionally files like grub.cfg) in a memory disk. (Display help)",
+    "tags": [
+      "linux",
+      "grub-mkstandalone",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkstandalone-4",
+    "type": "command",
+    "title": "grub-mkstandalone - Display version",
+    "content": "grub-mkstandalone {{[-V|--version]}}",
+    "group": "Linux Ops",
+    "description": "grub-mkstandalone: Generate a standalone GRUB image containing all modules (and optionally files like grub.cfg) in a memory disk. (Display version)",
+    "tags": [
+      "linux",
+      "grub-mkstandalone",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-pkgmk-0",
     "type": "command",
     "title": "pkgmk - Make and download a package",
@@ -45210,6 +45540,51 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-left-4-dead-2-0",
+    "type": "command",
+    "title": "left-4-dead-2 - Start the server with the Dead Center campaign",
+    "content": "{{path/to}}/srcds_run",
+    "group": "Linux Ops",
+    "description": "left-4-dead-2: Start a headless Left 4 Dead 2 server. (Start the server with the Dead Center campaign)",
+    "tags": [
+      "linux",
+      "left-4-dead-2",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-left-4-dead-2-1",
+    "type": "command",
+    "title": "left-4-dead-2 - Set which map to start the server with",
+    "content": "{{path/to}}/srcds_run +map {{c3m1_plankcountry|c5m1_waterfront|...}}",
+    "group": "Linux Ops",
+    "description": "left-4-dead-2: Start a headless Left 4 Dead 2 server. (Set which map to start the server with)",
+    "tags": [
+      "linux",
+      "left-4-dead-2",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-left-4-dead-2-2",
+    "type": "command",
+    "title": "left-4-dead-2 - Set the gamemode",
+    "content": "{{path/to}}/srcds_run +mp_gamemode {{coop|versus|survival|...}}",
+    "group": "Linux Ops",
+    "description": "left-4-dead-2: Start a headless Left 4 Dead 2 server. (Set the gamemode)",
+    "tags": [
+      "linux",
+      "left-4-dead-2",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-urpmi.removemedia-0",
     "type": "command",
     "title": "urpmi.removemedia - Remove a medium",
@@ -45249,6 +45624,66 @@
     "tags": [
       "linux",
       "urpmi.removemedia",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-prepend-0",
+    "type": "command",
+    "title": "ufw-prepend - Simulate prepending a rule without applying it",
+    "content": "sudo ufw --dry-run prepend {{rule}}",
+    "group": "Linux Ops",
+    "description": "ufw-prepend: Add a firewall rule to the top of the ruleset. Unlike `ufw insert`, this does not require an existing rule number. (Simulate prepending a rule without applying it)",
+    "tags": [
+      "linux",
+      "ufw-prepend",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-prepend-1",
+    "type": "command",
+    "title": "ufw-prepend - Deny all traffic from a source address, ahead of all existing rules",
+    "content": "sudo ufw prepend deny from {{source_address}}",
+    "group": "Linux Ops",
+    "description": "ufw-prepend: Add a firewall rule to the top of the ruleset. Unlike `ufw insert`, this does not require an existing rule number. (Deny all traffic from a source address, ahead of all existing rules)",
+    "tags": [
+      "linux",
+      "ufw-prepend",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-prepend-2",
+    "type": "command",
+    "title": "ufw-prepend - Deny all traffic from a subnet, ahead of all existing rules",
+    "content": "sudo ufw prepend deny from {{192.168.0.0/24}}",
+    "group": "Linux Ops",
+    "description": "ufw-prepend: Add a firewall rule to the top of the ruleset. Unlike `ufw insert`, this does not require an existing rule number. (Deny all traffic from a subnet, ahead of all existing rules)",
+    "tags": [
+      "linux",
+      "ufw-prepend",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-prepend-3",
+    "type": "command",
+    "title": "ufw-prepend - Reject traffic from a source address to a specific port",
+    "content": "sudo ufw prepend reject from {{source_address}} to any port {{port}}",
+    "group": "Linux Ops",
+    "description": "ufw-prepend: Add a firewall rule to the top of the ruleset. Unlike `ufw insert`, this does not require an existing rule number. (Reject traffic from a source address to a specific port)",
+    "tags": [
+      "linux",
+      "ufw-prepend",
       "tldr",
       "en"
     ],
@@ -46809,6 +47244,66 @@
     "tags": [
       "linux",
       "ntpq",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-show-0",
+    "type": "command",
+    "title": "apt-show - Show detailed information about a package",
+    "content": "apt show {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-show: Show detailed information about packages. (Show detailed information about a package)",
+    "tags": [
+      "linux",
+      "apt-show",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-show-1",
+    "type": "command",
+    "title": "apt-show - Show detailed information about multiple packages",
+    "content": "apt show {{package1 package2 ...}}",
+    "group": "Linux Ops",
+    "description": "apt-show: Show detailed information about packages. (Show detailed information about multiple packages)",
+    "tags": [
+      "linux",
+      "apt-show",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-show-2",
+    "type": "command",
+    "title": "apt-show - Show detailed information about a specific version of a package",
+    "content": "apt show {{package}}={{version}}",
+    "group": "Linux Ops",
+    "description": "apt-show: Show detailed information about packages. (Show detailed information about a specific version of a package)",
+    "tags": [
+      "linux",
+      "apt-show",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-show-3",
+    "type": "command",
+    "title": "apt-show - Show information about all available versions of a package",
+    "content": "apt show {{[-a|--all-versions]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-show: Show detailed information about packages. (Show information about all available versions of a package)",
+    "tags": [
+      "linux",
+      "apt-show",
       "tldr",
       "en"
     ],
@@ -52065,6 +52560,66 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-waydroid-shell-0",
+    "type": "command",
+    "title": "waydroid-shell - Start an interactive shell in the container",
+    "content": "sudo waydroid shell",
+    "group": "Linux Ops",
+    "description": "waydroid-shell: Run Android shell commands in Waydroid. (Start an interactive shell in the container)",
+    "tags": [
+      "linux",
+      "waydroid-shell",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-waydroid-shell-1",
+    "type": "command",
+    "title": "waydroid-shell - Run a command in the container",
+    "content": "sudo waydroid shell -- {{command}}",
+    "group": "Linux Ops",
+    "description": "waydroid-shell: Run Android shell commands in Waydroid. (Run a command in the container)",
+    "tags": [
+      "linux",
+      "waydroid-shell",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-waydroid-shell-2",
+    "type": "command",
+    "title": "waydroid-shell - Start a shell as a specific user ID",
+    "content": "sudo waydroid shell {{[-u|--uid]}} {{user_id}}",
+    "group": "Linux Ops",
+    "description": "waydroid-shell: Run Android shell commands in Waydroid. (Start a shell as a specific user ID)",
+    "tags": [
+      "linux",
+      "waydroid-shell",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-waydroid-shell-3",
+    "type": "command",
+    "title": "waydroid-shell - List documented Android shell commands",
+    "content": "tldr {{[-p|--platform]}} android {{[-l|--list]}}",
+    "group": "Linux Ops",
+    "description": "waydroid-shell: Run Android shell commands in Waydroid. (List documented Android shell commands)",
+    "tags": [
+      "linux",
+      "waydroid-shell",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-a2query-0",
     "type": "command",
     "title": "a2query - List enabled Apache modules",
@@ -54984,6 +55539,66 @@
     "tags": [
       "linux",
       "tcpick",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-reinstall-0",
+    "type": "command",
+    "title": "apt-reinstall - Reinstall one or more packages",
+    "content": "sudo apt reinstall {{package1 package2 ...}}",
+    "group": "Linux Ops",
+    "description": "apt-reinstall: Reinstall packages for Debian-based distributions. (Reinstall one or more packages)",
+    "tags": [
+      "linux",
+      "apt-reinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-reinstall-1",
+    "type": "command",
+    "title": "apt-reinstall - Simulate reinstalling packages without making actual changes",
+    "content": "apt reinstall {{[-s|--simulate]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-reinstall: Reinstall packages for Debian-based distributions. (Simulate reinstalling packages without making actual changes)",
+    "tags": [
+      "linux",
+      "apt-reinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-reinstall-2",
+    "type": "command",
+    "title": "apt-reinstall - Automatically answer yes to all prompts during reinstallation",
+    "content": "sudo apt reinstall {{[-y|--yes]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-reinstall: Reinstall packages for Debian-based distributions. (Automatically answer yes to all prompts during reinstallation)",
+    "tags": [
+      "linux",
+      "apt-reinstall",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-reinstall-3",
+    "type": "command",
+    "title": "apt-reinstall - Download package files without installing them",
+    "content": "sudo apt reinstall {{[-d|--download-only]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-reinstall: Reinstall packages for Debian-based distributions. (Download package files without installing them)",
+    "tags": [
+      "linux",
+      "apt-reinstall",
       "tldr",
       "en"
     ],
@@ -58398,7 +59013,7 @@
     "id": "tldr-en-linux-xrandr-0",
     "type": "command",
     "title": "xrandr - Display the current state of the system (known screens, resolutions, ...)",
-    "content": "xrandr {{[-q|--query]}}",
+    "content": "xrandr",
     "group": "Linux Ops",
     "description": "xrandr: Set the size, orientation and/or reflection of the outputs for a screen. (Display the current state of the system (known screens, resolutions, ...))",
     "tags": [
@@ -62100,6 +62715,96 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-flatpak-remotes-0",
+    "type": "command",
+    "title": "flatpak-remotes - List configured remotes for both user and system installations",
+    "content": "flatpak remotes",
+    "group": "Linux Ops",
+    "description": "flatpak-remotes: List remote repositories configured for Flatpak. (List configured remotes for both user and system installations)",
+    "tags": [
+      "linux",
+      "flatpak-remotes",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remotes-1",
+    "type": "command",
+    "title": "flatpak-remotes - List remotes with all their details",
+    "content": "flatpak remotes {{[-d|--show-details]}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remotes: List remote repositories configured for Flatpak. (List remotes with all their details)",
+    "tags": [
+      "linux",
+      "flatpak-remotes",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remotes-2",
+    "type": "command",
+    "title": "flatpak-remotes - List remotes including disabled ones",
+    "content": "flatpak remotes --show-disabled",
+    "group": "Linux Ops",
+    "description": "flatpak-remotes: List remote repositories configured for Flatpak. (List remotes including disabled ones)",
+    "tags": [
+      "linux",
+      "flatpak-remotes",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remotes-3",
+    "type": "command",
+    "title": "flatpak-remotes - List remotes of the current user installation only",
+    "content": "flatpak remotes {{[-u|--user]}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remotes: List remote repositories configured for Flatpak. (List remotes of the current user installation only)",
+    "tags": [
+      "linux",
+      "flatpak-remotes",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remotes-4",
+    "type": "command",
+    "title": "flatpak-remotes - Show specific columns of information",
+    "content": "flatpak remotes --columns {{name,url,priority,...}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remotes: List remote repositories configured for Flatpak. (Show specific columns of information)",
+    "tags": [
+      "linux",
+      "flatpak-remotes",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remotes-5",
+    "type": "command",
+    "title": "flatpak-remotes - List the available columns",
+    "content": "flatpak remotes --columns help",
+    "group": "Linux Ops",
+    "description": "flatpak-remotes: List remote repositories configured for Flatpak. (List the available columns)",
+    "tags": [
+      "linux",
+      "flatpak-remotes",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-xxhsum-0",
     "type": "command",
     "title": "xxhsum - Calculate the checksum for a file using a specific algorithm",
@@ -65145,6 +65850,111 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-flatpak-remote-ls-0",
+    "type": "command",
+    "title": "flatpak-remote-ls - List all applications and runtimes available in all remotes",
+    "content": "flatpak remote-ls",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-ls: List the applications and runtimes available in a remote repository. (List all applications and runtimes available in all remotes)",
+    "tags": [
+      "linux",
+      "flatpak-remote-ls",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-ls-1",
+    "type": "command",
+    "title": "flatpak-remote-ls - List all applications and runtimes available in a specific remote",
+    "content": "flatpak remote-ls {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-ls: List the applications and runtimes available in a remote repository. (List all applications and runtimes available in a specific remote)",
+    "tags": [
+      "linux",
+      "flatpak-remote-ls",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-ls-2",
+    "type": "command",
+    "title": "flatpak-remote-ls - List only applications in a specific remote",
+    "content": "flatpak remote-ls --app {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-ls: List the applications and runtimes available in a remote repository. (List only applications in a specific remote)",
+    "tags": [
+      "linux",
+      "flatpak-remote-ls",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-ls-3",
+    "type": "command",
+    "title": "flatpak-remote-ls - List only runtimes in a specific remote",
+    "content": "flatpak remote-ls --runtime {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-ls: List the applications and runtimes available in a remote repository. (List only runtimes in a specific remote)",
+    "tags": [
+      "linux",
+      "flatpak-remote-ls",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-ls-4",
+    "type": "command",
+    "title": "flatpak-remote-ls - List only applications and runtimes that have updates available",
+    "content": "flatpak remote-ls --updates",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-ls: List the applications and runtimes available in a remote repository. (List only applications and runtimes that have updates available)",
+    "tags": [
+      "linux",
+      "flatpak-remote-ls",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-ls-5",
+    "type": "command",
+    "title": "flatpak-remote-ls - List everything, including locale and debug extensions",
+    "content": "flatpak remote-ls {{[-a|--all]}} {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-ls: List the applications and runtimes available in a remote repository. (List everything, including locale and debug extensions)",
+    "tags": [
+      "linux",
+      "flatpak-remote-ls",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-ls-6",
+    "type": "command",
+    "title": "flatpak-remote-ls - Show details such as architectures, branches, and commit IDs",
+    "content": "flatpak remote-ls {{[-d|--show-details]}} {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-ls: List the applications and runtimes available in a remote repository. (Show details such as architectures, branches, and commit IDs)",
+    "tags": [
+      "linux",
+      "flatpak-remote-ls",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-imv-0",
     "type": "command",
     "title": "imv - View multiple images",
@@ -65748,7 +66558,7 @@
     "id": "tldr-en-linux-pmap-3",
     "type": "command",
     "title": "pmap - Limit results to a memory address range specified by `low` and `high`",
-    "content": "pmap --range {{low}},{{high}}",
+    "content": "pmap --range {{low}},{{high}} {{process_id}}",
     "group": "Linux Ops",
     "description": "pmap: Report memory map of a process or processes. (Limit results to a memory address range specified by `low` and `high`)",
     "tags": [
@@ -65769,6 +66579,81 @@
     "tags": [
       "linux",
       "pmap",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-remove-0",
+    "type": "command",
+    "title": "apt-remove - Remove one or more packages",
+    "content": "sudo apt remove {{package1 package2 ...}}",
+    "group": "Linux Ops",
+    "description": "apt-remove: Remove packages for Debian-based distributions. (Remove one or more packages)",
+    "tags": [
+      "linux",
+      "apt-remove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-remove-1",
+    "type": "command",
+    "title": "apt-remove - Remove one or more packages and their configuration files",
+    "content": "sudo apt remove --purge {{package1 package2 ...}}",
+    "group": "Linux Ops",
+    "description": "apt-remove: Remove packages for Debian-based distributions. (Remove one or more packages and their configuration files)",
+    "tags": [
+      "linux",
+      "apt-remove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-remove-2",
+    "type": "command",
+    "title": "apt-remove - Remove packages and automatically remove unused dependencies",
+    "content": "sudo apt remove --autoremove {{package1 package2 ...}}",
+    "group": "Linux Ops",
+    "description": "apt-remove: Remove packages for Debian-based distributions. (Remove packages and automatically remove unused dependencies)",
+    "tags": [
+      "linux",
+      "apt-remove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-remove-3",
+    "type": "command",
+    "title": "apt-remove - Automatically answer yes to all prompts during package removal",
+    "content": "sudo apt remove {{[-y|--yes]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-remove: Remove packages for Debian-based distributions. (Automatically answer yes to all prompts during package removal)",
+    "tags": [
+      "linux",
+      "apt-remove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-remove-4",
+    "type": "command",
+    "title": "apt-remove - Simulate removing packages without making actual changes",
+    "content": "apt remove {{[-s|--simulate]}} {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-remove: Remove packages for Debian-based distributions. (Simulate removing packages without making actual changes)",
+    "tags": [
+      "linux",
+      "apt-remove",
       "tldr",
       "en"
     ],
@@ -79920,6 +80805,66 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-flatpak-remote-delete-0",
+    "type": "command",
+    "title": "flatpak-remote-delete - Remove a remote repository",
+    "content": "flatpak remote-delete {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-delete: Remove a remote repository from the Flatpak configuration. (Remove a remote repository)",
+    "tags": [
+      "linux",
+      "flatpak-remote-delete",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-delete-1",
+    "type": "command",
+    "title": "flatpak-remote-delete - Remove a remote repository from the per-user configuration",
+    "content": "flatpak remote-delete {{[-u|--user]}} {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-delete: Remove a remote repository from the Flatpak configuration. (Remove a remote repository from the per-user configuration)",
+    "tags": [
+      "linux",
+      "flatpak-remote-delete",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-delete-2",
+    "type": "command",
+    "title": "flatpak-remote-delete - Remove a remote repository from the default system-wide configuration",
+    "content": "flatpak remote-delete --system {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-delete: Remove a remote repository from the Flatpak configuration. (Remove a remote repository from the default system-wide configuration)",
+    "tags": [
+      "linux",
+      "flatpak-remote-delete",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-delete-3",
+    "type": "command",
+    "title": "flatpak-remote-delete - Force the removal of a remote repository currently in use",
+    "content": "flatpak remote-delete --force {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-delete: Remove a remote repository from the Flatpak configuration. (Force the removal of a remote repository currently in use)",
+    "tags": [
+      "linux",
+      "flatpak-remote-delete",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-pvremove-0",
     "type": "command",
     "title": "pvremove - Remove an LVM label from a physical volume",
@@ -84810,6 +85755,81 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-apt-clean-0",
+    "type": "command",
+    "title": "apt-clean - Remove all downloaded package files from the local cache",
+    "content": "sudo apt clean",
+    "group": "Linux Ops",
+    "description": "apt-clean: Clear the local repository of retrieved package files. (Remove all downloaded package files from the local cache)",
+    "tags": [
+      "linux",
+      "apt-clean",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-clean-1",
+    "type": "command",
+    "title": "apt-clean - Simulate clearing the package cache without deleting files",
+    "content": "apt clean {{[-s|--simulate]}}",
+    "group": "Linux Ops",
+    "description": "apt-clean: Clear the local repository of retrieved package files. (Simulate clearing the package cache without deleting files)",
+    "tags": [
+      "linux",
+      "apt-clean",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-clean-2",
+    "type": "command",
+    "title": "apt-clean - Clear package files quietly, producing output suitable for logging",
+    "content": "sudo apt clean {{[-q|--quiet]}}",
+    "group": "Linux Ops",
+    "description": "apt-clean: Clear the local repository of retrieved package files. (Clear package files quietly, producing output suitable for logging)",
+    "tags": [
+      "linux",
+      "apt-clean",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-clean-3",
+    "type": "command",
+    "title": "apt-clean - Clear package files using a custom configuration file",
+    "content": "sudo apt clean {{[-c|--config-file]}} {{path/to/apt.conf}}",
+    "group": "Linux Ops",
+    "description": "apt-clean: Clear the local repository of retrieved package files. (Clear package files using a custom configuration file)",
+    "tags": [
+      "linux",
+      "apt-clean",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-clean-4",
+    "type": "command",
+    "title": "apt-clean - Clear package files from a specific cache directory",
+    "content": "sudo apt clean -o {{Dir::Cache::Archives}}={{path/to/directory}}",
+    "group": "Linux Ops",
+    "description": "apt-clean: Clear the local repository of retrieved package files. (Clear package files from a specific cache directory)",
+    "tags": [
+      "linux",
+      "apt-clean",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-ipcs-0",
     "type": "command",
     "title": "ipcs - Show information about all active IPC facilities",
@@ -89073,7 +90093,7 @@
     "id": "tldr-en-linux-taskset-3",
     "type": "command",
     "title": "taskset - Start a new process with affinity for multiple non-sequential CPUs",
-    "content": "taskset {{[-c|--cpu-list]}} {{cpu_id_1,cpu_id_2,cpu_id_3,...}}",
+    "content": "taskset {{[-c|--cpu-list]}} {{cpu_id_1,cpu_id_2,cpu_id_3,...}} {{command}}",
     "group": "Linux Ops",
     "description": "taskset: Get or set a process' CPU affinity or start a new process with a defined CPU affinity. (Start a new process with affinity for multiple non-sequential CPUs)",
     "tags": [
@@ -89088,7 +90108,7 @@
     "id": "tldr-en-linux-taskset-4",
     "type": "command",
     "title": "taskset - Start a new process with affinity for CPUs 1 through 4",
-    "content": "taskset {{[-c|--cpu-list]}} {{cpu_id_1}}-{{cpu_id_4}}",
+    "content": "taskset {{[-c|--cpu-list]}} {{cpu_id_1}}-{{cpu_id_4}} {{command}}",
     "group": "Linux Ops",
     "description": "taskset: Get or set a process' CPU affinity or start a new process with a defined CPU affinity. (Start a new process with affinity for CPUs 1 through 4)",
     "tags": [
@@ -90504,6 +91524,81 @@
     "tags": [
       "linux",
       "timeshift",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-insert-0",
+    "type": "command",
+    "title": "ufw-insert - Simulate inserting a rule without applying it",
+    "content": "sudo ufw --dry-run insert {{number}} {{rule}}",
+    "group": "Linux Ops",
+    "description": "ufw-insert: Insert a firewall rule at a specific position in the ruleset. The position must be an existing rule number, as shown by `ufw status numbered`. (Simulate inserting a rule without applying it)",
+    "tags": [
+      "linux",
+      "ufw-insert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-insert-1",
+    "type": "command",
+    "title": "ufw-insert - Insert a rule denying traffic from a source address at the top of the ruleset",
+    "content": "sudo ufw insert 1 deny from {{source_address}}",
+    "group": "Linux Ops",
+    "description": "ufw-insert: Insert a firewall rule at a specific position in the ruleset. The position must be an existing rule number, as shown by `ufw status numbered`. (Insert a rule denying traffic from a source address at the top of the ruleset)",
+    "tags": [
+      "linux",
+      "ufw-insert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-insert-2",
+    "type": "command",
+    "title": "ufw-insert - Insert a rule allowing traffic for a protocol on a port at a specific position",
+    "content": "sudo ufw insert {{number}} allow {{port}}/{{protocol}}",
+    "group": "Linux Ops",
+    "description": "ufw-insert: Insert a firewall rule at a specific position in the ruleset. The position must be an existing rule number, as shown by `ufw status numbered`. (Insert a rule allowing traffic for a protocol on a port at a specific position)",
+    "tags": [
+      "linux",
+      "ufw-insert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-insert-3",
+    "type": "command",
+    "title": "ufw-insert - Insert a rule rejecting traffic from a subnet to a port",
+    "content": "sudo ufw insert {{number}} reject from {{192.168.0.0/24}} to any port {{port}}",
+    "group": "Linux Ops",
+    "description": "ufw-insert: Insert a firewall rule at a specific position in the ruleset. The position must be an existing rule number, as shown by `ufw status numbered`. (Insert a rule rejecting traffic from a subnet to a port)",
+    "tags": [
+      "linux",
+      "ufw-insert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-insert-4",
+    "type": "command",
+    "title": "ufw-insert - Insert a rate limiting rule at a specific position",
+    "content": "sudo ufw insert {{number}} limit {{22}}/{{tcp}}",
+    "group": "Linux Ops",
+    "description": "ufw-insert: Insert a firewall rule at a specific position in the ruleset. The position must be an existing rule number, as shown by `ufw status numbered`. (Insert a rate limiting rule at a specific position)",
+    "tags": [
+      "linux",
+      "ufw-insert",
       "tldr",
       "en"
     ],
@@ -93324,6 +94419,66 @@
     "tags": [
       "linux",
       "quickget",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-add-0",
+    "type": "command",
+    "title": "flatpak-remote-add - Add a remote repository",
+    "content": "flatpak remote-add {{remote_name}} {{remote_url}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-add: Add a remote repository to the Flatpak configuration. (Add a remote repository)",
+    "tags": [
+      "linux",
+      "flatpak-remote-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-add-1",
+    "type": "command",
+    "title": "flatpak-remote-add - Add a remote repository only if it does not exist yet",
+    "content": "flatpak remote-add --if-not-exists {{remote_name}} {{remote_url}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-add: Add a remote repository to the Flatpak configuration. (Add a remote repository only if it does not exist yet)",
+    "tags": [
+      "linux",
+      "flatpak-remote-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-add-2",
+    "type": "command",
+    "title": "flatpak-remote-add - Add a remote repository for the current user only",
+    "content": "flatpak remote-add {{[-u|--user]}} {{remote_name}} {{remote_url}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-add: Add a remote repository to the Flatpak configuration. (Add a remote repository for the current user only)",
+    "tags": [
+      "linux",
+      "flatpak-remote-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-add-3",
+    "type": "command",
+    "title": "flatpak-remote-add - Add a remote repository from a `.flatpakrepo` file or URL",
+    "content": "flatpak remote-add {{remote_name}} {{path/to/file.flatpakrepo|https://example.com/file.flatpakrepo}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-add: Add a remote repository to the Flatpak configuration. (Add a remote repository from a `.flatpakrepo` file or URL)",
+    "tags": [
+      "linux",
+      "flatpak-remote-add",
       "tldr",
       "en"
     ],
@@ -96579,6 +97734,66 @@
     "tags": [
       "linux",
       "xrdb",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-update-0",
+    "type": "command",
+    "title": "apt-update - Update the list of available packages and versions",
+    "content": "sudo apt update",
+    "group": "Linux Ops",
+    "description": "apt-update: Download package information from configured sources for Debian-based distributions. (Update the list of available packages and versions)",
+    "tags": [
+      "linux",
+      "apt-update",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-update-1",
+    "type": "command",
+    "title": "apt-update - Update package lists in quiet mode, suppressing progress output",
+    "content": "sudo apt update {{[-q|--quiet]}}",
+    "group": "Linux Ops",
+    "description": "apt-update: Download package information from configured sources for Debian-based distributions. (Update package lists in quiet mode, suppressing progress output)",
+    "tags": [
+      "linux",
+      "apt-update",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-update-2",
+    "type": "command",
+    "title": "apt-update - Update package lists using a specific configuration file",
+    "content": "sudo apt update {{[-c|--config-file]}} {{path/to/file.conf}}",
+    "group": "Linux Ops",
+    "description": "apt-update: Download package information from configured sources for Debian-based distributions. (Update package lists using a specific configuration file)",
+    "tags": [
+      "linux",
+      "apt-update",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-update-3",
+    "type": "command",
+    "title": "apt-update - Display the URIs of the package lists without downloading them",
+    "content": "apt update --print-uris",
+    "group": "Linux Ops",
+    "description": "apt-update: Download package information from configured sources for Debian-based distributions. (Display the URIs of the package lists without downloading them)",
+    "tags": [
+      "linux",
+      "apt-update",
       "tldr",
       "en"
     ],
@@ -102300,6 +103515,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-7-days-to-die-0",
+    "type": "command",
+    "title": "7-days-to-die - Start the server",
+    "content": "{{path/to}}/startserver.sh -configfile={{serverconfig.xml}}",
+    "group": "Linux Ops",
+    "description": "7-days-to-die: Start a headless 7 Days to Die server. (Start the server)",
+    "tags": [
+      "linux",
+      "7-days-to-die",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-qm-clone-0",
     "type": "command",
     "title": "qm-clone - Copy a virtual machine",
@@ -102783,7 +104013,7 @@
     "id": "tldr-en-linux-namei-0",
     "type": "command",
     "title": "namei - Resolve the pathnames specified as the argument parameters",
-    "content": "namei {{path/to/a}} {{path/to/b}} {{path/to/c}}",
+    "content": "namei {{path/to/a path/to/b ...}}",
     "group": "Linux Ops",
     "description": "namei: Follow a pathname (which can be a symbolic link) until a terminal point is found (a file/directory/char device etc.). This program is useful for finding \"too many levels of symbolic links\" problems. (Resolve the pathnames specified as the argument parameters)",
     "tags": [
@@ -102798,7 +104028,7 @@
     "id": "tldr-en-linux-namei-1",
     "type": "command",
     "title": "namei - Display the results in a long-listing format",
-    "content": "namei {{[-l|--long]}} {{path/to/a}} {{path/to/b}} {{path/to/c}}",
+    "content": "namei {{[-l|--long]}} {{path/to/a path/to/b ...}}",
     "group": "Linux Ops",
     "description": "namei: Follow a pathname (which can be a symbolic link) until a terminal point is found (a file/directory/char device etc.). This program is useful for finding \"too many levels of symbolic links\" problems. (Display the results in a long-listing format)",
     "tags": [
@@ -102813,7 +104043,7 @@
     "id": "tldr-en-linux-namei-2",
     "type": "command",
     "title": "namei - Show the mode bits of each file type in the style of `ls`",
-    "content": "namei {{[-m|--modes]}} {{path/to/a}} {{path/to/b}} {{path/to/c}}",
+    "content": "namei {{[-m|--modes]}} {{path/to/a path/to/b ...}}",
     "group": "Linux Ops",
     "description": "namei: Follow a pathname (which can be a symbolic link) until a terminal point is found (a file/directory/char device etc.). This program is useful for finding \"too many levels of symbolic links\" problems. (Show the mode bits of each file type in the style of `ls`)",
     "tags": [
@@ -102828,7 +104058,7 @@
     "id": "tldr-en-linux-namei-3",
     "type": "command",
     "title": "namei - Show owner and group name of each file",
-    "content": "namei {{[-o|--owners]}} {{path/to/a}} {{path/to/b}} {{path/to/c}}",
+    "content": "namei {{[-o|--owners]}} {{path/to/a path/to/b ...}}",
     "group": "Linux Ops",
     "description": "namei: Follow a pathname (which can be a symbolic link) until a terminal point is found (a file/directory/char device etc.). This program is useful for finding \"too many levels of symbolic links\" problems. (Show owner and group name of each file)",
     "tags": [
@@ -102843,7 +104073,7 @@
     "id": "tldr-en-linux-namei-4",
     "type": "command",
     "title": "namei - Don't follow symlinks while resolving",
-    "content": "namei {{[-n|--nosymlinks]}} {{path/to/a}} {{path/to/b}} {{path/to/c}}",
+    "content": "namei {{[-n|--nosymlinks]}} {{path/to/a path/to/b ...}}",
     "group": "Linux Ops",
     "description": "namei: Follow a pathname (which can be a symbolic link) until a terminal point is found (a file/directory/char device etc.). This program is useful for finding \"too many levels of symbolic links\" problems. (Don't follow symlinks while resolving)",
     "tags": [
@@ -106014,6 +107244,111 @@
     "tags": [
       "linux",
       "physlock",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkimage-0",
+    "type": "command",
+    "title": "grub-mkimage - Create a GRUB image for a UEFI system, including specific modules",
+    "content": "grub-mkimage {{[-O|--format]}} {{x86_64-efi}} {{[-p|--prefix]}} {{/boot/grub}} {{[-o|--output]}} {{path/to/grub.efi}} {{part_gpt ext2}}",
+    "group": "Linux Ops",
+    "description": "grub-mkimage: Make a bootable GRUB image. (Create a GRUB image for a UEFI system, including specific modules)",
+    "tags": [
+      "linux",
+      "grub-mkimage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkimage-1",
+    "type": "command",
+    "title": "grub-mkimage - Create a core image for a BIOS system, including the specified modules",
+    "content": "grub-mkimage {{[-O|--format]}} {{i386-pc}} {{[-p|--prefix]}} {{/boot/grub}} {{[-o|--output]}} {{path/to/core.img}} {{biosdisk part_msdos ext2}}",
+    "group": "Linux Ops",
+    "description": "grub-mkimage: Make a bootable GRUB image. (Create a core image for a BIOS system, including the specified modules)",
+    "tags": [
+      "linux",
+      "grub-mkimage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkimage-2",
+    "type": "command",
+    "title": "grub-mkimage - Embed a configuration file in the image",
+    "content": "grub-mkimage {{[-O|--format]}} {{x86_64-efi}} {{[-p|--prefix]}} {{/boot/grub}} {{[-c|--config]}} {{path/to/embedded.cfg}} {{[-o|--output]}} {{path/to/grub.efi}} {{part_gpt ext2}}",
+    "group": "Linux Ops",
+    "description": "grub-mkimage: Make a bootable GRUB image. (Embed a configuration file in the image)",
+    "tags": [
+      "linux",
+      "grub-mkimage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkimage-3",
+    "type": "command",
+    "title": "grub-mkimage - Use GRUB images and modules from a specific directory",
+    "content": "grub-mkimage {{[-d|--directory]}} {{/usr/lib/grub/x86_64-efi}} {{[-O|--format]}} {{x86_64-efi}} {{[-p|--prefix]}} {{/boot/grub}} {{[-o|--output]}} {{path/to/grub.efi}} {{part_gpt ext2}}",
+    "group": "Linux Ops",
+    "description": "grub-mkimage: Make a bootable GRUB image. (Use GRUB images and modules from a specific directory)",
+    "tags": [
+      "linux",
+      "grub-mkimage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkimage-4",
+    "type": "command",
+    "title": "grub-mkimage - Print verbose messages while creating the image",
+    "content": "grub-mkimage {{[-v|--verbose]}} {{[-O|--format]}} {{x86_64-efi}} {{[-p|--prefix]}} {{/boot/grub}} {{[-o|--output]}} {{path/to/grub.efi}} {{part_gpt ext2}}",
+    "group": "Linux Ops",
+    "description": "grub-mkimage: Make a bootable GRUB image. (Print verbose messages while creating the image)",
+    "tags": [
+      "linux",
+      "grub-mkimage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkimage-5",
+    "type": "command",
+    "title": "grub-mkimage - Display help",
+    "content": "grub-mkimage {{[-?|--help]}}",
+    "group": "Linux Ops",
+    "description": "grub-mkimage: Make a bootable GRUB image. (Display help)",
+    "tags": [
+      "linux",
+      "grub-mkimage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-grub-mkimage-6",
+    "type": "command",
+    "title": "grub-mkimage - Display version",
+    "content": "grub-mkimage {{[-V|--version]}}",
+    "group": "Linux Ops",
+    "description": "grub-mkimage: Make a bootable GRUB image. (Display version)",
+    "tags": [
+      "linux",
+      "grub-mkimage",
       "tldr",
       "en"
     ],
@@ -109473,7 +110808,7 @@
     "id": "tldr-en-linux-depmod-0",
     "type": "command",
     "title": "depmod - Generate dependency and map files for the current kernel",
-    "content": "depmod",
+    "content": "sudo depmod",
     "group": "Linux Ops",
     "description": "depmod: Generate `modules.dep` and map files for Linux kernel modules. (Generate dependency and map files for the current kernel)",
     "tags": [
@@ -109488,7 +110823,7 @@
     "id": "tldr-en-linux-depmod-1",
     "type": "command",
     "title": "depmod - Generate dependency and map files in a specified directory",
-    "content": "depmod {{[-o|--outdir]}} {{path/to/directory}}",
+    "content": "sudo depmod {{[-o|--outdir]}} {{path/to/directory}}",
     "group": "Linux Ops",
     "description": "depmod: Generate `modules.dep` and map files for Linux kernel modules. (Generate dependency and map files in a specified directory)",
     "tags": [
@@ -109503,7 +110838,7 @@
     "id": "tldr-en-linux-depmod-2",
     "type": "command",
     "title": "depmod - Generate dependency and map files for a specific kernel version",
-    "content": "depmod {{kernel_version}}",
+    "content": "sudo depmod {{kernel_version}}",
     "group": "Linux Ops",
     "description": "depmod: Generate `modules.dep` and map files for Linux kernel modules. (Generate dependency and map files for a specific kernel version)",
     "tags": [
@@ -109518,7 +110853,7 @@
     "id": "tldr-en-linux-depmod-3",
     "type": "command",
     "title": "depmod - Examine a specific module instead of all modules",
-    "content": "depmod {{kernel_version}} /{{path/to/module.ko}}",
+    "content": "sudo depmod {{kernel_version}} /{{path/to/module.ko}}",
     "group": "Linux Ops",
     "description": "depmod: Generate `modules.dep` and map files for Linux kernel modules. (Examine a specific module instead of all modules)",
     "tags": [
@@ -109533,7 +110868,7 @@
     "id": "tldr-en-linux-depmod-4",
     "type": "command",
     "title": "depmod - Use an alternative root filesystem directory",
-    "content": "depmod {{[-b|--basedir]}} {{path/to/root_directory}}",
+    "content": "sudo depmod {{[-b|--basedir]}} {{path/to/root_directory}}",
     "group": "Linux Ops",
     "description": "depmod: Generate `modules.dep` and map files for Linux kernel modules. (Use an alternative root filesystem directory)",
     "tags": [
@@ -112770,6 +114105,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-counter-strike-1.6-0",
+    "type": "command",
+    "title": "counter-strike-1.6 - Start the server",
+    "content": "{{path/to}}/hlds_run -game cstrike +map {{de_dust2}}",
+    "group": "Linux Ops",
+    "description": "counter-strike-1.6: Start a headless Counter Strike 1.6 server. (Start the server)",
+    "tags": [
+      "linux",
+      "counter-strike-1.6",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-debootstrap-0",
     "type": "command",
     "title": "debootstrap - Create a Debian stable release system inside the `debian-root` directory",
@@ -113313,7 +114663,7 @@
     "id": "tldr-en-linux-xfs_admin-0",
     "type": "command",
     "title": "xfs_admin - Display the filesystem label",
-    "content": "sudo xfs_admin {{[-l|--list]}} {{/dev/sdX}}",
+    "content": "sudo xfs_admin -l {{/dev/sdX}}",
     "group": "Linux Ops",
     "description": "xfs_admin: Tune an XFS filesystem. (Display the filesystem label)",
     "tags": [
@@ -113328,7 +114678,7 @@
     "id": "tldr-en-linux-xfs_admin-1",
     "type": "command",
     "title": "xfs_admin - Set the filesystem label",
-    "content": "sudo xfs_admin {{[-L|--Label]}} \"{{label}}\" {{/dev/sdX}}",
+    "content": "sudo xfs_admin -L \"{{label}}\" {{/dev/sdX}}",
     "group": "Linux Ops",
     "description": "xfs_admin: Tune an XFS filesystem. (Set the filesystem label)",
     "tags": [
@@ -113343,7 +114693,7 @@
     "id": "tldr-en-linux-xfs_admin-2",
     "type": "command",
     "title": "xfs_admin - Display the filesystem UUID",
-    "content": "sudo xfs_admin {{[-u|--uuid]}} {{/dev/sdX}}",
+    "content": "sudo xfs_admin -u {{/dev/sdX}}",
     "group": "Linux Ops",
     "description": "xfs_admin: Tune an XFS filesystem. (Display the filesystem UUID)",
     "tags": [
@@ -113358,7 +114708,7 @@
     "id": "tldr-en-linux-xfs_admin-3",
     "type": "command",
     "title": "xfs_admin - Set the filesystem UUID (use with caution)",
-    "content": "sudo xfs_admin {{[-U|--UUID]}} {{uuid}} {{/dev/sdX}}",
+    "content": "sudo xfs_admin -U {{uuid}} {{/dev/sdX}}",
     "group": "Linux Ops",
     "description": "xfs_admin: Tune an XFS filesystem. (Set the filesystem UUID (use with caution))",
     "tags": [
@@ -113373,7 +114723,7 @@
     "id": "tldr-en-linux-xfs_admin-4",
     "type": "command",
     "title": "xfs_admin - Generate a new UUID for the filesystem",
-    "content": "sudo xfs_admin {{[-U|--UUID]}} generate {{/dev/sdX}}",
+    "content": "sudo xfs_admin -U generate {{/dev/sdX}}",
     "group": "Linux Ops",
     "description": "xfs_admin: Tune an XFS filesystem. (Generate a new UUID for the filesystem)",
     "tags": [
@@ -122820,6 +124170,66 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-flatpak-remote-modify-0",
+    "type": "command",
+    "title": "flatpak-remote-modify - Change the URL of a remote repository",
+    "content": "flatpak remote-modify --url {{remote_url}} {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-modify: Modify the options of an existing remote repository. (Change the URL of a remote repository)",
+    "tags": [
+      "linux",
+      "flatpak-remote-modify",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-modify-1",
+    "type": "command",
+    "title": "flatpak-remote-modify - Disable a remote repository",
+    "content": "flatpak remote-modify --disable {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-modify: Modify the options of an existing remote repository. (Disable a remote repository)",
+    "tags": [
+      "linux",
+      "flatpak-remote-modify",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-modify-2",
+    "type": "command",
+    "title": "flatpak-remote-modify - Enable a remote repository",
+    "content": "flatpak remote-modify --enable {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-modify: Modify the options of an existing remote repository. (Enable a remote repository)",
+    "tags": [
+      "linux",
+      "flatpak-remote-modify",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-remote-modify-3",
+    "type": "command",
+    "title": "flatpak-remote-modify - Disable a remote repository in the per-user configuration",
+    "content": "flatpak remote-modify {{[-u|--user]}} --disable {{remote_name}}",
+    "group": "Linux Ops",
+    "description": "flatpak-remote-modify: Modify the options of an existing remote repository. (Disable a remote repository in the per-user configuration)",
+    "tags": [
+      "linux",
+      "flatpak-remote-modify",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-sysdig-0",
     "type": "command",
     "title": "sysdig - Capture all the events from the live system and print them to screen",
@@ -128220,6 +129630,51 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-killing-floor-0",
+    "type": "command",
+    "title": "killing-floor - Start the server",
+    "content": "{{path/to}}/ucc-bin server {{KF-bioticslab.rom}}",
+    "group": "Linux Ops",
+    "description": "killing-floor: Start a headless Killing Floor server. (Start the server)",
+    "tags": [
+      "linux",
+      "killing-floor",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-killing-floor-1",
+    "type": "command",
+    "title": "killing-floor - Set the maximum player count",
+    "content": "{{path/to}}/ucc-bin server {{KF-bioticslab.rom}}?MaxPlayers={{6}}",
+    "group": "Linux Ops",
+    "description": "killing-floor: Start a headless Killing Floor server. (Set the maximum player count)",
+    "tags": [
+      "linux",
+      "killing-floor",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-killing-floor-2",
+    "type": "command",
+    "title": "killing-floor - Enable VAC protection",
+    "content": "{{path/to}}/ucc-bin server {{KF-bioticslab.rom}}?VACSecured=true",
+    "group": "Linux Ops",
+    "description": "killing-floor: Start a headless Killing Floor server. (Enable VAC protection)",
+    "tags": [
+      "linux",
+      "killing-floor",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-yaourt-0",
     "type": "command",
     "title": "yaourt - Synchronize and update all packages (including AUR)",
@@ -129660,6 +131115,81 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-apt-autoremove-0",
+    "type": "command",
+    "title": "apt-autoremove - Remove all packages that were automatically installed and are no longer needed",
+    "content": "sudo apt autoremove",
+    "group": "Linux Ops",
+    "description": "apt-autoremove: Remove packages that were automatically installed to satisfy dependencies and are no longer needed. (Remove all packages that were automatically installed and are no longer needed)",
+    "tags": [
+      "linux",
+      "apt-autoremove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-autoremove-1",
+    "type": "command",
+    "title": "apt-autoremove - Remove unused packages and their configuration files (keeps user configs in `/home`)",
+    "content": "sudo apt autoremove --purge",
+    "group": "Linux Ops",
+    "description": "apt-autoremove: Remove packages that were automatically installed to satisfy dependencies and are no longer needed. (Remove unused packages and their configuration files (keeps user configs in `/home`))",
+    "tags": [
+      "linux",
+      "apt-autoremove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-autoremove-2",
+    "type": "command",
+    "title": "apt-autoremove - Remove a specific package and its unused dependencies",
+    "content": "sudo apt autoremove {{package}}",
+    "group": "Linux Ops",
+    "description": "apt-autoremove: Remove packages that were automatically installed to satisfy dependencies and are no longer needed. (Remove a specific package and its unused dependencies)",
+    "tags": [
+      "linux",
+      "apt-autoremove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-autoremove-3",
+    "type": "command",
+    "title": "apt-autoremove - Simulate removing packages without making actual changes",
+    "content": "apt autoremove {{[-s|--simulate]}}",
+    "group": "Linux Ops",
+    "description": "apt-autoremove: Remove packages that were automatically installed to satisfy dependencies and are no longer needed. (Simulate removing packages without making actual changes)",
+    "tags": [
+      "linux",
+      "apt-autoremove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-apt-autoremove-4",
+    "type": "command",
+    "title": "apt-autoremove - Automatically answer yes to all prompts during package removal",
+    "content": "sudo apt autoremove {{[-y|--yes]}}",
+    "group": "Linux Ops",
+    "description": "apt-autoremove: Remove packages that were automatically installed to satisfy dependencies and are no longer needed. (Automatically answer yes to all prompts during package removal)",
+    "tags": [
+      "linux",
+      "apt-autoremove",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-virt-manager-0",
     "type": "command",
     "title": "virt-manager - Launch the GUI",
@@ -129864,6 +131394,111 @@
     "tags": [
       "linux",
       "dbus-daemon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-route-0",
+    "type": "command",
+    "title": "ufw-route - Allow routing traffic from one interface to another",
+    "content": "sudo ufw route allow in on {{eth0}} out on {{eth1}}",
+    "group": "Linux Ops",
+    "description": "ufw-route: Manage rules for traffic routed or forwarded through the host. IP forwarding must be enabled in the kernel for routed traffic to pass. (Allow routing traffic from one interface to another)",
+    "tags": [
+      "linux",
+      "ufw-route",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-route-1",
+    "type": "command",
+    "title": "ufw-route - Allow routing traffic from a subnet to a destination on a specific port and protocol",
+    "content": "sudo ufw route allow from {{10.0.0.0/24}} to {{destination_address}} port {{port}} proto {{protocol}}",
+    "group": "Linux Ops",
+    "description": "ufw-route: Manage rules for traffic routed or forwarded through the host. IP forwarding must be enabled in the kernel for routed traffic to pass. (Allow routing traffic from a subnet to a destination on a specific port and protocol)",
+    "tags": [
+      "linux",
+      "ufw-route",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-route-2",
+    "type": "command",
+    "title": "ufw-route - Deny routing traffic to a destination address",
+    "content": "sudo ufw route deny to {{destination_address}}",
+    "group": "Linux Ops",
+    "description": "ufw-route: Manage rules for traffic routed or forwarded through the host. IP forwarding must be enabled in the kernel for routed traffic to pass. (Deny routing traffic to a destination address)",
+    "tags": [
+      "linux",
+      "ufw-route",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-route-3",
+    "type": "command",
+    "title": "ufw-route - Reject routed traffic leaving through an interface",
+    "content": "sudo ufw route reject out on {{interface}}",
+    "group": "Linux Ops",
+    "description": "ufw-route: Manage rules for traffic routed or forwarded through the host. IP forwarding must be enabled in the kernel for routed traffic to pass. (Reject routed traffic leaving through an interface)",
+    "tags": [
+      "linux",
+      "ufw-route",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-route-4",
+    "type": "command",
+    "title": "ufw-route - Insert a route rule for a source address at a specific position",
+    "content": "sudo ufw route insert {{number}} {{allow|deny|reject|limit}} from {{source_address}}",
+    "group": "Linux Ops",
+    "description": "ufw-route: Manage rules for traffic routed or forwarded through the host. IP forwarding must be enabled in the kernel for routed traffic to pass. (Insert a route rule for a source address at a specific position)",
+    "tags": [
+      "linux",
+      "ufw-route",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-route-5",
+    "type": "command",
+    "title": "ufw-route - Delete a route rule",
+    "content": "sudo ufw route delete {{rule}}",
+    "group": "Linux Ops",
+    "description": "ufw-route: Manage rules for traffic routed or forwarded through the host. IP forwarding must be enabled in the kernel for routed traffic to pass. (Delete a route rule)",
+    "tags": [
+      "linux",
+      "ufw-route",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-ufw-route-6",
+    "type": "command",
+    "title": "ufw-route - Delete a route rule that denies forwarded traffic to 192.168.0.12",
+    "content": "sudo ufw route delete deny to 192.168.0.12",
+    "group": "Linux Ops",
+    "description": "ufw-route: Manage rules for traffic routed or forwarded through the host. IP forwarding must be enabled in the kernel for routed traffic to pass. (Delete a route rule that denies forwarded traffic to 192.168.0.12)",
+    "tags": [
+      "linux",
+      "ufw-route",
       "tldr",
       "en"
     ],

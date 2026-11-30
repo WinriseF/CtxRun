@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795413003511,
+  "updated_at": 1796019177708,
   "version": "2.1.0",
   "packages": [
     {
@@ -8,8 +8,8 @@
       "platform": "llm",
       "name": "ChatGPT Role Prompts",
       "description": "Curated role-play prompts for ChatGPT and general LLM workflows.",
-      "count": 3135,
-      "size_kb": 12109.35,
+      "count": 3255,
+      "size_kb": 13040.33,
       "url": "packs/prompts/en/roles.json",
       "category": "prompt"
     },
@@ -128,9 +128,9 @@
       "language": "en",
       "platform": "windows",
       "name": "Windows (EN)",
-      "description": "Contains 1282 en commands for windows.",
-      "count": 1282,
-      "size_kb": 645,
+      "description": "Contains 1288 en commands for windows.",
+      "count": 1288,
+      "size_kb": 648,
       "url": "packs/commands/en/windows.json",
       "category": "command"
     },
@@ -150,9 +150,9 @@
       "language": "en",
       "platform": "common",
       "name": "Common Tools (EN)",
-      "description": "Contains 21844 en commands for common.",
-      "count": 21844,
-      "size_kb": 10580,
+      "description": "Contains 21966 en commands for common.",
+      "count": 21966,
+      "size_kb": 10640,
       "url": "packs/commands/en/common.json",
       "category": "command"
     },
@@ -183,9 +183,9 @@
       "language": "en",
       "platform": "android",
       "name": "Android Dev (EN)",
-      "description": "Contains 90 en commands for android.",
-      "count": 90,
-      "size_kb": 40,
+      "description": "Contains 92 en commands for android.",
+      "count": 92,
+      "size_kb": 41,
       "url": "packs/commands/en/android.json",
       "category": "command"
     },
@@ -194,9 +194,9 @@
       "language": "en",
       "platform": "linux",
       "name": "Linux Ops (EN)",
-      "description": "Contains 8800 en commands for linux.",
-      "count": 8800,
-      "size_kb": 4163,
+      "description": "Contains 8909 en commands for linux.",
+      "count": 8909,
+      "size_kb": 4219,
       "url": "packs/commands/en/linux.json",
       "category": "command"
     },

@@ -7893,7 +7893,7 @@
     "id": "tldr-zh-common-mkfile-0",
     "type": "command",
     "title": "mkfile - 创建一个 15 千字节的空文件",
-    "content": "mkfile -n {{15k}} {{文件名}}",
+    "content": "mkfile -n 15k {{文件名}}",
     "group": "通用工具 (Common)",
     "description": "mkfile: 创建一个或多个任意大小的空文件。 (创建一个 15 千字节的空文件)",
     "tags": [
@@ -7923,7 +7923,7 @@
     "id": "tldr-zh-common-mkfile-2",
     "type": "command",
     "title": "mkfile - 创建两个 4 兆字节的文件",
-    "content": "mkfile -n {{4m}} {{文件名 1}} {{文件名 2}}",
+    "content": "mkfile -n 4m {{文件名 1}} {{文件名 2}}",
     "group": "通用工具 (Common)",
     "description": "mkfile: 创建一个或多个任意大小的空文件。 (创建两个 4 兆字节的文件)",
     "tags": [
@@ -15873,7 +15873,7 @@
     "id": "tldr-zh-common-git-column-1",
     "type": "command",
     "title": "git-column - 以最大宽度 `100` 的列格式显示标准输入内容",
-    "content": "ls | git column --mode=column --width={{100}}",
+    "content": "ls | git column --mode=column --width=100",
     "group": "通用工具 (Common)",
     "description": "git-column: 以列格式显示数据。 (以最大宽度 `100` 的列格式显示标准输入内容)",
     "tags": [
@@ -15888,7 +15888,7 @@
     "id": "tldr-zh-common-git-column-2",
     "type": "command",
     "title": "git-column - 以最大边距 `30` 的列格式显示标准输入内容",
-    "content": "ls | git column --mode=column --padding={{30}}",
+    "content": "ls | git column --mode=column --padding=30",
     "group": "通用工具 (Common)",
     "description": "git-column: 以列格式显示数据。 (以最大边距 `30` 的列格式显示标准输入内容)",
     "tags": [
@@ -38838,7 +38838,7 @@
     "id": "tldr-zh-common-pdfgrep-2",
     "type": "command",
     "title": "pdfgrep - 对以 \"foo\" 开头关键词搜索，返回前 3 个匹配项，不区分大小写",
-    "content": "pdfgrep {{[-m|--max-count]}} {{3}} {{[-i|--ignore-case]}} '{{^foo}}' {{文件.pdf}}",
+    "content": "pdfgrep {{[-m|--max-count]}} 3 {{[-i|--ignore-case]}} '{{^foo}}' {{文件.pdf}}",
     "group": "通用工具 (Common)",
     "description": "pdfgrep: 在 PDF 文件中搜索文本。 (对以 \"foo\" 开头关键词搜索，返回前 3 个匹配项，不区分大小写)",
     "tags": [
@@ -44643,7 +44643,7 @@
     "id": "tldr-zh-common-zipalign-0",
     "type": "command",
     "title": "zipalign - 在 4 字节边界上对齐一个 Zip 文件的数据",
-    "content": "zipalign {{4}} {{路径/到/输入.zip}} {{路径/到/输出.zip}}",
+    "content": "zipalign 4 {{路径/到/输入.zip}} {{路径/到/输出.zip}}",
     "group": "通用工具 (Common)",
     "description": "zipalign: Zip 文件对齐工具。 是 Android 软件开发工具包构建工具的一部分。 (在 4 字节边界上对齐一个 Zip 文件的数据)",
     "tags": [
@@ -44658,7 +44658,7 @@
     "id": "tldr-zh-common-zipalign-1",
     "type": "command",
     "title": "zipalign - 检查一个 Zip 文件是否在 4 字节边界上正确对齐，并以详细的方式显示结果",
-    "content": "zipalign -v -c {{4}} {{路径/到/输入.zip}}",
+    "content": "zipalign -v -c 4 {{路径/到/输入.zip}}",
     "group": "通用工具 (Common)",
     "description": "zipalign: Zip 文件对齐工具。 是 Android 软件开发工具包构建工具的一部分。 (检查一个 Zip 文件是否在 4 字节边界上正确对齐，并以详细的方式显示结果)",
     "tags": [
@@ -51393,7 +51393,7 @@
     "id": "tldr-zh-common-aireplay-ng-0",
     "type": "command",
     "title": "aireplay-ng - 向指定的接入点（AP）MAC 地址、客户端 MAC 地址和接口发送指定数量的去关联（disassociate）数据包",
-    "content": "sudo aireplay-ng --deauth {{count}} --bssid {{ap_mac}} --dmac {{client_mac}} {{interface}}",
+    "content": "sudo aireplay-ng {{[-0|--deauth]}} {{count}} -a {{ap_mac}} -c {{client_mac}} {{interface}}",
     "group": "通用工具 (Common)",
     "description": "aireplay-ng: 向无线网络注入数据包。 `aircrack-ng` 的一部分。 (向指定的接入点（AP）MAC 地址、客户端 MAC 地址和接口发送指定数量的去关联（disassociate）数据包)",
     "tags": [
@@ -52382,6 +52382,21 @@
   {
     "id": "tldr-zh-common-git-add-1",
     "type": "command",
+    "title": "git-add - 交互式挑选部分修改并暂存",
+    "content": "git add {{[-p|--patch]}}",
+    "group": "通用工具 (Common)",
+    "description": "git-add: 将更改的文件添加到索引（暂存区）。 (交互式挑选部分修改并暂存)",
+    "tags": [
+      "common",
+      "git-add",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-add-2",
+    "type": "command",
     "title": "git-add - 添加所有文件（包括已跟踪的和未跟踪的）",
     "content": "git add {{[-A|--all]}}",
     "group": "通用工具 (Common)",
@@ -52395,7 +52410,7 @@
     "source": "official"
   },
   {
-    "id": "tldr-zh-common-git-add-2",
+    "id": "tldr-zh-common-git-add-3",
     "type": "command",
     "title": "git-add - 从当前文件夹开始递归地添加所有文件",
     "content": "git add .",
@@ -52410,7 +52425,7 @@
     "source": "official"
   },
   {
-    "id": "tldr-zh-common-git-add-3",
+    "id": "tldr-zh-common-git-add-4",
     "type": "command",
     "title": "git-add - 只添加已跟踪的文件",
     "content": "git add {{[-u|--update]}}",
@@ -52425,27 +52440,12 @@
     "source": "official"
   },
   {
-    "id": "tldr-zh-common-git-add-4",
+    "id": "tldr-zh-common-git-add-5",
     "type": "command",
     "title": "git-add - 忽略的文件也添加",
     "content": "git add {{[-f|--force]}} {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "git-add: 将更改的文件添加到索引（暂存区）。 (忽略的文件也添加)",
-    "tags": [
-      "common",
-      "git-add",
-      "tldr",
-      "zh"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-zh-common-git-add-5",
-    "type": "command",
-    "title": "git-add - 交互式挑选部分修改并暂存",
-    "content": "git add {{[-p|--patch]}}",
-    "group": "通用工具 (Common)",
-    "description": "git-add: 将更改的文件添加到索引（暂存区）。 (交互式挑选部分修改并暂存)",
     "tags": [
       "common",
       "git-add",

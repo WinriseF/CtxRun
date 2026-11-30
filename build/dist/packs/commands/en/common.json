@@ -3330,6 +3330,126 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-glab-ci-0",
+    "type": "command",
+    "title": "glab-ci - Watch the status of the latest pipeline on the current branch in real time",
+    "content": "glab ci status {{[-l|--live]}}",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (Watch the status of the latest pipeline on the current branch in real time)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ci-1",
+    "type": "command",
+    "title": "glab-ci - List pipelines with a specific status",
+    "content": "glab ci list {{[-s|--status]}} {{failed|running|success|...}}",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (List pipelines with a specific status)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ci-2",
+    "type": "command",
+    "title": "glab-ci - Validate the `.gitlab-ci.yml` file in the current directory",
+    "content": "glab ci lint",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (Validate the `.gitlab-ci.yml` file in the current directory)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ci-3",
+    "type": "command",
+    "title": "glab-ci - Display the fully merged CI/CD configuration with all `include` directives resolved",
+    "content": "glab ci config compile",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (Display the fully merged CI/CD configuration with all `include` directives resolved)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ci-4",
+    "type": "command",
+    "title": "glab-ci - Run a new pipeline on a specific branch, passing a CI/CD variable",
+    "content": "glab ci run {{[-b|--branch]}} {{branch_name}} --variables {{key}}:{{value}}",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (Run a new pipeline on a specific branch, passing a CI/CD variable)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ci-5",
+    "type": "command",
+    "title": "glab-ci - Stream the log of a specific job in real time",
+    "content": "glab ci trace {{job_id|job_name}}",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (Stream the log of a specific job in real time)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ci-6",
+    "type": "command",
+    "title": "glab-ci - Retry a specific job",
+    "content": "glab ci retry {{job_id|job_name}}",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (Retry a specific job)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ci-7",
+    "type": "command",
+    "title": "glab-ci - Interactively view, run, retry, and cancel the jobs of the latest pipeline on the current branch",
+    "content": "glab ci view",
+    "group": "Common Tools",
+    "description": "glab-ci: Manage GitLab CI/CD pipelines and jobs. (Interactively view, run, retry, and cancel the jobs of the latest pipeline on the current branch)",
+    "tags": [
+      "common",
+      "glab-ci",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-cmusfm-0",
     "type": "command",
     "title": "cmusfm - Initialize `cmusfm` and authorize access to your account",
@@ -5463,7 +5583,7 @@
     "id": "tldr-en-common-tldr-lint-1",
     "type": "command",
     "title": "tldr-lint - Ignore specific `tldr-lint` error codes while linting",
-    "content": "tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}}",
+    "content": "tldr-lint {{[-I|--ignore]}} {{TLDR001,TLDR002,...}} {{path/to/page_or_directory}}",
     "group": "Common Tools",
     "description": "tldr-lint: Lint and format `tldr` pages. Note: `tldrl` can be used as an alias for `tldr-lint`. (Ignore specific `tldr-lint` error codes while linting)",
     "tags": [
@@ -10485,6 +10605,126 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-glab-variable-0",
+    "type": "command",
+    "title": "glab-variable - List variables for the current project",
+    "content": "glab variable list",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (List variables for the current project)",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-variable-1",
+    "type": "command",
+    "title": "glab-variable - List variables for a specific GitLab group",
+    "content": "glab variable list {{[-g|--group]}} {{group_name}}",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (List variables for a specific GitLab group)",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-variable-2",
+    "type": "command",
+    "title": "glab-variable - Display the value of a specific variable",
+    "content": "glab variable get {{key}}",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (Display the value of a specific variable)",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-variable-3",
+    "type": "command",
+    "title": "glab-variable - Set a project variable",
+    "content": "glab variable set {{key}} \"{{value}}\"",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (Set a project variable)",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-variable-4",
+    "type": "command",
+    "title": "glab-variable - Set a masked and protected variable for a specific environment scope",
+    "content": "glab variable set {{key}} \"{{value}}\" {{[-m|--masked]}} {{[-p|--protected]}} {{[-s|--scope]}} \"{{scope}}\"",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (Set a masked and protected variable for a specific environment scope)",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-variable-5",
+    "type": "command",
+    "title": "glab-variable - Set a variable with a specific type (defaults to `env_var`)",
+    "content": "glab variable set {{key}} \"{{value}}\" {{[-t|--type]}} {{env_var|file}}",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (Set a variable with a specific type (defaults to `env_var`))",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-variable-6",
+    "type": "command",
+    "title": "glab-variable - Export project variables as `KEY=VALUE` pairs",
+    "content": "glab variable export {{[-F|--output]}} env",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (Export project variables as `KEY=VALUE` pairs)",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-variable-7",
+    "type": "command",
+    "title": "glab-variable - Delete a project variable",
+    "content": "glab variable delete {{key}}",
+    "group": "Common Tools",
+    "description": "glab-variable: Manage variables for a GitLab project or group. (Delete a project variable)",
+    "tags": [
+      "common",
+      "glab-variable",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-nix-build.2-0",
     "type": "command",
     "title": "nix-build.2 - Build a Nix expression",
@@ -10749,6 +10989,21 @@
     "tags": [
       "common",
       "autossh",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-gh-co-0",
+    "type": "command",
+    "title": "gh-co - View documentation for the original command",
+    "content": "tldr gh pr",
+    "group": "Common Tools",
+    "description": "gh-co: This command is an alias of `gh pr checkout`. (View documentation for the original command)",
+    "tags": [
+      "common",
+      "gh-co",
       "tldr",
       "en"
     ],
@@ -16923,7 +17178,7 @@
     "id": "tldr-en-common-phpstan-2",
     "type": "command",
     "title": "phpstan - Analyze using a specific rule level (0-10, higher is stricter)",
-    "content": "phpstan analyse {{path/to/directory}} {{[-l|--level]}} {{1..10}}",
+    "content": "phpstan analyse {{path/to/directory}} {{[-l|--level]}} {{0..10}}",
     "group": "Common Tools",
     "description": "phpstan: A PHP static analysis tool to discover bugs in code. (Analyze using a specific rule level (0-10, higher is stricter))",
     "tags": [
@@ -30677,10 +30932,10 @@
   {
     "id": "tldr-en-common-git-pull-1",
     "type": "command",
-    "title": "git-pull - Download changes from default remote repository and use fast-forward",
+    "title": "git-pull - Download changes from default remote repository and rebase local commits on top of them",
     "content": "git pull {{[-r|--rebase]}}",
     "group": "Common Tools",
-    "description": "git-pull: Fetch branch from a remote repository and merge it to local repository. (Download changes from default remote repository and use fast-forward)",
+    "description": "git-pull: Fetch branch from a remote repository and merge it to local repository. (Download changes from default remote repository and rebase local commits on top of them)",
     "tags": [
       "common",
       "git-pull",
@@ -37695,6 +37950,126 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-glab-schedule-0",
+    "type": "command",
+    "title": "glab-schedule - List pipeline schedules for the current repository",
+    "content": "glab schedule list",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (List pipeline schedules for the current repository)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-schedule-1",
+    "type": "command",
+    "title": "glab-schedule - List pipeline schedules for a specific repository",
+    "content": "glab schedule list {{[-R|--repo]}} {{owner}}/{{repository}}",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (List pipeline schedules for a specific repository)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-schedule-2",
+    "type": "command",
+    "title": "glab-schedule - Create a new pipeline schedule",
+    "content": "glab schedule create --cron \"{{cron_pattern}}\" --description \"{{description}}\" --ref \"{{branch}}\"",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (Create a new pipeline schedule)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-schedule-3",
+    "type": "command",
+    "title": "glab-schedule - Create a pipeline schedule with variables",
+    "content": "glab schedule create --cron \"{{cron_pattern}}\" --description \"{{description}}\" --ref \"{{branch}}\" --variable \"{{key}}:{{value}}\"",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (Create a pipeline schedule with variables)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-schedule-4",
+    "type": "command",
+    "title": "glab-schedule - Trigger a pipeline schedule to run immediately",
+    "content": "glab schedule run {{schedule_id}}",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (Trigger a pipeline schedule to run immediately)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-schedule-5",
+    "type": "command",
+    "title": "glab-schedule - Update the cron interval of a pipeline schedule",
+    "content": "glab schedule update {{schedule_id}} --cron \"{{cron_pattern}}\"",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (Update the cron interval of a pipeline schedule)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-schedule-6",
+    "type": "command",
+    "title": "glab-schedule - Enable or disable a pipeline schedule",
+    "content": "glab schedule update {{schedule_id}} --active={{true|false}}",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (Enable or disable a pipeline schedule)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-schedule-7",
+    "type": "command",
+    "title": "glab-schedule - Delete a pipeline schedule",
+    "content": "glab schedule delete {{schedule_id}}",
+    "group": "Common Tools",
+    "description": "glab-schedule: Manage GitLab CI/CD pipeline schedules. (Delete a pipeline schedule)",
+    "tags": [
+      "common",
+      "glab-schedule",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-strings-0",
     "type": "command",
     "title": "strings - Print all strings in a binary",
@@ -44418,7 +44793,7 @@
     "id": "tldr-en-common-git-show-branch-7",
     "type": "command",
     "title": "git-show-branch - Keep going a given number of commits past the common ancestor",
-    "content": "git show-branch --more {{5}} {{branch_name1|ref1|commit1 branch_name2|ref2|commit2 ...}}",
+    "content": "git show-branch --more={{5}} {{branch_name1|ref1|commit1 branch_name2|ref2|commit2 ...}}",
     "group": "Common Tools",
     "description": "git-show-branch: Show branches and their commits. (Keep going a given number of commits past the common ancestor)",
     "tags": [
@@ -47139,6 +47514,126 @@
     "tags": [
       "common",
       "pnmtoddif",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-0",
+    "type": "command",
+    "title": "glab-ssh-key - List SSH keys for the currently authenticated user",
+    "content": "glab ssh-key list",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (List SSH keys for the currently authenticated user)",
+    "tags": [
+      "common",
+      "glab-ssh-key",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-1",
+    "type": "command",
+    "title": "glab-ssh-key - List SSH keys including their numeric IDs",
+    "content": "glab ssh-key list --show-id",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (List SSH keys including their numeric IDs)",
+    "tags": [
+      "common",
+      "glab-ssh-key",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-2",
+    "type": "command",
+    "title": "glab-ssh-key - Add an SSH key from a public key file with a title",
+    "content": "glab ssh-key add {{path/to/key.pub}} {{[-t|--title]}} \"{{title}}\"",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (Add an SSH key from a public key file with a title)",
+    "tags": [
+      "common",
+      "glab-ssh-key",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-3",
+    "type": "command",
+    "title": "glab-ssh-key - Add an SSH key from `stdin` with a title",
+    "content": "glab ssh-key add {{[-t|--title]}} \"{{title}}\"",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (Add an SSH key from `stdin` with a title)",
+    "tags": [
+      "common",
+      "glab-ssh-key",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-4",
+    "type": "command",
+    "title": "glab-ssh-key - Add an SSH key with a specific usage type (defaults to `auth_and_signing`)",
+    "content": "glab ssh-key add {{path/to/key.pub}} {{[-t|--title]}} \"{{title}}\" {{[-u|--usage-type]}} {{auth|signing|auth_and_signing}}",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (Add an SSH key with a specific usage type (defaults to `auth_and_signing`))",
+    "tags": [
+      "common",
+      "glab-ssh-key",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-5",
+    "type": "command",
+    "title": "glab-ssh-key - Add an SSH key with an expiration date (ISO 8601 format)",
+    "content": "glab ssh-key add {{path/to/key.pub}} {{[-t|--title]}} \"{{title}}\" {{[-e|--expires-at]}} \"{{YYYY-MM-DD}}\"",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (Add an SSH key with an expiration date (ISO 8601 format))",
+    "tags": [
+      "common",
+      "glab-ssh-key",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-6",
+    "type": "command",
+    "title": "glab-ssh-key - View details of a specific SSH key by its numeric ID",
+    "content": "glab ssh-key get {{key_id}}",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (View details of a specific SSH key by its numeric ID)",
+    "tags": [
+      "common",
+      "glab-ssh-key",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-ssh-key-7",
+    "type": "command",
+    "title": "glab-ssh-key - Delete an SSH key from the authenticated user's account by its numeric ID",
+    "content": "glab ssh-key delete {{key_id}}",
+    "group": "Common Tools",
+    "description": "glab-ssh-key: Manage SSH keys for a GitLab account. (Delete an SSH key from the authenticated user's account by its numeric ID)",
+    "tags": [
+      "common",
+      "glab-ssh-key",
       "tldr",
       "en"
     ],
@@ -68655,6 +69150,81 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-podman-volume-0",
+    "type": "command",
+    "title": "podman-volume - List local volumes",
+    "content": "podman volume ls",
+    "group": "Common Tools",
+    "description": "podman-volume: Manage Podman volumes. (List local volumes)",
+    "tags": [
+      "common",
+      "podman-volume",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-volume-1",
+    "type": "command",
+    "title": "podman-volume - Create a named volume",
+    "content": "podman volume create {{volume_name}}",
+    "group": "Common Tools",
+    "description": "podman-volume: Manage Podman volumes. (Create a named volume)",
+    "tags": [
+      "common",
+      "podman-volume",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-volume-2",
+    "type": "command",
+    "title": "podman-volume - Export volume content to a `.tar` file",
+    "content": "podman volume export {{[-o|--output]}} {{path/to/file.tar}} {{volume_name}}",
+    "group": "Common Tools",
+    "description": "podman-volume: Manage Podman volumes. (Export volume content to a `.tar` file)",
+    "tags": [
+      "common",
+      "podman-volume",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-volume-3",
+    "type": "command",
+    "title": "podman-volume - Import tarball contents into an existing podman volume",
+    "content": "podman volume import {{volume_name}} {{path/to/file.tar}}",
+    "group": "Common Tools",
+    "description": "podman-volume: Manage Podman volumes. (Import tarball contents into an existing podman volume)",
+    "tags": [
+      "common",
+      "podman-volume",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-volume-4",
+    "type": "command",
+    "title": "podman-volume - Remove all unused volumes",
+    "content": "podman volume prune {{[-a|--all]}}",
+    "group": "Common Tools",
+    "description": "podman-volume: Manage Podman volumes. (Remove all unused volumes)",
+    "tags": [
+      "common",
+      "podman-volume",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-lpoptions-0",
     "type": "command",
     "title": "lpoptions - Set the default printer",
@@ -89463,7 +90033,7 @@
     "id": "tldr-en-common-npm-rebuild-3",
     "type": "command",
     "title": "npm-rebuild - Rebuild a package in a specific directory",
-    "content": "npm {{[rb|rebuild]}} --prefix {{path/to/dir}} {{package}}",
+    "content": "npm {{[rb|rebuild]}} --prefix {{path/to/directory}} {{package}}",
     "group": "Common Tools",
     "description": "npm-rebuild: Rebuild native Node.js packages after Node or dependency changes. (Rebuild a package in a specific directory)",
     "tags": [
@@ -98304,6 +98874,111 @@
     "tags": [
       "common",
       "pactl",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-baidupcs-go-0",
+    "type": "command",
+    "title": "baidupcs-go - Log in to a Baidu Netdisk account using BDUSS and STOKEN",
+    "content": "BaiduPCS-Go login --bduss {{bduss}} --stoken {{stoken}}",
+    "group": "Common Tools",
+    "description": "baidupcs-go: A Baidu Netdisk client. Upload, download, save shared files, and perform cloud downloading. (Log in to a Baidu Netdisk account using BDUSS and STOKEN)",
+    "tags": [
+      "common",
+      "baidupcs-go",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-baidupcs-go-1",
+    "type": "command",
+    "title": "baidupcs-go - Download remote files or directories to a specific local directory (downloads to `./download/` if `--saveto` is omitted)",
+    "content": "BaiduPCS-Go download {{path/to/remote_file_or_directory1 path/to/remote_file_or_directory2 ...}} --saveto {{path/to/local_directory}}",
+    "group": "Common Tools",
+    "description": "baidupcs-go: A Baidu Netdisk client. Upload, download, save shared files, and perform cloud downloading. (Download remote files or directories to a specific local directory (downloads to `./download/` if `--saveto` is omitted))",
+    "tags": [
+      "common",
+      "baidupcs-go",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-baidupcs-go-2",
+    "type": "command",
+    "title": "baidupcs-go - Upload local files or directories to a remote directory",
+    "content": "BaiduPCS-Go upload {{path/to/local_file_or_directory1 path/to/local_file_or_directory2 ...}} {{path/to/remote_directory}}",
+    "group": "Common Tools",
+    "description": "baidupcs-go: A Baidu Netdisk client. Upload, download, save shared files, and perform cloud downloading. (Upload local files or directories to a remote directory)",
+    "tags": [
+      "common",
+      "baidupcs-go",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-baidupcs-go-3",
+    "type": "command",
+    "title": "baidupcs-go - Save files from a shared link to the remote working directory",
+    "content": "BaiduPCS-Go transfer {{share_url}} {{access_code}}",
+    "group": "Common Tools",
+    "description": "baidupcs-go: A Baidu Netdisk client. Upload, download, save shared files, and perform cloud downloading. (Save files from a shared link to the remote working directory)",
+    "tags": [
+      "common",
+      "baidupcs-go",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-baidupcs-go-4",
+    "type": "command",
+    "title": "baidupcs-go - Change the remote working directory",
+    "content": "BaiduPCS-Go cd {{path/to/remote_directory}}",
+    "group": "Common Tools",
+    "description": "baidupcs-go: A Baidu Netdisk client. Upload, download, save shared files, and perform cloud downloading. (Change the remote working directory)",
+    "tags": [
+      "common",
+      "baidupcs-go",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-baidupcs-go-5",
+    "type": "command",
+    "title": "baidupcs-go - List files and directories in a remote directory",
+    "content": "BaiduPCS-Go ls {{path/to/remote_directory}}",
+    "group": "Common Tools",
+    "description": "baidupcs-go: A Baidu Netdisk client. Upload, download, save shared files, and perform cloud downloading. (List files and directories in a remote directory)",
+    "tags": [
+      "common",
+      "baidupcs-go",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-baidupcs-go-6",
+    "type": "command",
+    "title": "baidupcs-go - Start an interactive session",
+    "content": "BaiduPCS-Go",
+    "group": "Common Tools",
+    "description": "baidupcs-go: A Baidu Netdisk client. Upload, download, save shared files, and perform cloud downloading. (Start an interactive session)",
+    "tags": [
+      "common",
+      "baidupcs-go",
       "tldr",
       "en"
     ],
@@ -126465,6 +127140,51 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-dotnet-reference-add-0",
+    "type": "command",
+    "title": "dotnet-reference-add - Add a reference to the project in the current directory",
+    "content": "dotnet reference add {{path/to/reference.csproj}}",
+    "group": "Common Tools",
+    "description": "dotnet-reference-add: Add project-to-project references to a .NET project. Available since .NET 10; for older SDKs, use `dotnet add reference`. (Add a reference to the project in the current directory)",
+    "tags": [
+      "common",
+      "dotnet-reference-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-reference-add-1",
+    "type": "command",
+    "title": "dotnet-reference-add - Add a reference to a specific project",
+    "content": "dotnet reference add {{path/to/reference.csproj}} --project {{path/to/project.csproj}}",
+    "group": "Common Tools",
+    "description": "dotnet-reference-add: Add project-to-project references to a .NET project. Available since .NET 10; for older SDKs, use `dotnet add reference`. (Add a reference to a specific project)",
+    "tags": [
+      "common",
+      "dotnet-reference-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-reference-add-2",
+    "type": "command",
+    "title": "dotnet-reference-add - Display help",
+    "content": "dotnet reference add --help",
+    "group": "Common Tools",
+    "description": "dotnet-reference-add: Add project-to-project references to a .NET project. Available since .NET 10; for older SDKs, use `dotnet add reference`. (Display help)",
+    "tags": [
+      "common",
+      "dotnet-reference-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-pulumi-stack-0",
     "type": "command",
     "title": "pulumi-stack - Create a new stack",
@@ -131163,7 +131883,7 @@
     "id": "tldr-en-common-ssh-5",
     "type": "command",
     "title": "ssh - SSH tunneling: Forward a specific port (`localhost:9999` to `example.org:80`) along with disabling pseudo-[T]ty allocation and executio[N] of remote commands",
-    "content": "ssh {{username}}@{{remote_host}} -L 9999:{{example.org}}:80 -N -T",
+    "content": "ssh {{username}}@{{remote_host}} -L 9999:example.org:80 -N -T",
     "group": "Common Tools",
     "description": "ssh: Secure Shell is a protocol used to securely log onto remote systems. It can be used for logging or executing commands on a remote server. (SSH tunneling: Forward a specific port (`localhost:9999` to `example.org:80`) along with disabling pseudo-[T]ty allocation and executio[N] of remote commands)",
     "tags": [
@@ -138084,6 +138804,126 @@
     "tags": [
       "common",
       "gunicorn",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-0",
+    "type": "command",
+    "title": "brew-deps - Show the dependencies of a formula",
+    "content": "brew deps {{formula}}",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Show the dependencies of a formula)",
+    "tags": [
+      "common",
+      "brew-deps",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-1",
+    "type": "command",
+    "title": "brew-deps - Show only the dependencies declared directly in a formula",
+    "content": "brew deps {{[-1|--direct]}} {{formula}}",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Show only the dependencies declared directly in a formula)",
+    "tags": [
+      "common",
+      "brew-deps",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-2",
+    "type": "command",
+    "title": "brew-deps - Show the dependencies of a formula as a tree",
+    "content": "brew deps --tree {{formula}}",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Show the dependencies of a formula as a tree)",
+    "tags": [
+      "common",
+      "brew-deps",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-3",
+    "type": "command",
+    "title": "brew-deps - Show the dependencies shared by multiple formulae",
+    "content": "brew deps {{formula1 formula2 ...}}",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Show the dependencies shared by multiple formulae)",
+    "tags": [
+      "common",
+      "brew-deps",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-4",
+    "type": "command",
+    "title": "brew-deps - Show the dependencies of any of multiple formulae",
+    "content": "brew deps --union {{formula1 formula2 ...}}",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Show the dependencies of any of multiple formulae)",
+    "tags": [
+      "common",
+      "brew-deps",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-5",
+    "type": "command",
+    "title": "brew-deps - Include build dependencies and mark them in the output",
+    "content": "brew deps --include-build --annotate {{formula}}",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Include build dependencies and mark them in the output)",
+    "tags": [
+      "common",
+      "brew-deps",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-6",
+    "type": "command",
+    "title": "brew-deps - Show the dependencies of all installed formulae",
+    "content": "brew deps --installed",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Show the dependencies of all installed formulae)",
+    "tags": [
+      "common",
+      "brew-deps",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-brew-deps-7",
+    "type": "command",
+    "title": "brew-deps - Display help",
+    "content": "brew deps {{[-h|--help]}}",
+    "group": "Common Tools",
+    "description": "brew-deps: Show dependencies for formulae and casks. (Display help)",
+    "tags": [
+      "common",
+      "brew-deps",
       "tldr",
       "en"
     ],
@@ -152658,7 +153498,7 @@
     "id": "tldr-en-common-pv-5",
     "type": "command",
     "title": "pv - Stop reading after reading specified amount of data, rate limit to 1K/s",
-    "content": "pv {{[-L|--rate-limit]}} {{1K}} {{[-S|--stop-at-size]}} {{maximum_file_size_to_be_read}}",
+    "content": "pv {{[-L|--rate-limit]}} {{1K}} {{[-S|--stop-at-size]}} {{[-s|--size]}} {{maximum_file_size_to_be_read}} {{path/to/file}}",
     "group": "Common Tools",
     "description": "pv: Monitor the progress of data through a pipe. (Stop reading after reading specified amount of data, rate limit to 1K/s)",
     "tags": [
@@ -159528,7 +160368,7 @@
     "id": "tldr-en-common-calligrawords-1",
     "type": "command",
     "title": "calligrawords - Open a specific document",
-    "content": "calligrawords {{path/to/document}}",
+    "content": "calligrawords {{path/to/file.odt}}",
     "group": "Common Tools",
     "description": "calligrawords: Calligra's word processor application. (Open a specific document)",
     "tags": [
@@ -159541,6 +160381,66 @@
   },
   {
     "id": "tldr-en-common-calligrawords-2",
+    "type": "command",
+    "title": "calligrawords - Create a new document from a template file",
+    "content": "calligrawords --new {{path/to/file.odt}}",
+    "group": "Common Tools",
+    "description": "calligrawords: Calligra's word processor application. (Create a new document from a template file)",
+    "tags": [
+      "common",
+      "calligrawords",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrawords-3",
+    "type": "command",
+    "title": "calligrawords - Launch Calligra Words with an interactive dialog to print the document",
+    "content": "calligrawords {{path/to/file.odt}} --print",
+    "group": "Common Tools",
+    "description": "calligrawords: Calligra's word processor application. (Launch Calligra Words with an interactive dialog to print the document)",
+    "tags": [
+      "common",
+      "calligrawords",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrawords-4",
+    "type": "command",
+    "title": "calligrawords - Launch Calligra Words with an interactive dialog to export the document to PDF",
+    "content": "calligrawords {{path/to/file.odt}} --export-pdf",
+    "group": "Common Tools",
+    "description": "calligrawords: Calligra's word processor application. (Launch Calligra Words with an interactive dialog to export the document to PDF)",
+    "tags": [
+      "common",
+      "calligrawords",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrawords-5",
+    "type": "command",
+    "title": "calligrawords - Launch Calligra Words and export document to PDF to a specific file",
+    "content": "calligrawords {{path/to/input.odt}} --export-pdf --export-filename {{path/to/output.pdf}}",
+    "group": "Common Tools",
+    "description": "calligrawords: Calligra's word processor application. (Launch Calligra Words and export document to PDF to a specific file)",
+    "tags": [
+      "common",
+      "calligrawords",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrawords-6",
     "type": "command",
     "title": "calligrawords - Display help or version",
     "content": "calligrawords --{{help|version}}",
@@ -161514,6 +162414,51 @@
     "tags": [
       "common",
       "flow",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-presentations-0",
+    "type": "command",
+    "title": "presentations - Launch the presentation application with a new blank document",
+    "content": "planmaker",
+    "group": "Common Tools",
+    "description": "presentations: SoftMaker Office's presentation application. (Launch the presentation application with a new blank document)",
+    "tags": [
+      "common",
+      "presentations",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-presentations-1",
+    "type": "command",
+    "title": "presentations - Open an existing file with Presentations",
+    "content": "planmaker {{path/to/file.prdx}}",
+    "group": "Common Tools",
+    "description": "presentations: SoftMaker Office's presentation application. (Open an existing file with Presentations)",
+    "tags": [
+      "common",
+      "presentations",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-presentations-2",
+    "type": "command",
+    "title": "presentations - Launch Presentations with [N]o open documents",
+    "content": "planmaker -N",
+    "group": "Common Tools",
+    "description": "presentations: SoftMaker Office's presentation application. (Launch Presentations with [N]o open documents)",
+    "tags": [
+      "common",
+      "presentations",
       "tldr",
       "en"
     ],
@@ -189090,6 +190035,81 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-docker-container-restart-0",
+    "type": "command",
+    "title": "docker-container-restart - Restart a container",
+    "content": "docker {{[restart|container restart]}} {{container}}",
+    "group": "Common Tools",
+    "description": "docker-container-restart: Restart one or more containers. (Restart a container)",
+    "tags": [
+      "common",
+      "docker-container-restart",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-container-restart-1",
+    "type": "command",
+    "title": "docker-container-restart - Restart multiple containers",
+    "content": "docker {{[restart|container restart]}} {{container1 container2 ...}}",
+    "group": "Common Tools",
+    "description": "docker-container-restart: Restart one or more containers. (Restart multiple containers)",
+    "tags": [
+      "common",
+      "docker-container-restart",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-container-restart-2",
+    "type": "command",
+    "title": "docker-container-restart - Restart a container, waiting a specific number of seconds before forcibly killing it",
+    "content": "docker {{[restart|container restart]}} {{[-t|--timeout]}} {{seconds}} {{container}}",
+    "group": "Common Tools",
+    "description": "docker-container-restart: Restart one or more containers. (Restart a container, waiting a specific number of seconds before forcibly killing it)",
+    "tags": [
+      "common",
+      "docker-container-restart",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-container-restart-3",
+    "type": "command",
+    "title": "docker-container-restart - Restart a container, sending a specific signal to stop it",
+    "content": "docker {{[restart|container restart]}} {{[-s|--signal]}} {{signal}} {{container}}",
+    "group": "Common Tools",
+    "description": "docker-container-restart: Restart one or more containers. (Restart a container, sending a specific signal to stop it)",
+    "tags": [
+      "common",
+      "docker-container-restart",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-container-restart-4",
+    "type": "command",
+    "title": "docker-container-restart - Display help",
+    "content": "docker {{[restart|container restart]}} --help",
+    "group": "Common Tools",
+    "description": "docker-container-restart: Restart one or more containers. (Display help)",
+    "tags": [
+      "common",
+      "docker-container-restart",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-mg-0",
     "type": "command",
     "title": "mg - Open a file for editing",
@@ -195435,6 +196455,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-glab-co-0",
+    "type": "command",
+    "title": "glab-co - View documentation for the original command",
+    "content": "tldr glab mr",
+    "group": "Common Tools",
+    "description": "glab-co: This command is an alias of `glab mr checkout`. (View documentation for the original command)",
+    "tags": [
+      "common",
+      "glab-co",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-git-squash-0",
     "type": "command",
     "title": "git-squash - Merge all commits from a specific branch into the current branch as a single commit",
@@ -199802,10 +200837,10 @@
   {
     "id": "tldr-en-common-nmap-7",
     "type": "command",
-    "title": "nmap - Attempt evading IDS/IPS detection by using an extremely slow scan (`-T0`), [D]ecoy source addresses, [f]ragmented packets, random data, and other methods",
-    "content": "sudo nmap -T0 -D {{decoy_ip1,decoy_ip2,...}} --source-port {{53}} -f --data-length {{16}} -Pn {{ip_or_host}}",
+    "title": "nmap - Evade IDS/IPS using a slow SYN scan, 10 random [D]ecoys, source port 53, [f]ragmentation, random data, no DNS or host discovery",
+    "content": "sudo nmap -sS -T1 -D RND:10 --source-port 53 -f --data-length {{16}} -Pn -n {{ip_or_host}}",
     "group": "Common Tools",
-    "description": "nmap: Network exploration tool and security/port scanner. Some features (e.g. SYN scan) activate only when `nmap` is run with root privileges. (Attempt evading IDS/IPS detection by using an extremely slow scan (`-T0`), [D]ecoy source addresses, [f]ragmented packets, random data, and other methods)",
+    "description": "nmap: Network exploration tool and security/port scanner. Some features (e.g. SYN scan) activate only when `nmap` is run with root privileges. (Evade IDS/IPS using a slow SYN scan, 10 random [D]ecoys, source port 53, [f]ragmentation, random data, no DNS or host discovery)",
     "tags": [
       "common",
       "nmap",
@@ -200049,6 +201084,111 @@
     "tags": [
       "common",
       "glow",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-karbon-0",
+    "type": "command",
+    "title": "karbon - Launch the drawing application",
+    "content": "karbon",
+    "group": "Common Tools",
+    "description": "karbon: Calligra's vector drawing and diagramming application. (Launch the drawing application)",
+    "tags": [
+      "common",
+      "karbon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-karbon-1",
+    "type": "command",
+    "title": "karbon - Open a specific drawing",
+    "content": "karbon {{path/to/file.svg}}",
+    "group": "Common Tools",
+    "description": "karbon: Calligra's vector drawing and diagramming application. (Open a specific drawing)",
+    "tags": [
+      "common",
+      "karbon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-karbon-2",
+    "type": "command",
+    "title": "karbon - Create a new document from a template file",
+    "content": "karbon --new {{path/to/file.svg}}",
+    "group": "Common Tools",
+    "description": "karbon: Calligra's vector drawing and diagramming application. (Create a new document from a template file)",
+    "tags": [
+      "common",
+      "karbon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-karbon-3",
+    "type": "command",
+    "title": "karbon - Launch Calligra Stage with an interactive dialog to print the document",
+    "content": "karbon {{path/to/file.svg}} --print",
+    "group": "Common Tools",
+    "description": "karbon: Calligra's vector drawing and diagramming application. (Launch Calligra Stage with an interactive dialog to print the document)",
+    "tags": [
+      "common",
+      "karbon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-karbon-4",
+    "type": "command",
+    "title": "karbon - Launch Calligra Stage with an interactive dialog to export the document to PDF",
+    "content": "karbon {{path/to/file.svg}} --export-pdf",
+    "group": "Common Tools",
+    "description": "karbon: Calligra's vector drawing and diagramming application. (Launch Calligra Stage with an interactive dialog to export the document to PDF)",
+    "tags": [
+      "common",
+      "karbon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-karbon-5",
+    "type": "command",
+    "title": "karbon - Launch Calligra Stage and export document to PDF to a specific file",
+    "content": "karbon {{path/to/input.svg}} --export-pdf --export-filename {{path/to/output.pdf}}",
+    "group": "Common Tools",
+    "description": "karbon: Calligra's vector drawing and diagramming application. (Launch Calligra Stage and export document to PDF to a specific file)",
+    "tags": [
+      "common",
+      "karbon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-karbon-6",
+    "type": "command",
+    "title": "karbon - Display help or version",
+    "content": "karbon --{{help|version}}",
+    "group": "Common Tools",
+    "description": "karbon: Calligra's vector drawing and diagramming application. (Display help or version)",
+    "tags": [
+      "common",
+      "karbon",
       "tldr",
       "en"
     ],
@@ -205764,6 +206904,51 @@
     "tags": [
       "common",
       "maestral",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-package-add-0",
+    "type": "command",
+    "title": "dotnet-package-add - Add a package to the project in the current directory",
+    "content": "dotnet package add {{package}}",
+    "group": "Common Tools",
+    "description": "dotnet-package-add: Add or update a NuGet package reference in a .NET project. Available since .NET 10; for older SDKs, use `dotnet add package`. (Add a package to the project in the current directory)",
+    "tags": [
+      "common",
+      "dotnet-package-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-package-add-1",
+    "type": "command",
+    "title": "dotnet-package-add - Add a package to a specific project",
+    "content": "dotnet package add {{package}} --project {{path/to/project.csproj}}",
+    "group": "Common Tools",
+    "description": "dotnet-package-add: Add or update a NuGet package reference in a .NET project. Available since .NET 10; for older SDKs, use `dotnet add package`. (Add a package to a specific project)",
+    "tags": [
+      "common",
+      "dotnet-package-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-package-add-2",
+    "type": "command",
+    "title": "dotnet-package-add - Display help",
+    "content": "dotnet package add --help",
+    "group": "Common Tools",
+    "description": "dotnet-package-add: Add or update a NuGet package reference in a .NET project. Available since .NET 10; for older SDKs, use `dotnet add package`. (Display help)",
+    "tags": [
+      "common",
+      "dotnet-package-add",
       "tldr",
       "en"
     ],
@@ -219780,6 +220965,96 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-toe-0",
+    "type": "command",
+    "title": "toe - List entries from the first terminal database directory found (usually `/usr/share/terminfo`)",
+    "content": "toe",
+    "group": "Common Tools",
+    "description": "toe: List terminal types and their descriptions from the terminfo database. (List entries from the first terminal database directory found (usually `/usr/share/terminfo`))",
+    "tags": [
+      "common",
+      "toe",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-toe-1",
+    "type": "command",
+    "title": "toe - List entries from all terminal database directories",
+    "content": "toe -a",
+    "group": "Common Tools",
+    "description": "toe: List terminal types and their descriptions from the terminfo database. (List entries from all terminal database directories)",
+    "tags": [
+      "common",
+      "toe",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-toe-2",
+    "type": "command",
+    "title": "toe - Sort entries by name and identify the terminal database they belong to",
+    "content": "toe -a -s",
+    "group": "Common Tools",
+    "description": "toe: List terminal types and their descriptions from the terminfo database. (Sort entries by name and identify the terminal database they belong to)",
+    "tags": [
+      "common",
+      "toe",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-toe-3",
+    "type": "command",
+    "title": "toe - List entries from a specific directory",
+    "content": "toe {{path/to/terminfo_directory}}",
+    "group": "Common Tools",
+    "description": "toe: List terminal types and their descriptions from the terminfo database. (List entries from a specific directory)",
+    "tags": [
+      "common",
+      "toe",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-toe-4",
+    "type": "command",
+    "title": "toe - Display each terminal database directory as it is accessed",
+    "content": "toe -h",
+    "group": "Common Tools",
+    "description": "toe: List terminal types and their descriptions from the terminfo database. (Display each terminal database directory as it is accessed)",
+    "tags": [
+      "common",
+      "toe",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-toe-5",
+    "type": "command",
+    "title": "toe - Display version",
+    "content": "toe -V",
+    "group": "Common Tools",
+    "description": "toe: List terminal types and their descriptions from the terminfo database. (Display version)",
+    "tags": [
+      "common",
+      "toe",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-i3-0",
     "type": "command",
     "title": "i3 - Start `i3` (Note that a pre-existing window manager must not be open when this command is run)",
@@ -226187,8 +227462,23 @@
   {
     "id": "tldr-en-common-hub-branch-0",
     "type": "command",
-    "title": "hub-branch - Show the name of the currently active branch",
+    "title": "hub-branch - List local branches, marking the current branch with an asterisk",
     "content": "hub branch",
+    "group": "Common Tools",
+    "description": "hub-branch: Create a branch or show current branch. (List local branches, marking the current branch with an asterisk)",
+    "tags": [
+      "common",
+      "hub-branch",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-hub-branch-1",
+    "type": "command",
+    "title": "hub-branch - Show the name of the currently active branch",
+    "content": "hub branch --show-current",
     "group": "Common Tools",
     "description": "hub-branch: Create a branch or show current branch. (Show the name of the currently active branch)",
     "tags": [
@@ -226200,7 +227490,7 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-common-hub-branch-1",
+    "id": "tldr-en-common-hub-branch-2",
     "type": "command",
     "title": "hub-branch - Create a new branch",
     "content": "hub branch {{branch_name}}",
@@ -226638,7 +227928,7 @@
     "id": "tldr-en-common-bzip2-4",
     "type": "command",
     "title": "bzip2 - Show the compression ratio for each file processed with detailed information",
-    "content": "bzip2 {{[-v|--verbose]}} {{path/to/compressed_files.bz2}}",
+    "content": "bzip2 {{[-v|--verbose]}} {{path/to/compressed_files}}",
     "group": "Common Tools",
     "description": "bzip2: A block-sorting file compressor. (Show the compression ratio for each file processed with detailed information)",
     "tags": [
@@ -228534,6 +229824,21 @@
     "tags": [
       "common",
       "whatwaf",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-restart-0",
+    "type": "command",
+    "title": "docker-restart - View documentation for the original command",
+    "content": "tldr docker container restart",
+    "group": "Common Tools",
+    "description": "docker-restart: This command is an alias of `docker container restart`. (View documentation for the original command)",
+    "tags": [
+      "common",
+      "docker-restart",
       "tldr",
       "en"
     ],
@@ -250503,7 +251808,7 @@
     "id": "tldr-en-common-awk-7",
     "type": "command",
     "title": "awk - Print table of users with UID >=1000 with header and formatted output, using colon as separator (`%-20s` mean: 20 left-align string characters, `%6s` means: 6 right-align string characters)",
-    "content": "awk 'BEGIN {FS=\":\";printf \"%-20s %6s %25s\\n\", \"Name\", \"UID\", \"Shell\"} $4 >= 1000 {printf \"%-20s %6d %25s\\n\", $1, $4, $7}' /etc/passwd",
+    "content": "awk 'BEGIN {FS=\":\";printf \"%-20s %6s %25s\\n\", \"Name\", \"UID\", \"Shell\"} $3 >= 1000 {printf \"%-20s %6d %25s\\n\", $1, $3, $7}' /etc/passwd",
     "group": "Common Tools",
     "description": "awk: A versatile programming language for working on files. Note: Different implementations of AWK often make this a symlink of their binary. (Print table of users with UID >=1000 with header and formatted output, using colon as separator (`%-20s` mean: 20 left-align string characters, `%6s` means: 6 right-align string characters))",
     "tags": [
@@ -252564,6 +253869,51 @@
     "tags": [
       "common",
       "pio-upgrade",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-add-0",
+    "type": "command",
+    "title": "dotnet-add - View documentation for adding package references",
+    "content": "tldr dotnet package add",
+    "group": "Common Tools",
+    "description": "dotnet-add: Add package or project references to a .NET project. In .NET 10 and later, use `dotnet package add` or `dotnet reference add`. (View documentation for adding package references)",
+    "tags": [
+      "common",
+      "dotnet-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-add-1",
+    "type": "command",
+    "title": "dotnet-add - View documentation for adding project references",
+    "content": "tldr dotnet reference add",
+    "group": "Common Tools",
+    "description": "dotnet-add: Add package or project references to a .NET project. In .NET 10 and later, use `dotnet package add` or `dotnet reference add`. (View documentation for adding project references)",
+    "tags": [
+      "common",
+      "dotnet-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-dotnet-add-2",
+    "type": "command",
+    "title": "dotnet-add - Display help",
+    "content": "dotnet add --help",
+    "group": "Common Tools",
+    "description": "dotnet-add: Add package or project references to a .NET project. In .NET 10 and later, use `dotnet package add` or `dotnet reference add`. (Display help)",
+    "tags": [
+      "common",
+      "dotnet-add",
       "tldr",
       "en"
     ],
@@ -254673,7 +256023,7 @@
     "id": "tldr-en-common-bzip3-4",
     "type": "command",
     "title": "bzip3 - Show the compression ratio for each file processed with detailed information",
-    "content": "bzip3 {{[-v|--verbose]}} {{path/to/compressed_files.bz3}}",
+    "content": "bzip3 {{[-v|--verbose]}} {{path/to/compressed_files}}",
     "group": "Common Tools",
     "description": "bzip3: An efficient statistical file compressor. (Show the compression ratio for each file processed with detailed information)",
     "tags": [
@@ -255354,6 +256704,111 @@
     "tags": [
       "common",
       "elasticsearch-syskeygen",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tfenv-0",
+    "type": "command",
+    "title": "tfenv - Install/uninstall a specific version",
+    "content": "tfenv {{install|uninstall}} {{terraform_version}}",
+    "group": "Common Tools",
+    "description": "tfenv: Install, uninstall, or switch between Terraform versions. Note: Automatically uses the version from `.terraform-version`, if present. (Install/uninstall a specific version)",
+    "tags": [
+      "common",
+      "tfenv",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tfenv-1",
+    "type": "command",
+    "title": "tfenv - Install the latest version matching a `regex`",
+    "content": "tfenv install latest:{{regex}}",
+    "group": "Common Tools",
+    "description": "tfenv: Install, uninstall, or switch between Terraform versions. Note: Automatically uses the version from `.terraform-version`, if present. (Install the latest version matching a `regex`)",
+    "tags": [
+      "common",
+      "tfenv",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tfenv-2",
+    "type": "command",
+    "title": "tfenv - Install the minimum version required by Terraform configuration files in the current directory",
+    "content": "tfenv install min-required",
+    "group": "Common Tools",
+    "description": "tfenv: Install, uninstall, or switch between Terraform versions. Note: Automatically uses the version from `.terraform-version`, if present. (Install the minimum version required by Terraform configuration files in the current directory)",
+    "tags": [
+      "common",
+      "tfenv",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tfenv-3",
+    "type": "command",
+    "title": "tfenv - Switch to a version and set it as default",
+    "content": "tfenv use {{terraform_version}}",
+    "group": "Common Tools",
+    "description": "tfenv: Install, uninstall, or switch between Terraform versions. Note: Automatically uses the version from `.terraform-version`, if present. (Switch to a version and set it as default)",
+    "tags": [
+      "common",
+      "tfenv",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tfenv-4",
+    "type": "command",
+    "title": "tfenv - List available remote versions",
+    "content": "tfenv list-remote",
+    "group": "Common Tools",
+    "description": "tfenv: Install, uninstall, or switch between Terraform versions. Note: Automatically uses the version from `.terraform-version`, if present. (List available remote versions)",
+    "tags": [
+      "common",
+      "tfenv",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tfenv-5",
+    "type": "command",
+    "title": "tfenv - List installed versions",
+    "content": "tfenv list",
+    "group": "Common Tools",
+    "description": "tfenv: Install, uninstall, or switch between Terraform versions. Note: Automatically uses the version from `.terraform-version`, if present. (List installed versions)",
+    "tags": [
+      "common",
+      "tfenv",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tfenv-6",
+    "type": "command",
+    "title": "tfenv - Pin the currently used version in `.terraform-version`",
+    "content": "tfenv pin",
+    "group": "Common Tools",
+    "description": "tfenv: Install, uninstall, or switch between Terraform versions. Note: Automatically uses the version from `.terraform-version`, if present. (Pin the currently used version in `.terraform-version`)",
+    "tags": [
+      "common",
+      "tfenv",
       "tldr",
       "en"
     ],
@@ -264347,10 +265802,10 @@
   {
     "id": "tldr-en-common-unexpand-1",
     "type": "command",
-    "title": "unexpand - Convert blanks to tabs, reading from `stdout`",
+    "title": "unexpand - Convert blanks to tabs, reading from `stdin`",
     "content": "unexpand",
     "group": "Common Tools",
-    "description": "unexpand: Convert spaces to tabs. (Convert blanks to tabs, reading from `stdout`)",
+    "description": "unexpand: Convert spaces to tabs. (Convert blanks to tabs, reading from `stdin`)",
     "tags": [
       "common",
       "unexpand",
@@ -269552,10 +271007,10 @@
   {
     "id": "tldr-en-common-tac-4",
     "type": "command",
-    "title": "tac - Use a separator before each file",
-    "content": "tac {{[-b|--before]}} {{path/to/file1 path/to/file2 ...}}",
+    "title": "tac - Attach the separator before instead of after each field",
+    "content": "tac {{[-b|--before]}} {{[-s|--separator]}} {{separator}} {{path/to/file1 path/to/file2 ...}}",
     "group": "Common Tools",
-    "description": "tac: Display and concatenate files with lines in reversed order. (Use a separator before each file)",
+    "description": "tac: Display and concatenate files with lines in reversed order. (Attach the separator before instead of after each field)",
     "tags": [
       "common",
       "tac",
@@ -271997,10 +273452,10 @@
   {
     "id": "tldr-en-common-git-annotate-2",
     "type": "command",
-    "title": "git-annotate - Print only rows that match a `regex`",
+    "title": "git-annotate - Print only the lines of the function whose name matches a `regex`",
     "content": "git annotate -L :{{regex}} {{path/to/file}}",
     "group": "Common Tools",
-    "description": "git-annotate: Show commit hash and last author on each line of a file. See `git blame`, which is preferred over `git annotate`. `git annotate` is provided for those familiar with other version control systems. (Print only rows that match a `regex`)",
+    "description": "git-annotate: Show commit hash and last author on each line of a file. See `git blame`, which is preferred over `git annotate`. `git annotate` is provided for those familiar with other version control systems. (Print only the lines of the function whose name matches a `regex`)",
     "tags": [
       "common",
       "git-annotate",
@@ -277914,6 +279369,36 @@
     "tags": [
       "common",
       "glab-mr-merge",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tlmgr-init-usertree-0",
+    "type": "command",
+    "title": "tlmgr-init-usertree - Initialize a user-specific TeX Live tree at the default location (`$TEXMFHOME`)",
+    "content": "tlmgr init-usertree",
+    "group": "Common Tools",
+    "description": "tlmgr-init-usertree: Initialize a user-specific TeX Live tree for package management in user mode. (Initialize a user-specific TeX Live tree at the default location (`$TEXMFHOME`))",
+    "tags": [
+      "common",
+      "tlmgr-init-usertree",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tlmgr-init-usertree-1",
+    "type": "command",
+    "title": "tlmgr-init-usertree - Initialize a user-specific TeX Live tree in a specific directory",
+    "content": "tlmgr init-usertree --usertree {{path/to/directory}}",
+    "group": "Common Tools",
+    "description": "tlmgr-init-usertree: Initialize a user-specific TeX Live tree for package management in user mode. (Initialize a user-specific TeX Live tree in a specific directory)",
+    "tags": [
+      "common",
+      "tlmgr-init-usertree",
       "tldr",
       "en"
     ],
@@ -284012,10 +285497,10 @@
   {
     "id": "tldr-en-common-aireplay-ng-0",
     "type": "command",
-    "title": "aireplay-ng - Send a specific number of disassociate packets given an access point's MAC address, a client's MAC address, and an interface",
-    "content": "sudo aireplay-ng --deauth {{count}} --bssid {{ap_mac}} --dmac {{client_mac}} {{interface}}",
+    "title": "aireplay-ng - Send a specific number of deauthentication packets to a client, given the [a]ccess point's MAC address, the [c]lient's MAC address, and an interface",
+    "content": "sudo aireplay-ng {{[-0|--deauth]}} {{count}} -a {{ap_mac}} -c {{client_mac}} {{interface}}",
     "group": "Common Tools",
-    "description": "aireplay-ng: Inject packets into a wireless network. Part of Aircrack-ng network software suite. (Send a specific number of disassociate packets given an access point's MAC address, a client's MAC address, and an interface)",
+    "description": "aireplay-ng: Inject packets into a wireless network. Part of Aircrack-ng network software suite. (Send a specific number of deauthentication packets to a client, given the [a]ccess point's MAC address, the [c]lient's MAC address, and an interface)",
     "tags": [
       "common",
       "aireplay-ng",
@@ -291662,6 +293147,21 @@
   {
     "id": "tldr-en-common-git-add-1",
     "type": "command",
+    "title": "git-add - Interactively stage parts of files",
+    "content": "git add {{[-p|--patch]}}",
+    "group": "Common Tools",
+    "description": "git-add: Stage changed files for a commit. (Interactively stage parts of files)",
+    "tags": [
+      "common",
+      "git-add",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-git-add-2",
+    "type": "command",
     "title": "git-add - Add all files (tracked and untracked)",
     "content": "git add {{[-A|--all]}}",
     "group": "Common Tools",
@@ -291675,7 +293175,7 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-common-git-add-2",
+    "id": "tldr-en-common-git-add-3",
     "type": "command",
     "title": "git-add - Add all files recursively starting from the current folder",
     "content": "git add .",
@@ -291690,7 +293190,7 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-common-git-add-3",
+    "id": "tldr-en-common-git-add-4",
     "type": "command",
     "title": "git-add - Only add already tracked files",
     "content": "git add {{[-u|--update]}}",
@@ -291705,27 +293205,12 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-common-git-add-4",
+    "id": "tldr-en-common-git-add-5",
     "type": "command",
     "title": "git-add - Add an ignored file",
     "content": "git add {{[-f|--force]}} {{path/to/file}}",
     "group": "Common Tools",
     "description": "git-add: Stage changed files for a commit. (Add an ignored file)",
-    "tags": [
-      "common",
-      "git-add",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-common-git-add-5",
-    "type": "command",
-    "title": "git-add - Interactively stage parts of files",
-    "content": "git add {{[-p|--patch]}}",
-    "group": "Common Tools",
-    "description": "git-add: Stage changed files for a commit. (Interactively stage parts of files)",
     "tags": [
       "common",
       "git-add",
@@ -292185,6 +293670,126 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-podman-network-0",
+    "type": "command",
+    "title": "podman-network - List all available networks",
+    "content": "podman network ls",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (List all available networks)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-network-1",
+    "type": "command",
+    "title": "podman-network - Create a user-defined network",
+    "content": "podman network create {{network_name}}",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (Create a user-defined network)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-network-2",
+    "type": "command",
+    "title": "podman-network - Display detailed information about one or more networks",
+    "content": "podman network inspect {{network_name1 network_name2 ...}}",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (Display detailed information about one or more networks)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-network-3",
+    "type": "command",
+    "title": "podman-network - Connect a container to a network",
+    "content": "podman network connect {{network_name}} {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (Connect a container to a network)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-network-4",
+    "type": "command",
+    "title": "podman-network - Disconnect a container from a network",
+    "content": "podman network disconnect {{network_name}} {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (Disconnect a container from a network)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-network-5",
+    "type": "command",
+    "title": "podman-network - Remove all unused networks",
+    "content": "podman network prune",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (Remove all unused networks)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-network-6",
+    "type": "command",
+    "title": "podman-network - Remove one or more networks",
+    "content": "podman network rm {{network_name1 network_name2 ...}}",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (Remove one or more networks)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-network-7",
+    "type": "command",
+    "title": "podman-network - Check if a network exists",
+    "content": "podman network exists {{network_name}}",
+    "group": "Common Tools",
+    "description": "podman-network: Create and manage Podman networks. (Check if a network exists)",
+    "tags": [
+      "common",
+      "podman-network",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-nix-search-0",
     "type": "command",
     "title": "nix-search - Search `nixpkgs` for a package based on its name or description",
@@ -292638,7 +294243,7 @@
     "id": "tldr-en-common-git-commit-4",
     "type": "command",
     "title": "git-commit - Commit staged files and sign them with the specified GPG key (or the one defined in the configuration file if no `key_id` is specified)",
-    "content": "git commit {{[-S|--gpg-sign]}} {{key_id}} {{[-m|--message]}} \"{{message}}\"",
+    "content": "git commit {{[-S|--gpg-sign=]}}{{key_id}} {{[-m|--message]}} \"{{message}}\"",
     "group": "Common Tools",
     "description": "git-commit: Commit files to the repository. (Commit staged files and sign them with the specified GPG key (or the one defined in the configuration file if no `key_id` is specified))",
     "tags": [
@@ -295473,7 +297078,7 @@
     "id": "tldr-en-common-calligrastage-1",
     "type": "command",
     "title": "calligrastage - Open a specific presentation",
-    "content": "calligrastage {{path/to/presentation}}",
+    "content": "calligrastage {{path/to/file.odp}}",
     "group": "Common Tools",
     "description": "calligrastage: Calligra's presentation application. (Open a specific presentation)",
     "tags": [
@@ -295486,6 +297091,66 @@
   },
   {
     "id": "tldr-en-common-calligrastage-2",
+    "type": "command",
+    "title": "calligrastage - Create a new document from a template file",
+    "content": "calligrastage --new {{path/to/file.odp}}",
+    "group": "Common Tools",
+    "description": "calligrastage: Calligra's presentation application. (Create a new document from a template file)",
+    "tags": [
+      "common",
+      "calligrastage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrastage-3",
+    "type": "command",
+    "title": "calligrastage - Launch Calligra Stage with an interactive dialog to print the document",
+    "content": "calligrastage {{path/to/file.odp}} --print",
+    "group": "Common Tools",
+    "description": "calligrastage: Calligra's presentation application. (Launch Calligra Stage with an interactive dialog to print the document)",
+    "tags": [
+      "common",
+      "calligrastage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrastage-4",
+    "type": "command",
+    "title": "calligrastage - Launch Calligra Stage with an interactive dialog to export the document to PDF",
+    "content": "calligrastage {{path/to/file.odp}} --export-pdf",
+    "group": "Common Tools",
+    "description": "calligrastage: Calligra's presentation application. (Launch Calligra Stage with an interactive dialog to export the document to PDF)",
+    "tags": [
+      "common",
+      "calligrastage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrastage-5",
+    "type": "command",
+    "title": "calligrastage - Launch Calligra Stage and export document to PDF to a specific file",
+    "content": "calligrastage {{path/to/input.odp}} --export-pdf --export-filename {{path/to/output.pdf}}",
+    "group": "Common Tools",
+    "description": "calligrastage: Calligra's presentation application. (Launch Calligra Stage and export document to PDF to a specific file)",
+    "tags": [
+      "common",
+      "calligrastage",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrastage-6",
     "type": "command",
     "title": "calligrastage - Display help or version",
     "content": "calligrastage --{{help|version}}",
@@ -297197,10 +298862,10 @@
   {
     "id": "tldr-en-common-cpio-0",
     "type": "command",
-    "title": "cpio - Take a list of file names from `stdin` and add them onto an archive (copy-[o]ut) in cpio's binary forma",
-    "content": "echo \"{{path/to/file1 path/to/file2 ...}}\" | cpio {{[-o|--create]}} >{{archive.cpio}}",
+    "title": "cpio - Take a file name from `stdin` and add it onto an archive (copy-[o]ut) in cpio's binary forma",
+    "content": "echo \"{{path/to/file}}\" | cpio {{[-o|--create]}} >{{archive.cpio}}",
     "group": "Common Tools",
-    "description": "cpio: Copy files in and out of archives. Supports the following archive formats: cpio's custom binary, old ASCII, new ASCII, crc, HPUX binary, HPUX old ASCII, old tar, and POSIX.1 tar. (Take a list of file names from `stdin` and add them onto an archive (copy-[o]ut) in cpio's binary forma)",
+    "description": "cpio: Copy files in and out of archives. Supports the following archive formats: cpio's custom binary, old ASCII, new ASCII, crc, HPUX binary, HPUX old ASCII, old tar, and POSIX.1 tar. (Take a file name from `stdin` and add it onto an archive (copy-[o]ut) in cpio's binary forma)",
     "tags": [
       "common",
       "cpio",
@@ -297515,7 +299180,7 @@
     "title": "calligraflow - Launch the flowchart and diagram application",
     "content": "calligraflow",
     "group": "Common Tools",
-    "description": "calligraflow: Calligra's flowchart and diagram application. (Launch the flowchart and diagram application)",
+    "description": "calligraflow: Calligra's flowchart and diagram application. Note: Calligra Flow has been deprecated in favor of Karbon. (Launch the flowchart and diagram application)",
     "tags": [
       "common",
       "calligraflow",
@@ -297530,7 +299195,7 @@
     "title": "calligraflow - Open a specific file",
     "content": "calligraflow {{path/to/file}}",
     "group": "Common Tools",
-    "description": "calligraflow: Calligra's flowchart and diagram application. (Open a specific file)",
+    "description": "calligraflow: Calligra's flowchart and diagram application. Note: Calligra Flow has been deprecated in favor of Karbon. (Open a specific file)",
     "tags": [
       "common",
       "calligraflow",
@@ -297545,7 +299210,7 @@
     "title": "calligraflow - Display help or version",
     "content": "calligraflow --{{help|version}}",
     "group": "Common Tools",
-    "description": "calligraflow: Calligra's flowchart and diagram application. (Display help or version)",
+    "description": "calligraflow: Calligra's flowchart and diagram application. Note: Calligra Flow has been deprecated in favor of Karbon. (Display help or version)",
     "tags": [
       "common",
       "calligraflow",
@@ -305028,7 +306693,7 @@
     "id": "tldr-en-common-mktorrent-0",
     "type": "command",
     "title": "mktorrent - Create a torrent with 2^21 KB as the piece size",
-    "content": "mktorrent {{[-a|--announce]}} {{tracker_announce_url}} {{[-l|--piece-length]}} 21 {{[-o|--output]}} {{path/to/example.torrent}} {{path/to/file_or_directory}}",
+    "content": "mktorrent {{[-a|--announce]}} {{tracker_announce_url}} {{[-l|--piece-length]}} 21 {{[-o|--output]}} {{path/to/file.torrent}} {{path/to/file_or_directory}}",
     "group": "Common Tools",
     "description": "mktorrent: Create BitTorrent metainfo files. (Create a torrent with 2^21 KB as the piece size)",
     "tags": [
@@ -305043,7 +306708,7 @@
     "id": "tldr-en-common-mktorrent-1",
     "type": "command",
     "title": "mktorrent - Create a private torrent with a 2^21 KB piece size",
-    "content": "mktorrent {{[-p|--private]}} {{[-a|--announce]}} {{tracker_announce_url}} {{[-l|--piece-length]}} 21 {{[-o|--output]}} {{path/to/example.torrent}} {{path/to/file_or_directory}}",
+    "content": "mktorrent {{[-p|--private]}} {{[-a|--announce]}} {{tracker_announce_url}} {{[-l|--piece-length]}} 21 {{[-o|--output]}} {{path/to/file.torrent}} {{path/to/file_or_directory}}",
     "group": "Common Tools",
     "description": "mktorrent: Create BitTorrent metainfo files. (Create a private torrent with a 2^21 KB piece size)",
     "tags": [
@@ -305058,7 +306723,7 @@
     "id": "tldr-en-common-mktorrent-2",
     "type": "command",
     "title": "mktorrent - Create a torrent with a comment",
-    "content": "mktorrent {{[-c|--comment]}} \"{{comment}}\" {{[-a|--announce]}} {{tracker_announce_url}} {{[-l|--piece-length]}} {{21}} {{[-o|--output]}} {{path/to/example.torrent}} {{path/to/file_or_directory}}",
+    "content": "mktorrent {{[-c|--comment]}} \"{{comment}}\" {{[-a|--announce]}} {{tracker_announce_url}} {{[-l|--piece-length]}} {{21}} {{[-o|--output]}} {{path/to/file.torrent}} {{path/to/file_or_directory}}",
     "group": "Common Tools",
     "description": "mktorrent: Create BitTorrent metainfo files. (Create a torrent with a comment)",
     "tags": [
@@ -305073,7 +306738,7 @@
     "id": "tldr-en-common-mktorrent-3",
     "type": "command",
     "title": "mktorrent - Create a torrent with multiple trackers",
-    "content": "mktorrent {{[-a|--announce]}} {{tracker_announce_url,tracker_announce_url_2}} {{[-l|--piece-length]}} {{21}} {{[-o|--output]}} {{path/to/example.torrent}} {{path/to/file_or_directory}}",
+    "content": "mktorrent {{[-a|--announce]}} {{tracker_announce_url,tracker_announce_url_2}} {{[-l|--piece-length]}} {{21}} {{[-o|--output]}} {{path/to/file.torrent}} {{path/to/file_or_directory}}",
     "group": "Common Tools",
     "description": "mktorrent: Create BitTorrent metainfo files. (Create a torrent with multiple trackers)",
     "tags": [
@@ -305088,7 +306753,7 @@
     "id": "tldr-en-common-mktorrent-4",
     "type": "command",
     "title": "mktorrent - Create a torrent with web seed URLs",
-    "content": "mktorrent {{[-a|--announce]}} {{tracker_announce_url}} -w {{web_seed_url}} {{[-l|--piece-length]}} {{21}} {{[-o|--output]}} {{path/to/example.torrent}} {{path/to/file_or_directory}}",
+    "content": "mktorrent {{[-a|--announce]}} {{tracker_announce_url}} -w {{web_seed_url}} {{[-l|--piece-length]}} {{21}} {{[-o|--output]}} {{path/to/file.torrent}} {{path/to/file_or_directory}}",
     "group": "Common Tools",
     "description": "mktorrent: Create BitTorrent metainfo files. (Create a torrent with web seed URLs)",
     "tags": [
@@ -311958,7 +313623,7 @@
     "id": "tldr-en-common-calligrasheets-1",
     "type": "command",
     "title": "calligrasheets - Open a specific spreadsheet",
-    "content": "calligrasheets {{path/to/spreadsheet}}",
+    "content": "calligrasheets {{path/to/file.ods}}",
     "group": "Common Tools",
     "description": "calligrasheets: Calligra's spreadsheet application. (Open a specific spreadsheet)",
     "tags": [
@@ -311971,6 +313636,66 @@
   },
   {
     "id": "tldr-en-common-calligrasheets-2",
+    "type": "command",
+    "title": "calligrasheets - Create a new document from a template file",
+    "content": "calligrasheets --new {{path/to/file.ods}}",
+    "group": "Common Tools",
+    "description": "calligrasheets: Calligra's spreadsheet application. (Create a new document from a template file)",
+    "tags": [
+      "common",
+      "calligrasheets",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrasheets-3",
+    "type": "command",
+    "title": "calligrasheets - Launch Calligra Sheets with an interactive dialog to print the document",
+    "content": "calligrasheets {{path/to/file.ods}} --print",
+    "group": "Common Tools",
+    "description": "calligrasheets: Calligra's spreadsheet application. (Launch Calligra Sheets with an interactive dialog to print the document)",
+    "tags": [
+      "common",
+      "calligrasheets",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrasheets-4",
+    "type": "command",
+    "title": "calligrasheets - Launch Calligra Sheets with an interactive dialog to export the document to PDF",
+    "content": "calligrasheets {{path/to/file.ods}} --export-pdf",
+    "group": "Common Tools",
+    "description": "calligrasheets: Calligra's spreadsheet application. (Launch Calligra Sheets with an interactive dialog to export the document to PDF)",
+    "tags": [
+      "common",
+      "calligrasheets",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrasheets-5",
+    "type": "command",
+    "title": "calligrasheets - Launch Calligra Sheets and export document to PDF to a specific file",
+    "content": "calligrasheets {{path/to/input.ods}} --export-pdf --export-filename {{path/to/output.pdf}}",
+    "group": "Common Tools",
+    "description": "calligrasheets: Calligra's spreadsheet application. (Launch Calligra Sheets and export document to PDF to a specific file)",
+    "tags": [
+      "common",
+      "calligrasheets",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-calligrasheets-6",
     "type": "command",
     "title": "calligrasheets - Display help or version",
     "content": "calligrasheets --{{help|version}}",
@@ -320910,6 +322635,111 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-glab-label-0",
+    "type": "command",
+    "title": "glab-label - List labels for the current repository",
+    "content": "glab label {{[ls|list]}}",
+    "group": "Common Tools",
+    "description": "glab-label: Manage labels for GitLab repositories and groups. (List labels for the current repository)",
+    "tags": [
+      "common",
+      "glab-label",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-label-1",
+    "type": "command",
+    "title": "glab-label - List labels for a specific repository",
+    "content": "glab label list {{[-R|--repo]}} {{owner}}/{{repository}}",
+    "group": "Common Tools",
+    "description": "glab-label: Manage labels for GitLab repositories and groups. (List labels for a specific repository)",
+    "tags": [
+      "common",
+      "glab-label",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-label-2",
+    "type": "command",
+    "title": "glab-label - List labels for a specific group",
+    "content": "glab label list {{[-g|--group]}} {{group_name}}",
+    "group": "Common Tools",
+    "description": "glab-label: Manage labels for GitLab repositories and groups. (List labels for a specific group)",
+    "tags": [
+      "common",
+      "glab-label",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-label-3",
+    "type": "command",
+    "title": "glab-label - Create a new label with a name and color (name or hex code, defaults to `#428BCA`)",
+    "content": "glab label create {{[-n|--name]}} {{name}} {{[-c|--color]}} \"{{color}}\"",
+    "group": "Common Tools",
+    "description": "glab-label: Manage labels for GitLab repositories and groups. (Create a new label with a name and color (name or hex code, defaults to `#428BCA`))",
+    "tags": [
+      "common",
+      "glab-label",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-label-4",
+    "type": "command",
+    "title": "glab-label - Create a new label with a description",
+    "content": "glab label create {{[-n|--name]}} {{name}} {{[-d|--description]}} \"{{description}}\"",
+    "group": "Common Tools",
+    "description": "glab-label: Manage labels for GitLab repositories and groups. (Create a new label with a description)",
+    "tags": [
+      "common",
+      "glab-label",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-label-5",
+    "type": "command",
+    "title": "glab-label - Update a label's name and description by its numeric ID",
+    "content": "glab label edit {{[-l|--label-id]}} {{label_id}} {{[-n|--new-name]}} {{new_name}} {{[-d|--description]}} \"{{description}}\"",
+    "group": "Common Tools",
+    "description": "glab-label: Manage labels for GitLab repositories and groups. (Update a label's name and description by its numeric ID)",
+    "tags": [
+      "common",
+      "glab-label",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-label-6",
+    "type": "command",
+    "title": "glab-label - Delete a label from the current repository",
+    "content": "glab label delete {{name}}",
+    "group": "Common Tools",
+    "description": "glab-label: Manage labels for GitLab repositories and groups. (Delete a label from the current repository)",
+    "tags": [
+      "common",
+      "glab-label",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-netserver-0",
     "type": "command",
     "title": "netserver - Start a server on the default port (12865) and fork to background",
@@ -326388,7 +328218,7 @@
     "id": "tldr-en-common-kahlan-3",
     "type": "command",
     "title": "kahlan - Run specifications with code coverage (detail can be between 0 and 4)",
-    "content": "kahlan --coverage={{1..4}}",
+    "content": "kahlan --coverage={{0..4}}",
     "group": "Common Tools",
     "description": "kahlan: A unit and behavior-driven development test framework for PHP. (Run specifications with code coverage (detail can be between 0 and 4))",
     "tags": [

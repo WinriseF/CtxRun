@@ -5103,7 +5103,7 @@
     "id": "tldr-en-osx-pbcopy-1",
     "type": "command",
     "title": "pbcopy - Place the results of a specific command in the clipboard",
-    "content": "find . -type t -name \"*.png\" | pbcopy",
+    "content": "find . -type f -name \"*.png\" | pbcopy",
     "group": "macOS",
     "description": "pbcopy: Copy data from `stdin` to the clipboard. Comparable to pressing `` on the keyboard. (Place the results of a specific command in the clipboard)",
     "tags": [

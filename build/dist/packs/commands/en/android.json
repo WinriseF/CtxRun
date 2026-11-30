@@ -570,6 +570,36 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-android-monkey-0",
+    "type": "command",
+    "title": "monkey - Run a set amount of random events against an app",
+    "content": "monkey -p {{com.example.app}} {{event_count}}",
+    "group": "Android Dev",
+    "description": "monkey: Run automated events on an Android. (Run a set amount of random events against an app)",
+    "tags": [
+      "android",
+      "monkey",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-android-monkey-1",
+    "type": "command",
+    "title": "monkey - Add a 500 millisecond delay between events",
+    "content": "monkey --throttle 500 -p {{com.example.app}} {{event_count}}",
+    "group": "Android Dev",
+    "description": "monkey: Run automated events on an Android. (Add a 500 millisecond delay between events)",
+    "tags": [
+      "android",
+      "monkey",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-android-bugreportz-0",
     "type": "command",
     "title": "bugreportz - Generate a complete zipped bug report of an Android device",

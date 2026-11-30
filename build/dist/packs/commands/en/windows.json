@@ -9590,10 +9590,100 @@
     "title": "clear - View documentation for the original command",
     "content": "tldr clear-host",
     "group": "Windows",
-    "description": "clear: In PowerShell, this command is an alias of `Clear-Host`. (View documentation for the original command)",
+    "description": "clear: In PowerShell, this command is an alias of `Clear-Host`. Note: Use `cls` to clear the screen in Command Prompt (`cmd`). (View documentation for the original command)",
     "tags": [
       "windows",
       "clear",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-windows-presentations-0",
+    "type": "command",
+    "title": "presentations - Launch the presentation application (omitting the file path will create a new blank document)",
+    "content": "presentations {{path\\to\\file.prdx}}",
+    "group": "Windows",
+    "description": "presentations: SoftMaker Office's presentation application. (Launch the presentation application (omitting the file path will create a new blank document))",
+    "tags": [
+      "windows",
+      "presentations",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-windows-presentations-1",
+    "type": "command",
+    "title": "presentations - Launch Presentations with [N]o open documents",
+    "content": "presentations -N",
+    "group": "Windows",
+    "description": "presentations: SoftMaker Office's presentation application. (Launch Presentations with [N]o open documents)",
+    "tags": [
+      "windows",
+      "presentations",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-windows-presentations-2",
+    "type": "command",
+    "title": "presentations - Launch Presentations with an interactive dialog to choose which [F]ile to [O]pen",
+    "content": "presentations -FO",
+    "group": "Windows",
+    "description": "presentations: SoftMaker Office's presentation application. (Launch Presentations with an interactive dialog to choose which [F]ile to [O]pen)",
+    "tags": [
+      "windows",
+      "presentations",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-windows-presentations-3",
+    "type": "command",
+    "title": "presentations - Launch Presentations with an interactive dialog to choose which template [F]ile to create a [N]ew document",
+    "content": "presentations -FN",
+    "group": "Windows",
+    "description": "presentations: SoftMaker Office's presentation application. (Launch Presentations with an interactive dialog to choose which template [F]ile to create a [N]ew document)",
+    "tags": [
+      "windows",
+      "presentations",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-windows-presentations-4",
+    "type": "command",
+    "title": "presentations - Directly [P]rint a document to the default printer",
+    "content": "presentations -P\"{{path\\to\\file.prdx}}\"",
+    "group": "Windows",
+    "description": "presentations: SoftMaker Office's presentation application. (Directly [P]rint a document to the default printer)",
+    "tags": [
+      "windows",
+      "presentations",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-windows-presentations-5",
+    "type": "command",
+    "title": "presentations - Directly print a document to a specific printer",
+    "content": "presentations -Q\"{{printer}}\",\"{{path\\to\\file.prdx}}\"",
+    "group": "Windows",
+    "description": "presentations: SoftMaker Office's presentation application. (Directly print a document to a specific printer)",
+    "tags": [
+      "windows",
+      "presentations",
       "tldr",
       "en"
     ],
