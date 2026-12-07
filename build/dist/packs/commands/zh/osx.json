@@ -168,7 +168,7 @@
     "id": "tldr-zh-osx-chflags-0",
     "type": "command",
     "title": "chflags - 给文件设置 hidden（隐藏）标签",
-    "content": "chflags hidden {{文件路径}}",
+    "content": "chflags hidden {{路径/到/文件}}",
     "group": "macOS",
     "description": "chflags: 更改文件或文件夹的标志。 (给文件设置 hidden（隐藏）标签)",
     "tags": [
@@ -183,7 +183,7 @@
     "id": "tldr-zh-osx-chflags-1",
     "type": "command",
     "title": "chflags - 取消文件的 hidden 标签",
-    "content": "chflags nohidden {{文件路径}}",
+    "content": "chflags nohidden {{路径/到/文件}}",
     "group": "macOS",
     "description": "chflags: 更改文件或文件夹的标志。 (取消文件的 hidden 标签)",
     "tags": [
@@ -198,7 +198,7 @@
     "id": "tldr-zh-osx-chflags-2",
     "type": "command",
     "title": "chflags - 递归地给文件夹中每个文件设置 uchg 标志",
-    "content": "chflags -R uchg {{文件夹路径}}",
+    "content": "chflags -R uchg {{路径/到/目录}}",
     "group": "macOS",
     "description": "chflags: 更改文件或文件夹的标志。 (递归地给文件夹中每个文件设置 uchg 标志)",
     "tags": [
@@ -213,7 +213,7 @@
     "id": "tldr-zh-osx-chflags-3",
     "type": "command",
     "title": "chflags - 递归地撤销文件夹中每个文件设置的 uchg 标志",
-    "content": "chflags -R nouchg {{文件夹路径}}",
+    "content": "chflags -R nouchg {{路径/到/目录}}",
     "group": "macOS",
     "description": "chflags: 更改文件或文件夹的标志。 (递归地撤销文件夹中每个文件设置的 uchg 标志)",
     "tags": [
@@ -1623,7 +1623,7 @@
     "id": "tldr-zh-osx-port-1",
     "type": "command",
     "title": "port - 安装软件包",
-    "content": "sudo port install {{包名}}",
+    "content": "sudo port install {{软件包}}",
     "group": "macOS",
     "description": "port: macOS 包管理器软件（类似 brew）。 (安装软件包)",
     "tags": [
@@ -1728,7 +1728,7 @@
     "id": "tldr-zh-osx-shuf-0",
     "type": "command",
     "title": "shuf - 随机化文件中的行顺序并输出结果",
-    "content": "shuf {{文件名}}",
+    "content": "shuf {{路径/到/文件}}",
     "group": "macOS",
     "description": "shuf: 生成随机排列。 (随机化文件中的行顺序并输出结果)",
     "tags": [
@@ -1998,7 +1998,7 @@
     "id": "tldr-zh-osx-pbcopy-1",
     "type": "command",
     "title": "pbcopy - 将命令的执行结果放入剪贴板",
-    "content": "find . -type t -name \"*.png\" | pbcopy",
+    "content": "find . -type f -name \"*.png\" | pbcopy",
     "group": "macOS",
     "description": "pbcopy: 将来自标准输入的数据放入剪贴板。 相当于在键盘上按下 ``。 (将命令的执行结果放入剪贴板)",
     "tags": [
@@ -2178,7 +2178,7 @@
     "id": "tldr-zh-osx-mdfind-2",
     "type": "command",
     "title": "mdfind - 在给定目录中查找包含字符串的文件",
-    "content": "mdfind -onlyin {{目录}} \"{{字符串}}\"",
+    "content": "mdfind -onlyin {{路径/到/目录}} \"{{字符串}}\"",
     "group": "macOS",
     "description": "mdfind: 列出与给定查询匹配的文件。 (在给定目录中查找包含字符串的文件)",
     "tags": [
@@ -3933,7 +3933,7 @@
     "id": "tldr-zh-osx-as-3",
     "type": "command",
     "title": "as - 在目录列表中包含一个给定路径，以搜索 `.include` 指令中指定的文件",
-    "content": "as -I {{目标文件夹}} {{路径/到/文件.s}}",
+    "content": "as -I {{路径/到/目录}} {{路径/到/文件.s}}",
     "group": "macOS",
     "description": "as: 便携式 GNU 汇编程序。 主要用于汇编 `gcc` 的输出以供 `ld` 使用。 (在目录列表中包含一个给定路径，以搜索 `.include` 指令中指定的文件)",
     "tags": [
@@ -4068,7 +4068,7 @@
     "id": "tldr-zh-osx-du-0",
     "type": "command",
     "title": "du - 以给定单位（KiB/MiB/GiB）列出目录和所有子目录的大小",
-    "content": "du -{{k|m|g}} {{目标文件夹}}",
+    "content": "du -{{k|m|g}} {{路径/到/目录}}",
     "group": "macOS",
     "description": "du: 磁盘使用率：估计和汇总文件和目录空间使用率。 (以给定单位（KiB/MiB/GiB）列出目录和所有子目录的大小)",
     "tags": [
@@ -4083,7 +4083,7 @@
     "id": "tldr-zh-osx-du-1",
     "type": "command",
     "title": "du - 以可读形式列出目录和任何子目录的大小（即自动为转换为选择的适当单位 kb|mb|gb）",
-    "content": "du -h {{目标文件夹}}",
+    "content": "du -h {{路径/到/目录}}",
     "group": "macOS",
     "description": "du: 磁盘使用率：估计和汇总文件和目录空间使用率。 (以可读形式列出目录和任何子目录的大小（即自动为转换为选择的适当单位 kb|mb|gb）)",
     "tags": [
@@ -4098,7 +4098,7 @@
     "id": "tldr-zh-osx-du-2",
     "type": "command",
     "title": "du - 以可读单位显示目录大小",
-    "content": "du -sh {{目标文件夹}}",
+    "content": "du -sh {{路径/到/目录}}",
     "group": "macOS",
     "description": "du: 磁盘使用率：估计和汇总文件和目录空间使用率。 (以可读单位显示目录大小)",
     "tags": [
@@ -4113,7 +4113,7 @@
     "id": "tldr-zh-osx-du-3",
     "type": "command",
     "title": "du - 列出目录以及其中所有文件和目录的可读大小",
-    "content": "du -ah {{目标文件夹}}",
+    "content": "du -ah {{路径/到/目录}}",
     "group": "macOS",
     "description": "du: 磁盘使用率：估计和汇总文件和目录空间使用率。 (列出目录以及其中所有文件和目录的可读大小)",
     "tags": [
@@ -4128,7 +4128,7 @@
     "id": "tldr-zh-osx-du-4",
     "type": "command",
     "title": "du - 列出一个目录和任何子目录的可读大小，最深可达 n 级",
-    "content": "du -h -d {{N}} {{目标文件夹}}",
+    "content": "du -h -d {{N}} {{路径/到/目录}}",
     "group": "macOS",
     "description": "du: 磁盘使用率：估计和汇总文件和目录空间使用率。 (列出一个目录和任何子目录的可读大小，最深可达 n 级)",
     "tags": [
@@ -5073,7 +5073,7 @@
     "id": "tldr-zh-osx-qlmanage-1",
     "type": "command",
     "title": "qlmanage - 计算生成当前目录中所有 JPEG 文件的缩略图，300 px 宽 PNG 格式，并将它们放在一个指定目录中",
-    "content": "qlmanage {{*.jpg}} -t -s {{300}} {{指定目录}}",
+    "content": "qlmanage {{*.jpg}} -t -s {{300}} {{路径/到/目录}}",
     "group": "macOS",
     "description": "qlmanage: QuickLook 服务器工具。 (计算生成当前目录中所有 JPEG 文件的缩略图，300 px 宽 PNG 格式，并将它们放在一个指定目录中)",
     "tags": [
@@ -5403,7 +5403,7 @@
     "id": "tldr-zh-osx-getfileinfo-0",
     "type": "command",
     "title": "getfileinfo - 显示有关给定文件的信息",
-    "content": "GetFileInfo {{路径/文件名}}",
+    "content": "GetFileInfo {{路径/到/文件}}",
     "group": "macOS",
     "description": "getfileinfo: 获取有关 HFS+ 目录中文件的信息。 (显示有关给定文件的信息)",
     "tags": [
@@ -5418,7 +5418,7 @@
     "id": "tldr-zh-osx-getfileinfo-1",
     "type": "command",
     "title": "getfileinfo - 显示给定文件的创建日期和时间",
-    "content": "GetFileInfo -d {{路径/文件名}}",
+    "content": "GetFileInfo -d {{路径/到/文件}}",
     "group": "macOS",
     "description": "getfileinfo: 获取有关 HFS+ 目录中文件的信息。 (显示给定文件的创建日期和时间)",
     "tags": [
@@ -5433,7 +5433,7 @@
     "id": "tldr-zh-osx-getfileinfo-2",
     "type": "command",
     "title": "getfileinfo - 显示给定文件的上次修改日期和时间",
-    "content": "GetFileInfo -m {{路径/文件名}}",
+    "content": "GetFileInfo -m {{路径/到/文件}}",
     "group": "macOS",
     "description": "getfileinfo: 获取有关 HFS+ 目录中文件的信息。 (显示给定文件的上次修改日期和时间)",
     "tags": [
@@ -5448,7 +5448,7 @@
     "id": "tldr-zh-osx-getfileinfo-3",
     "type": "command",
     "title": "getfileinfo - 显示给定文件的创建者",
-    "content": "GetFileInfo -c {{路径/文件名}}",
+    "content": "GetFileInfo -c {{路径/到/文件}}",
     "group": "macOS",
     "description": "getfileinfo: 获取有关 HFS+ 目录中文件的信息。 (显示给定文件的创建者)",
     "tags": [
@@ -6108,7 +6108,7 @@
     "id": "tldr-zh-osx-xattr-4",
     "type": "command",
     "title": "xattr - 递归删除给定目录中文件的属性",
-    "content": "xattr -rd {{属性键名}} {{目录}}",
+    "content": "xattr -rd {{属性键名}} {{路径/到/目录}}",
     "group": "macOS",
     "description": "xattr: 用于扩展文件系统属性的实用程序。 (递归删除给定目录中文件的属性)",
     "tags": [
@@ -6483,7 +6483,7 @@
     "id": "tldr-zh-osx-stat-0",
     "type": "command",
     "title": "stat - 显示文件属性，如大小、权限、创建和访问日期等",
-    "content": "stat {{文件}}",
+    "content": "stat {{路径/到/文件}}",
     "group": "macOS",
     "description": "stat: 显示文件状态。 (显示文件属性，如大小、权限、创建和访问日期等)",
     "tags": [
@@ -6498,7 +6498,7 @@
     "id": "tldr-zh-osx-stat-1",
     "type": "command",
     "title": "stat - 与上面相同，但更详细（更类似于 Linux 的 `stat`）",
-    "content": "stat -x {{文件}}",
+    "content": "stat -x {{路径/到/文件}}",
     "group": "macOS",
     "description": "stat: 显示文件状态。 (与上面相同，但更详细（更类似于 Linux 的 `stat`）)",
     "tags": [
@@ -6513,7 +6513,7 @@
     "id": "tldr-zh-osx-stat-2",
     "type": "command",
     "title": "stat - 只显示文件权限",
-    "content": "stat -f %Mp%Lp {{文件}}",
+    "content": "stat -f %Mp%Lp {{路径/到/文件}}",
     "group": "macOS",
     "description": "stat: 显示文件状态。 (只显示文件权限)",
     "tags": [
@@ -6528,7 +6528,7 @@
     "id": "tldr-zh-osx-stat-3",
     "type": "command",
     "title": "stat - 显示文件的所有者和所属组",
-    "content": "stat -f \"%Su %Sg\" {{文件}}",
+    "content": "stat -f \"%Su %Sg\" {{路径/到/文件}}",
     "group": "macOS",
     "description": "stat: 显示文件状态。 (显示文件的所有者和所属组)",
     "tags": [
@@ -6543,7 +6543,7 @@
     "id": "tldr-zh-osx-stat-4",
     "type": "command",
     "title": "stat - 以字节为单位显示文件的大小",
-    "content": "stat -f \"%z %N\" {{文件}}",
+    "content": "stat -f \"%z %N\" {{路径/到/文件}}",
     "group": "macOS",
     "description": "stat: 显示文件状态。 (以字节为单位显示文件的大小)",
     "tags": [
@@ -6873,7 +6873,7 @@
     "id": "tldr-zh-osx-systemsetup-4",
     "type": "command",
     "title": "systemsetup - 指定新的启动盘",
-    "content": "systemsetup -setstartupdisk {{路径}}",
+    "content": "systemsetup -setstartupdisk {{路径/到/目录}}",
     "group": "macOS",
     "description": "systemsetup: 配置系统首选项计算机设置。 (指定新的启动盘)",
     "tags": [

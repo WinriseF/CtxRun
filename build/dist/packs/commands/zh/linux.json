@@ -153,7 +153,7 @@
     "id": "tldr-zh-linux-bluetoothd-2",
     "type": "command",
     "title": "bluetoothd - 指定一个配置文件启动守护进程（默认是 `/etc/bluetooth/main.conf`）",
-    "content": "bluetoothd {{[-f|--configfile]}} {{配置文件}}",
+    "content": "bluetoothd {{[-f|--configfile]}} {{路径/到/文件}}",
     "group": "Linux 运维",
     "description": "bluetoothd: 管理蓝牙设备的守护进程。 (指定一个配置文件启动守护进程（默认是 `/etc/bluetooth/main.conf`）)",
     "tags": [
@@ -333,7 +333,7 @@
     "id": "tldr-zh-linux-bpftrace-2",
     "type": "command",
     "title": "bpftrace - 从文件运行程序",
-    "content": "sudo bpftrace {{文件}}",
+    "content": "sudo bpftrace {{路径/到/文件}}",
     "group": "Linux 运维",
     "description": "bpftrace: Linux eBPF 的高级跟踪语言。 (从文件运行程序)",
     "tags": [
@@ -3318,7 +3318,7 @@
     "id": "tldr-zh-linux-logsave-0",
     "type": "command",
     "title": "logsave - 使用指定的参数执行命令并将其输出保存到日志文件中",
-    "content": "logsave {{path/to/logfile}} {{command}}",
+    "content": "logsave {{path/to/logfile}} {{命令}}",
     "group": "Linux 运维",
     "description": "logsave: 将一个命令的输出保存在日志文件中。 (使用指定的参数执行命令并将其输出保存到日志文件中)",
     "tags": [
@@ -3348,7 +3348,7 @@
     "id": "tldr-zh-linux-logsave-2",
     "type": "command",
     "title": "logsave - 将输出追加到日志文件，而不是替换其当前内容",
-    "content": "logsave -a {{logfile}} {{command}}",
+    "content": "logsave -a {{logfile}} {{命令}}",
     "group": "Linux 运维",
     "description": "logsave: 将一个命令的输出保存在日志文件中。 (将输出追加到日志文件，而不是替换其当前内容)",
     "tags": [
@@ -3363,7 +3363,7 @@
     "id": "tldr-zh-linux-logsave-3",
     "type": "command",
     "title": "logsave - 显示详细输出",
-    "content": "logsave -v {{logfile}} {{command}}",
+    "content": "logsave -v {{logfile}} {{命令}}",
     "group": "Linux 运维",
     "description": "logsave: 将一个命令的输出保存在日志文件中。 (显示详细输出)",
     "tags": [
@@ -5238,7 +5238,7 @@
     "id": "tldr-zh-linux-auracle-1",
     "type": "command",
     "title": "auracle - 显示 AUR 包列表的包信息，包名以一个单独的空格分隔",
-    "content": "auracle info {{package1 package2 ...}}",
+    "content": "auracle info {{软件包1 软件包2 ...}}",
     "group": "Linux 运维",
     "description": "auracle: 用来和 Arch Linux 用户仓库交互的命令行工具，这个仓库通常被称作 AUR。 (显示 AUR 包列表的包信息，包名以一个单独的空格分隔)",
     "tags": [
@@ -5253,7 +5253,7 @@
     "id": "tldr-zh-linux-auracle-2",
     "type": "command",
     "title": "auracle - 显示 AUR 包列表的 `PKGBUILD` 文件（编译信息），包名以一个单独的空格分隔",
-    "content": "auracle show {{package1 package2 ...}}",
+    "content": "auracle show {{软件包1 软件包2 ...}}",
     "group": "Linux 运维",
     "description": "auracle: 用来和 Arch Linux 用户仓库交互的命令行工具，这个仓库通常被称作 AUR。 (显示 AUR 包列表的 `PKGBUILD` 文件（编译信息），包名以一个单独的空格分隔)",
     "tags": [
@@ -5598,7 +5598,7 @@
     "id": "tldr-zh-linux-aurvote-1",
     "type": "command",
     "title": "aurvote - 为一个或多个 AUR 包投票",
-    "content": "aurvote {{package1 package2 ...}}",
+    "content": "aurvote {{软件包1 软件包2 ...}}",
     "group": "Linux 运维",
     "description": "aurvote: 为 AUR 中的包投票。 为了投票成功，文件 `~/.config/aurvote` 必须存在并包含你的 AUR 身份凭证。 (为一个或多个 AUR 包投票)",
     "tags": [
@@ -5613,7 +5613,7 @@
     "id": "tldr-zh-linux-aurvote-2",
     "type": "command",
     "title": "aurvote - 为一个或多个 AUR 包取消投票",
-    "content": "aurvote {{[-u|--unvote]}} {{package1 package2 ...}}",
+    "content": "aurvote {{[-u|--unvote]}} {{软件包1 软件包2 ...}}",
     "group": "Linux 运维",
     "description": "aurvote: 为 AUR 中的包投票。 为了投票成功，文件 `~/.config/aurvote` 必须存在并包含你的 AUR 身份凭证。 (为一个或多个 AUR 包取消投票)",
     "tags": [
@@ -5628,7 +5628,7 @@
     "id": "tldr-zh-linux-aurvote-3",
     "type": "command",
     "title": "aurvote - 检查一个或多个 AUR 包是否已投票",
-    "content": "aurvote {{[-c|--check]}} {{package1 package2 ...}}",
+    "content": "aurvote {{[-c|--check]}} {{软件包1 软件包2 ...}}",
     "group": "Linux 运维",
     "description": "aurvote: 为 AUR 中的包投票。 为了投票成功，文件 `~/.config/aurvote` 必须存在并包含你的 AUR 身份凭证。 (检查一个或多个 AUR 包是否已投票)",
     "tags": [
@@ -6498,7 +6498,7 @@
     "id": "tldr-zh-linux-ss-7",
     "type": "command",
     "title": "ss - 断开（Kill）具有特定目的 IP 和端口的 IPv4 或 IPv6 套接字连接",
-    "content": "ss {{[-K|--kill]}} dst {{ip_address}} dport = {{port}}",
+    "content": "ss {{[-K|--kill]}} dst {{ip_address}} dport = {{端口}}",
     "group": "Linux 运维",
     "description": "ss: 用于检查套接字（sockets）的实用程序。 (断开（Kill）具有特定目的 IP 和端口的 IPv4 或 IPv6 套接字连接)",
     "tags": [
@@ -6708,7 +6708,7 @@
     "id": "tldr-zh-linux-at-3",
     "type": "command",
     "title": "at - 在今天上午 10:00 从标准输入执行命令",
-    "content": "echo \"{{command}}\" | at 1000",
+    "content": "echo \"{{命令}}\" | at 1000",
     "group": "Linux 运维",
     "description": "at: 稍后执行一次性命令。 执行结果将通过邮件发送给用户。 (在今天上午 10:00 从标准输入执行命令)",
     "tags": [
@@ -7098,7 +7098,7 @@
     "id": "tldr-zh-linux-as-3",
     "type": "command",
     "title": "as - 将给定路径添加到目录列表，来搜索.include 指令指定的文件",
-    "content": "as -I {{目标文件夹}} {{路径/到/文件.s}}",
+    "content": "as -I {{路径/到/目录}} {{路径/到/文件.s}}",
     "group": "Linux 运维",
     "description": "as: 一个可移植的 GUN 汇编器。 主要用于汇编`gcc`的输出，以供链接器`ld`使用。 (将给定路径添加到目录列表，来搜索.include 指令指定的文件)",
     "tags": [
@@ -7203,7 +7203,7 @@
     "id": "tldr-zh-linux-lsattr-1",
     "type": "command",
     "title": "lsattr - 列出指定路径下的文件属性",
-    "content": "lsattr {{path}}",
+    "content": "lsattr {{路径/到/文件或目录}}",
     "group": "Linux 运维",
     "description": "lsattr: 列出 Linux 系统下的文件属性。 另请参阅：`chattr`。 (列出指定路径下的文件属性)",
     "tags": [
@@ -8043,7 +8043,7 @@
     "id": "tldr-zh-linux-apt-mark-0",
     "type": "command",
     "title": "apt-mark - 将一个软件包标记为自动安装",
-    "content": "sudo apt-mark auto {{软件包名}}",
+    "content": "sudo apt-mark auto {{软件包}}",
     "group": "Linux 运维",
     "description": "apt-mark: 修改已安装软件包状态的工具。 (将一个软件包标记为自动安装)",
     "tags": [
@@ -8058,7 +8058,7 @@
     "id": "tldr-zh-linux-apt-mark-1",
     "type": "command",
     "title": "apt-mark - 将一个软件包保持在当前版本，防止对其更新",
-    "content": "sudo apt-mark hold {{软件包名}}",
+    "content": "sudo apt-mark hold {{软件包}}",
     "group": "Linux 运维",
     "description": "apt-mark: 修改已安装软件包状态的工具。 (将一个软件包保持在当前版本，防止对其更新)",
     "tags": [
@@ -8073,7 +8073,7 @@
     "id": "tldr-zh-linux-apt-mark-2",
     "type": "command",
     "title": "apt-mark - 允许对一个软件包更新",
-    "content": "sudo apt-mark unhold {{软件包名}}",
+    "content": "sudo apt-mark unhold {{软件包}}",
     "group": "Linux 运维",
     "description": "apt-mark: 修改已安装软件包状态的工具。 (允许对一个软件包更新)",
     "tags": [
@@ -8580,6 +8580,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-zh-linux-fsck.ext4-0",
+    "type": "command",
+    "title": "fsck.ext4 - 查看原命令的文档",
+    "content": "tldr e2fsck",
+    "group": "Linux 运维",
+    "description": "fsck.ext4: 此命令为 `e2fsck` 的别名。 (查看原命令的文档)",
+    "tags": [
+      "linux",
+      "fsck.ext4",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-zh-linux-btrfs-scrub-0",
     "type": "command",
     "title": "btrfs-scrub - 开始 scrub",
@@ -8718,7 +8733,7 @@
     "id": "tldr-zh-linux-sleep-3",
     "type": "command",
     "title": "sleep - 在 20 [m]分钟 延迟后执行指定命令",
-    "content": "sleep 20m && {{command}}",
+    "content": "sleep 20m && {{命令}}",
     "group": "Linux 运维",
     "description": "sleep: 延迟指定的一段时间。 (在 20 [m]分钟 延迟后执行指定命令)",
     "tags": [
@@ -9423,7 +9438,7 @@
     "id": "tldr-zh-linux-apport-bug-1",
     "type": "command",
     "title": "apport-bug - 报告某个软件包的错误",
-    "content": "apport-bug {{包名}}",
+    "content": "apport-bug {{软件包}}",
     "group": "Linux 运维",
     "description": "apport-bug: 在 Ubuntu 上提交错误报告。 (报告某个软件包的错误)",
     "tags": [
@@ -10185,6 +10200,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-zh-linux-fsck.ext2-0",
+    "type": "command",
+    "title": "fsck.ext2 - 查看原命令的文档",
+    "content": "tldr e2fsck",
+    "group": "Linux 运维",
+    "description": "fsck.ext2: 此命令为 `e2fsck` 的别名。 (查看原命令的文档)",
+    "tags": [
+      "linux",
+      "fsck.ext2",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-zh-linux-grub-install-0",
     "type": "command",
     "title": "grub-install - 安装 GRUB 到基于 BIOS 的系统",
@@ -10743,9 +10773,9 @@
     "id": "tldr-zh-linux-blkdiscard-0",
     "type": "command",
     "title": "blkdiscard - 丢弃设备上的所有扇区，删除所有数据",
-    "content": "blkdiscard {{/dev/设备名}}",
+    "content": "sudo blkdiscard {{/dev/设备名}}",
     "group": "Linux 运维",
-    "description": "blkdiscard: 丢弃存储设备上的设备扇区。对 SSD 有用。 (丢弃设备上的所有扇区，删除所有数据)",
+    "description": "blkdiscard: 丢弃存储设备上的设备扇区。 对 SSD 有用。 (丢弃设备上的所有扇区，删除所有数据)",
     "tags": [
       "linux",
       "blkdiscard",
@@ -10758,9 +10788,9 @@
     "id": "tldr-zh-linux-blkdiscard-1",
     "type": "command",
     "title": "blkdiscard - 安全地丢弃设备上的所有块，删除所有数据",
-    "content": "blkdiscard {{[-s|--secure]}} {{/dev/设备名}}",
+    "content": "sudo blkdiscard {{[-s|--secure]}} {{/dev/设备名}}",
     "group": "Linux 运维",
-    "description": "blkdiscard: 丢弃存储设备上的设备扇区。对 SSD 有用。 (安全地丢弃设备上的所有块，删除所有数据)",
+    "description": "blkdiscard: 丢弃存储设备上的设备扇区。 对 SSD 有用。 (安全地丢弃设备上的所有块，删除所有数据)",
     "tags": [
       "linux",
       "blkdiscard",
@@ -10773,9 +10803,9 @@
     "id": "tldr-zh-linux-blkdiscard-2",
     "type": "command",
     "title": "blkdiscard - 丢弃设备的前 100 MB",
-    "content": "blkdiscard {{[-l|--length]}} {{100MB}} {{/dev/设备名}}",
+    "content": "sudo blkdiscard {{[-l|--length]}} 100MB {{/dev/设备名}}",
     "group": "Linux 运维",
-    "description": "blkdiscard: 丢弃存储设备上的设备扇区。对 SSD 有用。 (丢弃设备的前 100 MB)",
+    "description": "blkdiscard: 丢弃存储设备上的设备扇区。 对 SSD 有用。 (丢弃设备的前 100 MB)",
     "tags": [
       "linux",
       "blkdiscard",
@@ -11073,7 +11103,7 @@
     "id": "tldr-zh-linux-aurman-2",
     "type": "command",
     "title": "aurman - 安装一个新包",
-    "content": "aurman {{[-S|--sync]}} {{包名}}",
+    "content": "aurman {{[-S|--sync]}} {{软件包}}",
     "group": "Linux 运维",
     "description": "aurman: 用来构建和安装 AUR 包的 Arch Linux 实用工具。 另请参阅：`pacman`。 (安装一个新包)",
     "tags": [
@@ -11088,7 +11118,7 @@
     "id": "tldr-zh-linux-aurman-3",
     "type": "command",
     "title": "aurman - 安装一个新包但不显示 `PKGBUILD` 文件的变动",
-    "content": "aurman {{[-S|--sync]}} --noedit {{包名}}",
+    "content": "aurman {{[-S|--sync]}} --noedit {{软件包}}",
     "group": "Linux 运维",
     "description": "aurman: 用来构建和安装 AUR 包的 Arch Linux 实用工具。 另请参阅：`pacman`。 (安装一个新包但不显示 `PKGBUILD` 文件的变动)",
     "tags": [
@@ -11103,7 +11133,7 @@
     "id": "tldr-zh-linux-aurman-4",
     "type": "command",
     "title": "aurman - 无确认提示安装一个新包",
-    "content": "aurman {{[-S|--sync]}} --noedit --noconfirm {{包名}}",
+    "content": "aurman {{[-S|--sync]}} --noedit --noconfirm {{软件包}}",
     "group": "Linux 运维",
     "description": "aurman: 用来构建和安装 AUR 包的 Arch Linux 实用工具。 另请参阅：`pacman`。 (无确认提示安装一个新包)",
     "tags": [
@@ -11133,7 +11163,7 @@
     "id": "tldr-zh-linux-aurman-6",
     "type": "command",
     "title": "aurman - 移除一个包及其依赖",
-    "content": "aurman --remove --recursive --nosave {{包名}}",
+    "content": "aurman --remove --recursive --nosave {{软件包}}",
     "group": "Linux 运维",
     "description": "aurman: 用来构建和安装 AUR 包的 Arch Linux 实用工具。 另请参阅：`pacman`。 (移除一个包及其依赖)",
     "tags": [
@@ -11508,7 +11538,7 @@
     "id": "tldr-zh-linux-apt-file-1",
     "type": "command",
     "title": "apt-file - 查找包含指定文件或路径的软件包",
-    "content": "apt-file {{[find|search]}} {{文件路径}}",
+    "content": "apt-file {{[find|search]}} {{路径/到/文件}}",
     "group": "Linux 运维",
     "description": "apt-file: 在 APT 软件包中查找文件，其中也包括未安装的软件。 (查找包含指定文件或路径的软件包)",
     "tags": [
@@ -11523,7 +11553,7 @@
     "id": "tldr-zh-linux-apt-file-2",
     "type": "command",
     "title": "apt-file - 列出指定包的内容",
-    "content": "apt-file list {{软件包名}}",
+    "content": "apt-file list {{软件包}}",
     "group": "Linux 运维",
     "description": "apt-file: 在 APT 软件包中查找文件，其中也包括未安装的软件。 (列出指定包的内容)",
     "tags": [

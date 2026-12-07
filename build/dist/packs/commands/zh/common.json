@@ -1968,7 +1968,7 @@
     "id": "tldr-zh-common-wget-1",
     "type": "command",
     "title": "wget - 将该 URL 的内容下载到文件中（在这个例子中文件名为 \"bar\"）",
-    "content": "wget {{[-O|--output-document]}} {{bar}} {{https://example.com/foo}}",
+    "content": "wget {{[-O|--output-document]}} {{路径/到/文件}} {{https://example.com/foo}}",
     "group": "通用工具 (Common)",
     "description": "wget: 从网络上下载文件。 支持 HTTP，HTTPS 和 FTP。 另请参阅：`wcurl`, `curl`。 (将该 URL 的内容下载到文件中（在这个例子中文件名为 \"bar\"）)",
     "tags": [
@@ -2028,7 +2028,7 @@
     "id": "tldr-zh-common-wget-5",
     "type": "command",
     "title": "wget - 使用基本授权来从 HTTP/FTP 服务器中下载文件",
-    "content": "wget --user {{username}} --password {{password}} {{https://example.com}}",
+    "content": "wget --user {{用户名}} --password {{密码}} {{https://example.com}}",
     "group": "通用工具 (Common)",
     "description": "wget: 从网络上下载文件。 支持 HTTP，HTTPS 和 FTP。 另请参阅：`wcurl`, `curl`。 (使用基本授权来从 HTTP/FTP 服务器中下载文件)",
     "tags": [
@@ -2058,7 +2058,7 @@
     "id": "tldr-zh-common-wget-7",
     "type": "command",
     "title": "wget - 将指定文件中所有列出的 URL 下载到一个目录中",
-    "content": "wget {{[-P|--directory-prefix]}} {{path/to/directory}} {{[-i|--input-file]}} {{URLs.txt}}",
+    "content": "wget {{[-P|--directory-prefix]}} {{路径/到/目录}} {{[-i|--input-file]}} {{URLs.txt}}",
     "group": "通用工具 (Common)",
     "description": "wget: 从网络上下载文件。 支持 HTTP，HTTPS 和 FTP。 另请参阅：`wcurl`, `curl`。 (将指定文件中所有列出的 URL 下载到一个目录中)",
     "tags": [
@@ -2754,6 +2754,21 @@
     "tags": [
       "common",
       "autossh",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-gh-co-0",
+    "type": "command",
+    "title": "gh-co - 查看原命令的文档",
+    "content": "tldr gh pr",
+    "group": "通用工具 (Common)",
+    "description": "gh-co: 此命令为 `gh pr checkout` 的别名。 (查看原命令的文档)",
+    "tags": [
+      "common",
+      "gh-co",
       "tldr",
       "zh"
     ],
@@ -4128,7 +4143,7 @@
     "id": "tldr-zh-common-vlc-0",
     "type": "command",
     "title": "vlc - 播放一个文件",
-    "content": "vlc {{文件名}}",
+    "content": "vlc {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "vlc: 跨平台多媒体播放器。 另请参阅：`mpv`, `mplayer`, `ytfzf`。 (播放一个文件)",
     "tags": [
@@ -4143,7 +4158,7 @@
     "id": "tldr-zh-common-vlc-1",
     "type": "command",
     "title": "vlc - 全屏播放",
-    "content": "vlc --fullscreen {{文件名}}",
+    "content": "vlc --fullscreen {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "vlc: 跨平台多媒体播放器。 另请参阅：`mpv`, `mplayer`, `ytfzf`。 (全屏播放)",
     "tags": [
@@ -4158,7 +4173,7 @@
     "id": "tldr-zh-common-vlc-2",
     "type": "command",
     "title": "vlc - 静音播放",
-    "content": "vlc --no-audio {{文件名}}",
+    "content": "vlc --no-audio {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "vlc: 跨平台多媒体播放器。 另请参阅：`mpv`, `mplayer`, `ytfzf`。 (静音播放)",
     "tags": [
@@ -4173,7 +4188,7 @@
     "id": "tldr-zh-common-vlc-3",
     "type": "command",
     "title": "vlc - 循环播放",
-    "content": "vlc --loop {{文件名}}",
+    "content": "vlc --loop {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "vlc: 跨平台多媒体播放器。 另请参阅：`mpv`, `mplayer`, `ytfzf`。 (循环播放)",
     "tags": [
@@ -4293,7 +4308,7 @@
     "id": "tldr-zh-common-firefox-6",
     "type": "command",
     "title": "firefox - 使用特定的配置文件允许多个单独的 Firefox 实例同时运行",
-    "content": "firefox --profile {{路径/到/文件夹}} {{https://example.com/}}",
+    "content": "firefox --profile {{路径/到/目录}} {{https://example.com/}}",
     "group": "通用工具 (Common)",
     "description": "firefox: 一个自由、开源的网络浏览器。 (使用特定的配置文件允许多个单独的 Firefox 实例同时运行)",
     "tags": [
@@ -4503,7 +4518,7 @@
     "id": "tldr-zh-common-nvim-0",
     "type": "command",
     "title": "nvim - 打开文件",
-    "content": "nvim {{path/to/file}}",
+    "content": "nvim {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "nvim: Neovim，基于 Vim 的代码编辑器，使用多种不同的模式来修改文本。 在普通模式（normal mode）下，按下 `` 键以进入插入模式（insert mode）。通过 `` 或 `` 返回普通模式。普通模式下不支持一般的文本输入。 另请参阅：`vim`, `vimtutor`, `vimdiff`。 (打开文件)",
     "tags": [
@@ -5328,7 +5343,7 @@
     "id": "tldr-zh-common-bower-1",
     "type": "command",
     "title": "bower - 安装一个或者多个依赖到 `bower_components` 目录",
-    "content": "bower install {{包名1 包名2 ...}}",
+    "content": "bower install {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "bower: 前端 web 开发的包管理优化工具。 一个包可以是 GitHub 中 user/repo 的缩写，一个 Git 端口，一个 URL 链接或者一个已注册的包。 (安装一个或者多个依赖到 `bower_components` 目录)",
     "tags": [
@@ -5343,7 +5358,7 @@
     "id": "tldr-zh-common-bower-2",
     "type": "command",
     "title": "bower - 从本地的 `bower_components` 目录卸载依赖",
-    "content": "bower uninstall {{包名1 包名2 ...}}",
+    "content": "bower uninstall {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "bower: 前端 web 开发的包管理优化工具。 一个包可以是 GitHub 中 user/repo 的缩写，一个 Git 端口，一个 URL 链接或者一个已注册的包。 (从本地的 `bower_components` 目录卸载依赖)",
     "tags": [
@@ -5388,7 +5403,7 @@
     "id": "tldr-zh-common-bower-5",
     "type": "command",
     "title": "bower - 安装时候指定依赖的版本号，并添加到 `bower.json`",
-    "content": "bower install {{local_name}}={{package}}#{{version}} --save",
+    "content": "bower install {{local_name}}={{软件包}}#{{version}} --save",
     "group": "通用工具 (Common)",
     "description": "bower: 前端 web 开发的包管理优化工具。 一个包可以是 GitHub 中 user/repo 的缩写，一个 Git 端口，一个 URL 链接或者一个已注册的包。 (安装时候指定依赖的版本号，并添加到 `bower.json`)",
     "tags": [
@@ -5403,7 +5418,7 @@
     "id": "tldr-zh-common-bower-6",
     "type": "command",
     "title": "bower - 显示 bower 指令的帮助信息",
-    "content": "bower help {{指令}}",
+    "content": "bower help {{命令}}",
     "group": "通用工具 (Common)",
     "description": "bower: 前端 web 开发的包管理优化工具。 一个包可以是 GitHub 中 user/repo 的缩写，一个 Git 端口，一个 URL 链接或者一个已注册的包。 (显示 bower 指令的帮助信息)",
     "tags": [
@@ -5493,7 +5508,7 @@
     "id": "tldr-zh-common-x-tping-1",
     "type": "command",
     "title": "x-tping - Ping 指定主机的特定端口",
-    "content": "x tping {{host}}:{{port}}",
+    "content": "x tping {{host}}:{{端口}}",
     "group": "通用工具 (Common)",
     "description": "x-tping: 通过 TCP 协议 ping 主机以检查其可达性。 (Ping 指定主机的特定端口)",
     "tags": [
@@ -5523,7 +5538,7 @@
     "id": "tldr-zh-common-x-tping-3",
     "type": "command",
     "title": "x-tping - 以柱状图形式显示结果",
-    "content": "x tping {{[-b|--bar]}} {{host}}:{{port}}",
+    "content": "x tping {{[-b|--bar]}} {{host}}:{{端口}}",
     "group": "通用工具 (Common)",
     "description": "x-tping: 通过 TCP 协议 ping 主机以检查其可达性。 (以柱状图形式显示结果)",
     "tags": [
@@ -5730,10 +5745,115 @@
     "source": "official"
   },
   {
+    "id": "tldr-zh-common-git-restore-0",
+    "type": "command",
+    "title": "git-restore - 将指定文件恢复为暂存区中的版本，丢弃未暂存的更改",
+    "content": "git restore {{路径/到/文件}}",
+    "group": "通用工具 (Common)",
+    "description": "git-restore: 恢复工作区中的文件。需要 Git 2.23 或更高版本。 另请参阅：`git checkout`, `git reset`。 (将指定文件恢复为暂存区中的版本，丢弃未暂存的更改)",
+    "tags": [
+      "common",
+      "git-restore",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-restore-1",
+    "type": "command",
+    "title": "git-restore - 将指定文件恢复为指定提交中的版本，丢弃未暂存的更改",
+    "content": "git restore {{[-s|--source]}} {{提交}} {{路径/到/文件}}",
+    "group": "通用工具 (Common)",
+    "description": "git-restore: 恢复工作区中的文件。需要 Git 2.23 或更高版本。 另请参阅：`git checkout`, `git reset`。 (将指定文件恢复为指定提交中的版本，丢弃未暂存的更改)",
+    "tags": [
+      "common",
+      "git-restore",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-restore-2",
+    "type": "command",
+    "title": "git-restore - 丢弃所有已跟踪文件的未暂存更改",
+    "content": "git restore :/",
+    "group": "通用工具 (Common)",
+    "description": "git-restore: 恢复工作区中的文件。需要 Git 2.23 或更高版本。 另请参阅：`git checkout`, `git reset`。 (丢弃所有已跟踪文件的未暂存更改)",
+    "tags": [
+      "common",
+      "git-restore",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-restore-3",
+    "type": "command",
+    "title": "git-restore - 取消暂存指定文件",
+    "content": "git restore {{[-S|--staged]}} {{路径/到/文件}}",
+    "group": "通用工具 (Common)",
+    "description": "git-restore: 恢复工作区中的文件。需要 Git 2.23 或更高版本。 另请参阅：`git checkout`, `git reset`。 (取消暂存指定文件)",
+    "tags": [
+      "common",
+      "git-restore",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-restore-4",
+    "type": "command",
+    "title": "git-restore - 取消暂存所有文件",
+    "content": "git restore {{[-S|--staged]}} :/",
+    "group": "通用工具 (Common)",
+    "description": "git-restore: 恢复工作区中的文件。需要 Git 2.23 或更高版本。 另请参阅：`git checkout`, `git reset`。 (取消暂存所有文件)",
+    "tags": [
+      "common",
+      "git-restore",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-restore-5",
+    "type": "command",
+    "title": "git-restore - 丢弃文件中所有已暂存和未暂存的更改",
+    "content": "git restore {{[-W|--worktree]}} {{[-S|--staged]}} :/",
+    "group": "通用工具 (Common)",
+    "description": "git-restore: 恢复工作区中的文件。需要 Git 2.23 或更高版本。 另请参阅：`git checkout`, `git reset`。 (丢弃文件中所有已暂存和未暂存的更改)",
+    "tags": [
+      "common",
+      "git-restore",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-restore-6",
+    "type": "command",
+    "title": "git-restore - 交互式选择要恢复的文件片段",
+    "content": "git restore {{[-p|--patch]}}",
+    "group": "通用工具 (Common)",
+    "description": "git-restore: 恢复工作区中的文件。需要 Git 2.23 或更高版本。 另请参阅：`git checkout`, `git reset`。 (交互式选择要恢复的文件片段)",
+    "tags": [
+      "common",
+      "git-restore",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-zh-common-apktool-0",
     "type": "command",
     "title": "apktool - 反编译",
-    "content": "apktool d {{应用}}.apk",
+    "content": "apktool d {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "apktool: APK 文件反编译工具。 (反编译)",
     "tags": [
@@ -5793,7 +5913,7 @@
     "id": "tldr-zh-common-javap-1",
     "type": "command",
     "title": "javap - 反汇编并列出一个内置类文件",
-    "content": "javap java.{{包}}.{{类}}",
+    "content": "javap java.{{软件包}}.{{类}}",
     "group": "通用工具 (Common)",
     "description": "javap: 反汇编类文件并列出它们。 (反汇编并列出一个内置类文件)",
     "tags": [
@@ -5883,7 +6003,7 @@
     "id": "tldr-zh-common-base64-3",
     "type": "command",
     "title": "base64 - 从标准输入编码",
-    "content": "{{某指令}} | base64",
+    "content": "{{命令}} | base64",
     "group": "通用工具 (Common)",
     "description": "base64: 将文件或标准输入编码到 Base64 或从 Base64 解码为标准输出。 (从标准输入编码)",
     "tags": [
@@ -5898,7 +6018,7 @@
     "id": "tldr-zh-common-base64-4",
     "type": "command",
     "title": "base64 - 将标准输入解码",
-    "content": "{{某指令}} | base64 {{[-d|--decode]}}",
+    "content": "{{命令}} | base64 {{[-d|--decode]}}",
     "group": "通用工具 (Common)",
     "description": "base64: 将文件或标准输入编码到 Base64 或从 Base64 解码为标准输出。 (将标准输入解码)",
     "tags": [
@@ -5928,7 +6048,7 @@
     "id": "tldr-zh-common-uv-1",
     "type": "command",
     "title": "uv - 在具有指定名称的目录中创建一个新的 Python 项目",
-    "content": "uv init {{项目名称}}",
+    "content": "uv init {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "uv: 一个快速的 Python 软件包和项目管理器。 此命令也有关于其子命令的文件，例如：`tool` 和 `python`。 (在具有指定名称的目录中创建一个新的 Python 项目)",
     "tags": [
@@ -7908,7 +8028,7 @@
     "id": "tldr-zh-common-mkfile-1",
     "type": "command",
     "title": "mkfile - 创建给定大小和单位的文件（bytes, KB, MB, GB）",
-    "content": "mkfile -n {{大小}}{{b|k|m|g}} {{文件名}}",
+    "content": "mkfile -n {{大小}}{{b|k|m|g}} {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "mkfile: 创建一个或多个任意大小的空文件。 (创建给定大小和单位的文件（bytes, KB, MB, GB）)",
     "tags": [
@@ -8043,7 +8163,7 @@
     "id": "tldr-zh-common-jf-2",
     "type": "command",
     "title": "jf - 在给定的仓库和目录中搜索制品",
-    "content": "jf rt search --recursive {{仓库名称}}/{{路径}}/",
+    "content": "jf rt search --recursive {{仓库名称}}/{{路径/到/目录}}/",
     "group": "通用工具 (Common)",
     "description": "jf: 与 JFrog 产品进行交互，比如 Artifactory、Xray、Distribution、Pipelines 和 Mission Control。 (在给定的仓库和目录中搜索制品)",
     "tags": [
@@ -8358,7 +8478,7 @@
     "id": "tldr-zh-common-7z-0",
     "type": "command",
     "title": "7z - 归档一个文件或目录",
-    "content": "7z a {{归档文件.7z}} {{文件或目录}}",
+    "content": "7z a {{归档文件.7z}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7z: 一个高压缩率的文件归档器。 (归档一个文件或目录)",
     "tags": [
@@ -8433,7 +8553,7 @@
     "id": "tldr-zh-common-7z-5",
     "type": "command",
     "title": "7z - 使用指定的类型来归档文件",
-    "content": "7z a -t{{7z|bzip2|gzip|lzip|tar|zip}} {{归档文件}} {{文件或目录}}",
+    "content": "7z a -t{{7z|bzip2|gzip|lzip|tar|zip}} {{归档文件}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7z: 一个高压缩率的文件归档器。 (使用指定的类型来归档文件)",
     "tags": [
@@ -8463,7 +8583,7 @@
     "id": "tldr-zh-common-7z-7",
     "type": "command",
     "title": "7z - 设置压缩级别（数字越高表示压缩越多，但速度更慢）",
-    "content": "7z a {{归档文件.7z}} -mx={{0|1|3|5|7|9}} {{文件或目录}}",
+    "content": "7z a {{归档文件.7z}} -mx={{0|1|3|5|7|9}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7z: 一个高压缩率的文件归档器。 (设置压缩级别（数字越高表示压缩越多，但速度更慢）)",
     "tags": [
@@ -10713,7 +10833,7 @@
     "id": "tldr-zh-common-cargo-vendor-0",
     "type": "command",
     "title": "cargo-vendor - 将依赖项存储到指定目录，并配置在当前项目中使用这些存储的源代码",
-    "content": "cargo vendor {{path/to/directory}} >.cargo/config.toml",
+    "content": "cargo vendor {{路径/到/目录}} >.cargo/config.toml",
     "group": "通用工具 (Common)",
     "description": "cargo-vendor: 将项目的所有依赖项存储到指定目录中（默认为 `vendor`）。 (将依赖项存储到指定目录，并配置在当前项目中使用这些存储的源代码)",
     "tags": [
@@ -11058,7 +11178,7 @@
     "id": "tldr-zh-common-androguard-2",
     "type": "command",
     "title": "androguard - 反编译 Java 代码",
-    "content": "androguard decompile {{路径/至/应用}}.apk --output {{路径/至/目录}}",
+    "content": "androguard decompile {{路径/至/应用}}.apk --output {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "androguard: 使用 Python 编写的一款针对安卓应用的逆向工程工具。 (反编译 Java 代码)",
     "tags": [
@@ -11553,7 +11673,7 @@
     "id": "tldr-zh-common-gpg-zip-0",
     "type": "command",
     "title": "gpg-zip - 使用密码将一个目录加密为`archive.gpg`",
-    "content": "gpg-zip {{[-c|--symmetric]}} {{[-o|--output]}} {{archive.gpg}} {{path/to/directory}}",
+    "content": "gpg-zip {{[-c|--symmetric]}} {{[-o|--output]}} {{archive.gpg}} {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "gpg-zip: 使用`GPG`加密存档中的文件和目录。 (使用密码将一个目录加密为`archive.gpg`)",
     "tags": [
@@ -12843,7 +12963,7 @@
     "id": "tldr-zh-common-imgcat-0",
     "type": "command",
     "title": "imgcat - 在命令行上显示图像",
-    "content": "imgcat {{文件名}}",
+    "content": "imgcat {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "imgcat: 直接在命令行上显示图像的实用程序。 需要兼容的终端软件，如 iTerm2。 (在命令行上显示图像)",
     "tags": [
@@ -14148,7 +14268,7 @@
     "id": "tldr-zh-common-rustup-toolchain-3",
     "type": "command",
     "title": "rustup-toolchain - 通过创建符号链接来创建自定义工具链",
-    "content": "rustup toolchain link {{自定义工具链名称}} {{path/to/directory}}",
+    "content": "rustup toolchain link {{自定义工具链名称}} {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "rustup-toolchain: 管理 Rust 工具链。 有关工具链的更多信息，请参见 `rustup help toolchain`。 (通过创建符号链接来创建自定义工具链)",
     "tags": [
@@ -14193,7 +14313,7 @@
     "id": "tldr-zh-common-ninja-2",
     "type": "command",
     "title": "ninja - 在指定的目录中构建一个程序",
-    "content": "ninja -C {{路径}}",
+    "content": "ninja -C {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "ninja: 一个快速的构建系统。 (在指定的目录中构建一个程序)",
     "tags": [
@@ -15855,6 +15975,126 @@
     "source": "official"
   },
   {
+    "id": "tldr-zh-common-git-stash-0",
+    "type": "command",
+    "title": "git-stash - 贮藏当前未提交的更改",
+    "content": "git stash",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (贮藏当前未提交的更改)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-stash-1",
+    "type": "command",
+    "title": "git-stash - 贮藏当前更改，包括新增的未跟踪文件",
+    "content": "git stash {{[-u|--include-untracked]}}",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (贮藏当前更改，包括新增的未跟踪文件)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-stash-2",
+    "type": "command",
+    "title": "git-stash - 交互式选择要贮藏的更改片段",
+    "content": "git stash {{[-p|--patch]}}",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (交互式选择要贮藏的更改片段)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-stash-3",
+    "type": "command",
+    "title": "git-stash - 列出所有贮藏条目",
+    "content": "git stash list",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (列出所有贮藏条目)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-stash-4",
+    "type": "command",
+    "title": "git-stash - 以补丁形式显示贮藏内容与贮藏时的提交之间的差异",
+    "content": "git stash show {{[-p|--patch]}}",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (以补丁形式显示贮藏内容与贮藏时的提交之间的差异)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-stash-5",
+    "type": "command",
+    "title": "git-stash - 应用贮藏条目，若没有冲突则从列表中移除该条目",
+    "content": "git stash pop",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (应用贮藏条目，若没有冲突则从列表中移除该条目)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-stash-6",
+    "type": "command",
+    "title": "git-stash - 删除最新的贮藏条目",
+    "content": "git stash drop",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (删除最新的贮藏条目)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-git-stash-7",
+    "type": "command",
+    "title": "git-stash - 删除所有贮藏条目",
+    "content": "git stash clear",
+    "group": "通用工具 (Common)",
+    "description": "git-stash: 将本地 Git 更改临时保存到贮藏区。 (删除所有贮藏条目)",
+    "tags": [
+      "common",
+      "git-stash",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-zh-common-git-column-0",
     "type": "command",
     "title": "git-column - 将标准输入内容格式化为多列显示",
@@ -15978,7 +16218,7 @@
     "id": "tldr-zh-common-jupyter-1",
     "type": "command",
     "title": "jupyter - 打开一个特定的 Jupyter notebook",
-    "content": "jupyter notebook {{示例}}.ipynb",
+    "content": "jupyter notebook {{路径/到/文件}}.ipynb",
     "group": "通用工具 (Common)",
     "description": "jupyter: 用于创建和共享包含代码、可视化和笔记的文档的 Web 应用程序。 主要用于数据分析、科学计算和机器学习。 (打开一个特定的 Jupyter notebook)",
     "tags": [
@@ -15993,7 +16233,7 @@
     "id": "tldr-zh-common-jupyter-2",
     "type": "command",
     "title": "jupyter - 将特定 Jupyter notebook 导出为其他格式",
-    "content": "jupyter nbconvert --to {{html|markdown|pdf|script}} {{示例}}.ipynb",
+    "content": "jupyter nbconvert --to {{html|markdown|pdf|script}} {{路径/到/文件}}.ipynb",
     "group": "通用工具 (Common)",
     "description": "jupyter: 用于创建和共享包含代码、可视化和笔记的文档的 Web 应用程序。 主要用于数据分析、科学计算和机器学习。 (将特定 Jupyter notebook 导出为其他格式)",
     "tags": [
@@ -17343,7 +17583,7 @@
     "id": "tldr-zh-common-yes-1",
     "type": "command",
     "title": "yes - 重复输出“消息”",
-    "content": "yes {{消息}}",
+    "content": "yes {{值}}",
     "group": "通用工具 (Common)",
     "description": "yes: 重复输出某些内容。 此命令通常用于对安装命令（如 `apt-get`）每个提示回答是。 (重复输出“消息”)",
     "tags": [
@@ -18198,7 +18438,7 @@
     "id": "tldr-zh-common-duf-2",
     "type": "command",
     "title": "duf - 只显示指定的设备或挂载点",
-    "content": "duf {{路径/到/文件夹1 路径/到/文件夹2 ...}}",
+    "content": "duf {{路径/到/目录1 路径/到/目录2 ...}}",
     "group": "通用工具 (Common)",
     "description": "duf: 磁盘占用/空闲实用工具。 另请参阅：`ncdu`, `df`。 (只显示指定的设备或挂载点)",
     "tags": [
@@ -18903,7 +19143,7 @@
     "id": "tldr-zh-common-man-0",
     "type": "command",
     "title": "man - 展示一条命令的使用手册分页",
-    "content": "man {{command}}",
+    "content": "man {{命令}}",
     "group": "通用工具 (Common)",
     "description": "man: 展示手册分页 (manual page)。 另请参阅：`whatis`, `apropos`。 (展示一条命令的使用手册分页)",
     "tags": [
@@ -18918,7 +19158,7 @@
     "id": "tldr-zh-common-man-1",
     "type": "command",
     "title": "man - 在浏览器中打开一条命令的使用手册分页 (`$BROWSER` 环境变量可以替换 `=browser_name`)",
-    "content": "man {{[-H|--html=]}}{{browser_name}} {{command}}",
+    "content": "man {{[-H|--html=]}}{{browser_name}} {{命令}}",
     "group": "通用工具 (Common)",
     "description": "man: 展示手册分页 (manual page)。 另请参阅：`whatis`, `apropos`。 (在浏览器中打开一条命令的使用手册分页 (`$BROWSER` 环境变量可以替换 `=browser_name`))",
     "tags": [
@@ -18933,7 +19173,7 @@
     "id": "tldr-zh-common-man-2",
     "type": "command",
     "title": "man - 从第七章节展示一条命令的使用手册分页",
-    "content": "man 7 {{command}}",
+    "content": "man 7 {{命令}}",
     "group": "通用工具 (Common)",
     "description": "man: 展示手册分页 (manual page)。 另请参阅：`whatis`, `apropos`。 (从第七章节展示一条命令的使用手册分页)",
     "tags": [
@@ -18948,7 +19188,7 @@
     "id": "tldr-zh-common-man-3",
     "type": "command",
     "title": "man - 列表展示一条命令的所有可用章节",
-    "content": "man {{[-f|--whatis]}} {{command}}",
+    "content": "man {{[-f|--whatis]}} {{命令}}",
     "group": "通用工具 (Common)",
     "description": "man: 展示手册分页 (manual page)。 另请参阅：`whatis`, `apropos`。 (列表展示一条命令的所有可用章节)",
     "tags": [
@@ -18978,7 +19218,7 @@
     "id": "tldr-zh-common-man-5",
     "type": "command",
     "title": "man - 展示使用手册分页的位置, 而不是手册分页本身",
-    "content": "man {{[-w|--where]}} {{command}}",
+    "content": "man {{[-w|--where]}} {{命令}}",
     "group": "通用工具 (Common)",
     "description": "man: 展示手册分页 (manual page)。 另请参阅：`whatis`, `apropos`。 (展示使用手册分页的位置, 而不是手册分页本身)",
     "tags": [
@@ -18993,7 +19233,7 @@
     "id": "tldr-zh-common-man-6",
     "type": "command",
     "title": "man - 使用特定的语言来展示使用手册分页",
-    "content": "man {{[-L|--locale]}} {{locale}} {{command}}",
+    "content": "man {{[-L|--locale]}} {{locale}} {{命令}}",
     "group": "通用工具 (Common)",
     "description": "man: 展示手册分页 (manual page)。 另请参阅：`whatis`, `apropos`。 (使用特定的语言来展示使用手册分页)",
     "tags": [
@@ -20958,7 +21198,7 @@
     "id": "tldr-zh-common-view-0",
     "type": "command",
     "title": "view - 打开文件",
-    "content": "view {{file}}",
+    "content": "view {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "view: `vim` 的只读版本。 等效于 `vim -R`。 (打开文件)",
     "tags": [
@@ -21243,7 +21483,7 @@
     "id": "tldr-zh-common-cargo-test-4",
     "type": "command",
     "title": "cargo-test - 为特定包运行测试",
-    "content": "cargo {{[t|test]}} {{[-p|--package]}} {{包名}}",
+    "content": "cargo {{[t|test]}} {{[-p|--package]}} {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "cargo-test: 执行 Rust 包的单元测试和集成测试。 (为特定包运行测试)",
     "tags": [
@@ -22983,7 +23223,7 @@
     "id": "tldr-zh-common-usql-3",
     "type": "command",
     "title": "usql - [交互式] 在 `usql` 提示符下运行一个 SQL 命令",
-    "content": "{{sql命令}}",
+    "content": "{{命令}}",
     "group": "通用工具 (Common)",
     "description": "usql: 通用 SQL 数据库的命令行界面。 ([交互式] 在 `usql` 提示符下运行一个 SQL 命令)",
     "tags": [
@@ -23073,7 +23313,7 @@
     "id": "tldr-zh-common-nix-eval-2",
     "type": "command",
     "title": "nix-eval - 从指定文件中评估 Nix 表达式",
-    "content": "nix eval --file {{文件路径}}",
+    "content": "nix eval --file {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "nix-eval: 评估 Nix 表达式并将结果输出到标准输出。 (从指定文件中评估 Nix 表达式)",
     "tags": [
@@ -24663,7 +24903,7 @@
     "id": "tldr-zh-common-adb-3",
     "type": "command",
     "title": "adb - 将 Android 应用程序推送到模拟器 / 设备",
-    "content": "adb install -r {{路径/到/应用}}.apk",
+    "content": "adb install -r {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "adb: 安卓调试桥：与 Android 模拟器或已连接的 Android 设备通信。 此命令也有关于其子命令的文件，例如：`shell`。 (将 Android 应用程序推送到模拟器 / 设备)",
     "tags": [
@@ -24888,7 +25128,7 @@
     "id": "tldr-zh-common-ssh-1",
     "type": "command",
     "title": "ssh - 使用特定身份（私钥）连接到远程服务器",
-    "content": "ssh -i {{路径/到/私钥文件}} {{用户名}}@{{远程主机地址}}",
+    "content": "ssh {{用户名}}@{{远程主机地址}} -i {{路径/到/私钥文件}}",
     "group": "通用工具 (Common)",
     "description": "ssh: 安全 Shell 是一种用于安全登录远程系统的协议。 它可用于在远程服务器上记录或执行命令。 (使用特定身份（私钥）连接到远程服务器)",
     "tags": [
@@ -24933,7 +25173,7 @@
     "id": "tldr-zh-common-ssh-4",
     "type": "command",
     "title": "ssh - SSH 隧道：动态端口转发（`localhost:1080` 上的 SOCKS 代理）",
-    "content": "ssh -D {{1080}} {{用户名}}@{{远程主机地址}}",
+    "content": "ssh {{用户名}}@{{远程主机地址}} -D {{1080}}",
     "group": "通用工具 (Common)",
     "description": "ssh: 安全 Shell 是一种用于安全登录远程系统的协议。 它可用于在远程服务器上记录或执行命令。 (SSH 隧道：动态端口转发（`localhost:1080` 上的 SOCKS 代理）)",
     "tags": [
@@ -24948,7 +25188,7 @@
     "id": "tldr-zh-common-ssh-5",
     "type": "command",
     "title": "ssh - SSH 隧道：转发特定端口（`localhost:9999` 到 `example.org:80`）以及禁用伪终端分配和远程命令的执行",
-    "content": "ssh -L {{9999}}:{{example.org}}:{{80}} -N -T {{用户名}}@{{远程主机地址}}",
+    "content": "ssh {{用户名}}@{{远程主机地址}} -L {{9999}}:example.org:{{80}} -N -T",
     "group": "通用工具 (Common)",
     "description": "ssh: 安全 Shell 是一种用于安全登录远程系统的协议。 它可用于在远程服务器上记录或执行命令。 (SSH 隧道：转发特定端口（`localhost:9999` 到 `example.org:80`）以及禁用伪终端分配和远程命令的执行)",
     "tags": [
@@ -24963,7 +25203,7 @@
     "id": "tldr-zh-common-ssh-6",
     "type": "command",
     "title": "ssh - SSH 转发：通过跳转主机连接到远程服务器（可以指定多个跳转，以逗号分隔）",
-    "content": "ssh -J {{用户名}}@{{跳转主机地址}} {{用户名}}@{{远程主机地址}}",
+    "content": "ssh {{用户名}}@{{远程主机地址}} -J {{用户名}}@{{跳转主机地址}}",
     "group": "通用工具 (Common)",
     "description": "ssh: 安全 Shell 是一种用于安全登录远程系统的协议。 它可用于在远程服务器上记录或执行命令。 (SSH 转发：通过跳转主机连接到远程服务器（可以指定多个跳转，以逗号分隔）)",
     "tags": [
@@ -25218,7 +25458,7 @@
     "id": "tldr-zh-common-nix-build.3-2",
     "type": "command",
     "title": "nix-build.3 - 构建某目录中 Flake 的默认包",
-    "content": "nix build {{目录路径}}",
+    "content": "nix build {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "nix-build.3: 构建 Nix 表达式（尽可能从缓存下载）。 另请参阅：`nix-build`, `nix flake`。 (构建某目录中 Flake 的默认包)",
     "tags": [
@@ -27963,7 +28203,7 @@
     "id": "tldr-zh-common-javadoc-0",
     "type": "command",
     "title": "javadoc - 生成 Java 源代码的文档并将结果保存在文件夹中",
-    "content": "javadoc -d {{path/to/directory}}/ {{path/to/java_source_code}}",
+    "content": "javadoc -d {{路径/到/目录}}/ {{path/to/java_source_code}}",
     "group": "通用工具 (Common)",
     "description": "javadoc: 从源代码以 HTML 格式生成 Java API 文档。 (生成 Java 源代码的文档并将结果保存在文件夹中)",
     "tags": [
@@ -28488,7 +28728,7 @@
     "id": "tldr-zh-common-q-4",
     "type": "command",
     "title": "q - 在列 `c1` 上连接两个文件（在例子中别名为 `f1` 和 `f2`）",
-    "content": "q \"SELECT * FROM {{路径/到/文件1}} f1 JOIN {{路径/到/文件2}} f2 ON (f1.c1 = f2.c1)\"",
+    "content": "q \"SELECT * FROM {{路径/到/文件}} f1 JOIN {{路径/到/文件2}} f2 ON (f1.c1 = f2.c1)\"",
     "group": "通用工具 (Common)",
     "description": "q: 在 CSV 和 TSV 文件上执行类似 SQL 的查询。 (在列 `c1` 上连接两个文件（在例子中别名为 `f1` 和 `f2`）)",
     "tags": [
@@ -30468,7 +30708,7 @@
     "id": "tldr-zh-common-spf-0",
     "type": "command",
     "title": "spf - 使用指定路径启动 `spf`",
-    "content": "spf {{path/to/directory}}",
+    "content": "spf {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "spf: superfile - 现代终端文件管理器。 (使用指定路径启动 `spf`)",
     "tags": [
@@ -30483,7 +30723,7 @@
     "id": "tldr-zh-common-spf-1",
     "type": "command",
     "title": "spf - 使用多个路径启动 `spf`",
-    "content": "spf {{path/to/directory1 path/to/directory2 ...}}",
+    "content": "spf {{路径/到/目录1 路径/到/目录2 ...}}",
     "group": "通用工具 (Common)",
     "description": "spf: superfile - 现代终端文件管理器。 (使用多个路径启动 `spf`)",
     "tags": [
@@ -30843,7 +31083,7 @@
     "id": "tldr-zh-common-vim-0",
     "type": "command",
     "title": "vim - 打开文档",
-    "content": "vim {{文件}}",
+    "content": "vim {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "vim: Vi IMproved，一个程序员的文本编辑器，提供为不同类型的文档修改设计的多种模式。 按 `` 进入插入模式。`` 返回正常模式，正常模式允许使用 Vim 命令。 另请参阅：`vimdiff`, `vimtutor`, `nvim`, `gvim`。 (打开文档)",
     "tags": [
@@ -30858,7 +31098,7 @@
     "id": "tldr-zh-common-vim-1",
     "type": "command",
     "title": "vim - 打开文件的指定行数",
-    "content": "vim +{{行数}} {{文件}}",
+    "content": "vim +{{行数}} {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "vim: Vi IMproved，一个程序员的文本编辑器，提供为不同类型的文档修改设计的多种模式。 按 `` 进入插入模式。`` 返回正常模式，正常模式允许使用 Vim 命令。 另请参阅：`vimdiff`, `vimtutor`, `nvim`, `gvim`。 (打开文件的指定行数)",
     "tags": [
@@ -30993,7 +31233,7 @@
     "id": "tldr-zh-common-airpaste-2",
     "type": "command",
     "title": "airpaste - 发送文件",
-    "content": "airpaste <{{文件的路径}}",
+    "content": "airpaste <{{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "airpaste: 在同一网络下共享信息和文件。 (发送文件)",
     "tags": [
@@ -31008,7 +31248,7 @@
     "id": "tldr-zh-common-airpaste-3",
     "type": "command",
     "title": "airpaste - 接收文件",
-    "content": "airpaste >{{文件的路径}}",
+    "content": "airpaste >{{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "airpaste: 在同一网络下共享信息和文件。 (接收文件)",
     "tags": [
@@ -31773,7 +32013,7 @@
     "id": "tldr-zh-common-adguardhome-2",
     "type": "command",
     "title": "adguardhome - 设置存储数据的工作目录",
-    "content": "AdGuardHome --work-dir {{工作目录/路径}}",
+    "content": "AdGuardHome --work-dir {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "adguardhome: 一款全网广告拦截与反跟踪软件。 (设置存储数据的工作目录)",
     "tags": [
@@ -32343,7 +32583,7 @@
     "id": "tldr-zh-common-eza-4",
     "type": "command",
     "title": "eza - 显示文件树，深度为三层",
-    "content": "eza {{[-lT|--long --tree]}} {{[-L|--level]}} {{3}}",
+    "content": "eza {{[-lT|--long --tree]}} {{[-L|--level]}} 3",
     "group": "通用工具 (Common)",
     "description": "eza: 基于 `exa` 构建的现代化、持续维护的 `ls` 替代品。 (显示文件树，深度为三层)",
     "tags": [
@@ -32628,7 +32868,7 @@
     "id": "tldr-zh-common-7zr-0",
     "type": "command",
     "title": "7zr - 归档一个文件或目录",
-    "content": "7zr a {{归档文件.7z}} {{文件或目录}}",
+    "content": "7zr a {{归档文件.7z}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7zr: 一个高压缩率的文件归档器。 类似于 `7z`，只支持 7z 文件。 (归档一个文件或目录)",
     "tags": [
@@ -32718,7 +32958,7 @@
     "id": "tldr-zh-common-7zr-6",
     "type": "command",
     "title": "7zr - 设置压缩级别（数字越高表示压缩越多，但速度更慢）",
-    "content": "7zr a {{归档文件.7z}} -mx={{0|1|3|5|7|9}} {{文件或目录}}",
+    "content": "7zr a {{归档文件.7z}} -mx={{0|1|3|5|7|9}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7zr: 一个高压缩率的文件归档器。 类似于 `7z`，只支持 7z 文件。 (设置压缩级别（数字越高表示压缩越多，但速度更慢）)",
     "tags": [
@@ -32898,7 +33138,7 @@
     "id": "tldr-zh-common-7za-0",
     "type": "command",
     "title": "7za - 归档一个文件或目录",
-    "content": "7za a {{归档文件.7z}} {{文件或目录}}",
+    "content": "7za a {{归档文件.7z}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7za: 一个高压缩率的文件归档器。 类似于 `7z`，支持的文档类型更少但跨平台。 (归档一个文件或目录)",
     "tags": [
@@ -32973,7 +33213,7 @@
     "id": "tldr-zh-common-7za-5",
     "type": "command",
     "title": "7za - 使用指定的类型来归档文件",
-    "content": "7za a -t{{7z|bzip2|gzip|lzip|tar|...}} {{归档文件.7z}} {{文件或目录}}",
+    "content": "7za a -t{{7z|bzip2|gzip|lzip|tar|...}} {{归档文件.7z}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7za: 一个高压缩率的文件归档器。 类似于 `7z`，支持的文档类型更少但跨平台。 (使用指定的类型来归档文件)",
     "tags": [
@@ -33003,7 +33243,7 @@
     "id": "tldr-zh-common-7za-7",
     "type": "command",
     "title": "7za - 设置压缩级别（数字越高表示压缩越多，但速度更慢）",
-    "content": "7za a {{归档文件.7z}} -mx={{0|1|3|5|7|9}} {{文件或目录}}",
+    "content": "7za a {{归档文件.7z}} -mx={{0|1|3|5|7|9}} {{路径/到/文件或目录}}",
     "group": "通用工具 (Common)",
     "description": "7za: 一个高压缩率的文件归档器。 类似于 `7z`，支持的文档类型更少但跨平台。 (设置压缩级别（数字越高表示压缩越多，但速度更慢）)",
     "tags": [
@@ -33228,7 +33468,7 @@
     "id": "tldr-zh-common-nix-run-2",
     "type": "command",
     "title": "nix-run - 使用提供的参数运行命令",
-    "content": "nix run nixpkgs#{{vim}} -- {{文件路径}}",
+    "content": "nix run nixpkgs#{{vim}} -- {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "nix-run: 从 Nix 软件包配置中运行一个应用程序。 另请参阅：`nix flake`。 (使用提供的参数运行命令)",
     "tags": [
@@ -33468,7 +33708,7 @@
     "id": "tldr-zh-common-apm-0",
     "type": "command",
     "title": "apm - 下载包：<http://atom.io/packages> 和主题 <http://atom.io/themes>",
-    "content": "apm install {{包名}}",
+    "content": "apm install {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "apm: Atom 编辑器的包管理工具。 另请参阅：`atom`。 (下载包：<http://atom.io/packages> 和主题 <http://atom.io/themes>)",
     "tags": [
@@ -33483,7 +33723,7 @@
     "id": "tldr-zh-common-apm-1",
     "type": "command",
     "title": "apm - 移除包 / 主题",
-    "content": "apm remove {{包名}}",
+    "content": "apm remove {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "apm: Atom 编辑器的包管理工具。 另请参阅：`atom`。 (移除包 / 主题)",
     "tags": [
@@ -33498,7 +33738,7 @@
     "id": "tldr-zh-common-apm-2",
     "type": "command",
     "title": "apm - 升级包 / 主题",
-    "content": "apm upgrade {{包名}}",
+    "content": "apm upgrade {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "apm: Atom 编辑器的包管理工具。 另请参阅：`atom`。 (升级包 / 主题)",
     "tags": [
@@ -34308,7 +34548,7 @@
     "id": "tldr-zh-common-adb-install-0",
     "type": "command",
     "title": "adb-install - 向模拟器/设备推送安卓 app",
-    "content": "adb install {{路径/到/应用}}.apk",
+    "content": "adb install {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "adb-install: 安卓调试桥 -Install: 将应用安装包推送到 Android 模拟器或已连接的安卓设备。 (向模拟器/设备推送安卓 app)",
     "tags": [
@@ -34323,7 +34563,7 @@
     "id": "tldr-zh-common-adb-install-1",
     "type": "command",
     "title": "adb-install - 向特定的模拟器/设备推送安卓 app（覆盖 `$ANDROID_SERIAL`）",
-    "content": "adb -s {{序列号}} install {{路径/到/应用}}.apk",
+    "content": "adb -s {{序列号}} install {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "adb-install: 安卓调试桥 -Install: 将应用安装包推送到 Android 模拟器或已连接的安卓设备。 (向特定的模拟器/设备推送安卓 app（覆盖 `$ANDROID_SERIAL`）)",
     "tags": [
@@ -34338,7 +34578,7 @@
     "id": "tldr-zh-common-adb-install-2",
     "type": "command",
     "title": "adb-install - 重装 app, 保持原有数据",
-    "content": "adb install -r {{路径/到/应用}}.apk",
+    "content": "adb install -r {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "adb-install: 安卓调试桥 -Install: 将应用安装包推送到 Android 模拟器或已连接的安卓设备。 (重装 app, 保持原有数据)",
     "tags": [
@@ -34353,7 +34593,7 @@
     "id": "tldr-zh-common-adb-install-3",
     "type": "command",
     "title": "adb-install - 推送一个允许版本代码降级的安卓 app（仅适用于可调试的软件包）",
-    "content": "adb install -d {{路径/到/应用}}.apk",
+    "content": "adb install -d {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "adb-install: 安卓调试桥 -Install: 将应用安装包推送到 Android 模拟器或已连接的安卓设备。 (推送一个允许版本代码降级的安卓 app（仅适用于可调试的软件包）)",
     "tags": [
@@ -34368,7 +34608,7 @@
     "id": "tldr-zh-common-adb-install-4",
     "type": "command",
     "title": "adb-install - 授予 app manifest 中列举的所有权限许可",
-    "content": "adb install -g {{路径/到/应用}}.apk",
+    "content": "adb install -g {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "adb-install: 安卓调试桥 -Install: 将应用安装包推送到 Android 模拟器或已连接的安卓设备。 (授予 app manifest 中列举的所有权限许可)",
     "tags": [
@@ -34383,7 +34623,7 @@
     "id": "tldr-zh-common-adb-install-5",
     "type": "command",
     "title": "adb-install - 快速部署模式，仅更新 APK 更改过的部分",
-    "content": "adb install --fastdeploy {{路径/到/应用}}.apk",
+    "content": "adb install --fastdeploy {{路径/到/文件}}.apk",
     "group": "通用工具 (Common)",
     "description": "adb-install: 安卓调试桥 -Install: 将应用安装包推送到 Android 模拟器或已连接的安卓设备。 (快速部署模式，仅更新 APK 更改过的部分)",
     "tags": [
@@ -35418,7 +35658,7 @@
     "id": "tldr-zh-common-python-5",
     "type": "command",
     "title": "python - 使用 `pip` 安装包",
-    "content": "python -m pip install {{包}}",
+    "content": "python -m pip install {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "python: Python 语言解释器。 (使用 `pip` 安装包)",
     "tags": [
@@ -35568,7 +35808,7 @@
     "id": "tldr-zh-common-aspell-0",
     "type": "command",
     "title": "aspell - 为一个文件做拼写检查",
-    "content": "aspell check {{文件路径}}",
+    "content": "aspell check {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "aspell: 交互式拼写检查工具。 (为一个文件做拼写检查)",
     "tags": [
@@ -35583,7 +35823,7 @@
     "id": "tldr-zh-common-aspell-1",
     "type": "command",
     "title": "aspell - 列出来自标准输入的拼写错误单词",
-    "content": "cat {{文件}} | aspell list",
+    "content": "cat {{路径/到/文件}} | aspell list",
     "group": "通用工具 (Common)",
     "description": "aspell: 交互式拼写检查工具。 (列出来自标准输入的拼写错误单词)",
     "tags": [
@@ -35628,7 +35868,7 @@
     "id": "tldr-zh-common-aspell-4",
     "type": "command",
     "title": "aspell - 列出来自标准输入的拼写错误单词，并且忽略个人单词列表中的单词",
-    "content": "cat {{文件}} | aspell --personal {{个人单词列表.pws}} list",
+    "content": "cat {{路径/到/文件}} | aspell --personal {{个人单词列表.pws}} list",
     "group": "通用工具 (Common)",
     "description": "aspell: 交互式拼写检查工具。 (列出来自标准输入的拼写错误单词，并且忽略个人单词列表中的单词)",
     "tags": [
@@ -35645,7 +35885,7 @@
     "title": "docker-image - 列出本地的 Docker 镜像",
     "content": "docker {{[images|image ls]}}",
     "group": "通用工具 (Common)",
-    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`, `docker image pull`, `docker image rm`。 (列出本地的 Docker 镜像)",
+    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`。 (列出本地的 Docker 镜像)",
     "tags": [
       "common",
       "docker-image",
@@ -35660,7 +35900,7 @@
     "title": "docker-image - 删除未使用的 Docker 镜像",
     "content": "docker image prune",
     "group": "通用工具 (Common)",
-    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`, `docker image pull`, `docker image rm`。 (删除未使用的 Docker 镜像)",
+    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`。 (删除未使用的 Docker 镜像)",
     "tags": [
       "common",
       "docker-image",
@@ -35675,7 +35915,7 @@
     "title": "docker-image - 删除全部的未使用镜像（而不仅仅是那些没有打上标签的镜像）",
     "content": "docker image prune {{[-a|--all]}}",
     "group": "通用工具 (Common)",
-    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`, `docker image pull`, `docker image rm`。 (删除全部的未使用镜像（而不仅仅是那些没有打上标签的镜像）)",
+    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`。 (删除全部的未使用镜像（而不仅仅是那些没有打上标签的镜像）)",
     "tags": [
       "common",
       "docker-image",
@@ -35690,7 +35930,7 @@
     "title": "docker-image - 展示本地 Docker 镜像的历史",
     "content": "docker {{[history|image history]}} {{镜像}}",
     "group": "通用工具 (Common)",
-    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`, `docker image pull`, `docker image rm`。 (展示本地 Docker 镜像的历史)",
+    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`。 (展示本地 Docker 镜像的历史)",
     "tags": [
       "common",
       "docker-image",
@@ -35705,7 +35945,7 @@
     "title": "docker-image - 查看 `docker image rm` 的文档",
     "content": "tldr docker rmi",
     "group": "通用工具 (Common)",
-    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`, `docker image pull`, `docker image rm`。 (查看 `docker image rm` 的文档)",
+    "description": "docker-image: 管理 Docker 镜像。 另请参阅：`docker build`。 (查看 `docker image rm` 的文档)",
     "tags": [
       "common",
       "docker-image",
@@ -36618,7 +36858,7 @@
     "id": "tldr-zh-common-rubocop-1",
     "type": "command",
     "title": "rubocop - 检查一个或多个指定文件或目录",
-    "content": "rubocop {{路径/到/文件1 路径/到/文件2 ...}}",
+    "content": "rubocop {{路径/到/文件或目录1 路径/到/文件或目录2 ...}}",
     "group": "通用工具 (Common)",
     "description": "rubocop: 格式化 Ruby 文件。 (检查一个或多个指定文件或目录)",
     "tags": [
@@ -37704,6 +37944,21 @@
     "tags": [
       "common",
       "ykman-config",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-glab-co-0",
+    "type": "command",
+    "title": "glab-co - 查看原命令的文档",
+    "content": "tldr glab mr",
+    "group": "通用工具 (Common)",
+    "description": "glab-co: 此命令为 `glab mr checkout` 的别名。 (查看原命令的文档)",
+    "tags": [
+      "common",
+      "glab-co",
       "tldr",
       "zh"
     ],
@@ -39528,7 +39783,7 @@
     "id": "tldr-zh-common-rsync-6",
     "type": "command",
     "title": "rsync - 传输目录到运行 `rsyncd` 的远端，并删除目标目录中源目录中不存在的文件",
-    "content": "rsync {{[-r|--recursive]}} --delete rsync://{{host}}:{{路径/到/来源}} {{路径/到/目标}}",
+    "content": "rsync {{[-r|--recursive]}} --delete rsync://{{host}}/{{路径/到/来源}} {{路径/到/目标}}",
     "group": "通用工具 (Common)",
     "description": "rsync: 一种快速，通用，远程（和本地）文件复制工具，默认使用 SSH。 如果要指定远程路径，请使用 `user@host:path/to/file_or_directory`。 (传输目录到运行 `rsyncd` 的远端，并删除目标目录中源目录中不存在的文件)",
     "tags": [
@@ -39543,7 +39798,7 @@
     "id": "tldr-zh-common-rsync-7",
     "type": "command",
     "title": "rsync - 指定本地和远程之间通信方式，使用指定端口，并显示进度条",
-    "content": "rsync {{[-e|--rsh]}} 'ssh -p {{端口}}' --info=progress2 {{host}}:{{路径/到/来源}} {{路径/到/目标}}",
+    "content": "rsync {{[-e|--rsh]}} 'ssh -p {{端口}}' --info progress2 {{host}}:{{路径/到/来源}} {{路径/到/目标}}",
     "group": "通用工具 (Common)",
     "description": "rsync: 一种快速，通用，远程（和本地）文件复制工具，默认使用 SSH。 如果要指定远程路径，请使用 `user@host:path/to/file_or_directory`。 (指定本地和远程之间通信方式，使用指定端口，并显示进度条)",
     "tags": [
@@ -43010,7 +43265,7 @@
     "title": "alias - 列出所有别名",
     "content": "alias",
     "group": "通用工具 (Common)",
-    "description": "alias: 创建别名——用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`。 (列出所有别名)",
+    "description": "alias: 创建别名，用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`, `declare`。 (列出所有别名)",
     "tags": [
       "common",
       "alias",
@@ -43025,7 +43280,7 @@
     "title": "alias - 创建一个通用的别名",
     "content": "alias {{别名}}=\"{{命令}}\"",
     "group": "通用工具 (Common)",
-    "description": "alias: 创建别名——用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`。 (创建一个通用的别名)",
+    "description": "alias: 创建别名，用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`, `declare`。 (创建一个通用的别名)",
     "tags": [
       "common",
       "alias",
@@ -43040,7 +43295,7 @@
     "title": "alias - 通过给定的别名查看它所指代的命令",
     "content": "alias {{别名}}",
     "group": "通用工具 (Common)",
-    "description": "alias: 创建别名——用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`。 (通过给定的别名查看它所指代的命令)",
+    "description": "alias: 创建别名，用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`, `declare`。 (通过给定的别名查看它所指代的命令)",
     "tags": [
       "common",
       "alias",
@@ -43055,7 +43310,7 @@
     "title": "alias - 移除一个别名",
     "content": "unalias {{别名}}",
     "group": "通用工具 (Common)",
-    "description": "alias: 创建别名——用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`。 (移除一个别名)",
+    "description": "alias: 创建别名，用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`, `declare`。 (移除一个别名)",
     "tags": [
       "common",
       "alias",
@@ -43070,7 +43325,7 @@
     "title": "alias - 将 `rm` 转换为交互式命令",
     "content": "alias rm=\"rm --interactive\"",
     "group": "通用工具 (Common)",
-    "description": "alias: 创建别名——用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`。 (将 `rm` 转换为交互式命令)",
+    "description": "alias: 创建别名，用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`, `declare`。 (将 `rm` 转换为交互式命令)",
     "tags": [
       "common",
       "alias",
@@ -43085,7 +43340,7 @@
     "title": "alias - 创建别名 `la` 来指代 `ls --all`",
     "content": "alias la=\"ls --all\"",
     "group": "通用工具 (Common)",
-    "description": "alias: 创建别名——用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`。 (创建别名 `la` 来指代 `ls --all`)",
+    "description": "alias: 创建别名，用给定的字符串指代特定的命令。 别名只会在当前的 shell 会话中生效，除非它们在 shell 的配置文件中被定义，例如`~/.bashrc`。 另请参阅：`unalias`, `declare`。 (创建别名 `la` 来指代 `ls --all`)",
     "tags": [
       "common",
       "alias",
@@ -43179,6 +43434,21 @@
     "tags": [
       "common",
       "yarn",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-docker-restart-0",
+    "type": "command",
+    "title": "docker-restart - 查看原命令的文档",
+    "content": "tldr docker container restart",
+    "group": "通用工具 (Common)",
+    "description": "docker-restart: 此命令为 `docker container restart` 的别名。 (查看原命令的文档)",
+    "tags": [
+      "common",
+      "docker-restart",
       "tldr",
       "zh"
     ],
@@ -43488,7 +43758,7 @@
     "id": "tldr-zh-common-hexo-0",
     "type": "command",
     "title": "hexo - 初始化一个网站",
-    "content": "hexo init {{path/to/directory}}",
+    "content": "hexo init {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "hexo: 快速、简洁且高效的博客框架。 (初始化一个网站)",
     "tags": [
@@ -43773,7 +44043,7 @@
     "id": "tldr-zh-common-docker-container-run-3",
     "type": "command",
     "title": "docker-container-run - 在新容器中传入环境变量并运行指定命令",
-    "content": "docker {{[run|container run]}} {{[-e|--env]}} '{{变量名}}={{变量值}}' {{[-e|--env]}} {{变量名=变量值}} {{镜像}} {{命令}}",
+    "content": "docker {{[run|container run]}} {{[-e|--env]}} '{{变量名}}={{值}}' {{[-e|--env]}} {{变量名=变量值}} {{镜像}} {{命令}}",
     "group": "通用工具 (Common)",
     "description": "docker-container-run: 创建一个新的容器并运行命令。 (在新容器中传入环境变量并运行指定命令)",
     "tags": [
@@ -44133,7 +44403,7 @@
     "id": "tldr-zh-common-git-diff-7",
     "type": "command",
     "title": "git-diff - 将当前分支的某文件与其他分支的对应文件进行对比",
-    "content": "git diff {{分支}}:{{路径/到/文件2}} {{路径/到/文件}}",
+    "content": "git diff {{分支}}:{{路径/到/文件2}} {{路径/到/文件1}}",
     "group": "通用工具 (Common)",
     "description": "git-diff: 显示已跟踪文件的内容变更。 (将当前分支的某文件与其他分支的对应文件进行对比)",
     "tags": [
@@ -44163,7 +44433,7 @@
     "id": "tldr-zh-common-fd-1",
     "type": "command",
     "title": "fd - 在特定目录中查找文件",
-    "content": "fd \"{{正则表达式}}\" {{路径/到/文件}}",
+    "content": "fd \"{{正则表达式}}\" {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "fd: 在文件系统中查找条目。 另请参阅：`find`, `regex`。 (在特定目录中查找文件)",
     "tags": [
@@ -45378,7 +45648,7 @@
     "id": "tldr-zh-common-git-cp-1",
     "type": "command",
     "title": "git-cp - 复制文件到其他目录",
-    "content": "git cp {{路径/到/源文件}} {{路径/到/新文件}}",
+    "content": "git cp {{路径/到/文件}} {{路径/到/新文件}}",
     "group": "通用工具 (Common)",
     "description": "git-cp: 复制 Git 仓库中的文件并保留历史记录。 属于 `git-extras` 的一部分。 (复制文件到其他目录)",
     "tags": [
@@ -45588,7 +45858,7 @@
     "id": "tldr-zh-common-x-1",
     "type": "command",
     "title": "x - 全局安装一个软件包（例如 jq）",
-    "content": "x env use {{package}}",
+    "content": "x env use {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "x: 用于管理模块和软件包。 (全局安装一个软件包（例如 jq）)",
     "tags": [
@@ -45603,7 +45873,7 @@
     "id": "tldr-zh-common-x-2",
     "type": "command",
     "title": "x - 在当前 Shell 会话中临时尝试软件包",
-    "content": "x env try {{package}}",
+    "content": "x env try {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "x: 用于管理模块和软件包。 (在当前 Shell 会话中临时尝试软件包)",
     "tags": [
@@ -45618,7 +45888,7 @@
     "id": "tldr-zh-common-x-3",
     "type": "command",
     "title": "x - 无需安装直接使用软件包",
-    "content": "x {{package}}",
+    "content": "x {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "x: 用于管理模块和软件包。 (无需安装直接使用软件包)",
     "tags": [
@@ -45813,7 +46083,7 @@
     "id": "tldr-zh-common-docker-container-exec-2",
     "type": "command",
     "title": "docker-container-exec - 指定要运行命令的运行目录",
-    "content": "docker {{[exec|container exec]}} {{[-it|--interactive --tty]}} {{[-w|--workdir]}} {{路径/到/文件夹}} {{容器_名称}} {{命令}}",
+    "content": "docker {{[exec|container exec]}} {{[-it|--interactive --tty]}} {{[-w|--workdir]}} {{路径/到/目录}} {{容器_名称}} {{命令}}",
     "group": "通用工具 (Common)",
     "description": "docker-container-exec: 在一个正在运行的 Docker 容器内部，执行一个命令。 (指定要运行命令的运行目录)",
     "tags": [
@@ -46308,7 +46578,7 @@
     "id": "tldr-zh-common-sleep-1",
     "type": "command",
     "title": "sleep - 在 20 秒延迟后执行指定命令",
-    "content": "sleep 20 && {{command}}",
+    "content": "sleep 20 && {{命令}}",
     "group": "通用工具 (Common)",
     "description": "sleep: 延迟指定的一段时间。 (在 20 秒延迟后执行指定命令)",
     "tags": [
@@ -47178,7 +47448,7 @@
     "id": "tldr-zh-common-make-3",
     "type": "command",
     "title": "make - 使用指定的 Makefile 文件",
-    "content": "make {{[-f|--file]}} {{文件}}",
+    "content": "make {{[-f|--file]}} {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "make: Makefile 文件描述目标的任务运行器。 通常用于控制源代码中可执行文件的编译。 (使用指定的 Makefile 文件)",
     "tags": [
@@ -47193,7 +47463,7 @@
     "id": "tldr-zh-common-make-4",
     "type": "command",
     "title": "make - 从另一个目录执行 make",
-    "content": "make {{[-C|--directory]}} {{文件夹}}",
+    "content": "make {{[-C|--directory]}} {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "make: Makefile 文件描述目标的任务运行器。 通常用于控制源代码中可执行文件的编译。 (从另一个目录执行 make)",
     "tags": [
@@ -48393,7 +48663,7 @@
     "id": "tldr-zh-common-basename-1",
     "type": "command",
     "title": "basename - 显示路径字符最右边表示目录的字符",
-    "content": "basename {{路径/到/目录/}}",
+    "content": "basename {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "basename: 移除一个路径的目录部分字符。 另请参阅：`dirname`。 (显示路径字符最右边表示目录的字符)",
     "tags": [
@@ -48647,10 +48917,10 @@
   {
     "id": "tldr-zh-common-unexpand-1",
     "type": "command",
-    "title": "unexpand - 将空格转换为制表符，从 `stdout` 读取",
+    "title": "unexpand - 将空格转换为制表符，从 `stdin` 读取",
     "content": "unexpand",
     "group": "通用工具 (Common)",
-    "description": "unexpand: 将空格转换为制表符。 (将空格转换为制表符，从 `stdout` 读取)",
+    "description": "unexpand: 将空格转换为制表符。 (将空格转换为制表符，从 `stdin` 读取)",
     "tags": [
       "common",
       "unexpand",
@@ -49053,7 +49323,7 @@
     "id": "tldr-zh-common-a2ping-1",
     "type": "command",
     "title": "a2ping - 使用指定的方法压缩文档",
-    "content": "a2ping --nocompress {{none|zip|best|flate}} {{文件}}",
+    "content": "a2ping --nocompress {{none|zip|best|flate}} {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "a2ping: 将图像转换为 EPS 或 PDF 文件。 (使用指定的方法压缩文档)",
     "tags": [
@@ -49068,7 +49338,7 @@
     "id": "tldr-zh-common-a2ping-2",
     "type": "command",
     "title": "a2ping - 如果存在，则扫描 HiResBoundingBox（默认为是）",
-    "content": "a2ping --nohires {{文件}}",
+    "content": "a2ping --nohires {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "a2ping: 将图像转换为 EPS 或 PDF 文件。 (如果存在，则扫描 HiResBoundingBox（默认为是）)",
     "tags": [
@@ -49083,7 +49353,7 @@
     "id": "tldr-zh-common-a2ping-3",
     "type": "command",
     "title": "a2ping - 允许页面内容位于原点的下方和左侧（默认为否）",
-    "content": "a2ping --below {{文件}}",
+    "content": "a2ping --below {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "a2ping: 将图像转换为 EPS 或 PDF 文件。 (允许页面内容位于原点的下方和左侧（默认为否）)",
     "tags": [
@@ -49098,7 +49368,7 @@
     "id": "tldr-zh-common-a2ping-4",
     "type": "command",
     "title": "a2ping - 将额外的参数传递给 `gs`",
-    "content": "a2ping --gsextra {{参数}} {{文件}}",
+    "content": "a2ping --gsextra {{参数}} {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "a2ping: 将图像转换为 EPS 或 PDF 文件。 (将额外的参数传递给 `gs`)",
     "tags": [
@@ -49113,7 +49383,7 @@
     "id": "tldr-zh-common-a2ping-5",
     "type": "command",
     "title": "a2ping - 将额外的参数传递给外部程序（如 `pdftops`）",
-    "content": "a2ping --extra {{参数}} {{文件}}",
+    "content": "a2ping --extra {{参数}} {{路径/到/文件}}",
     "group": "通用工具 (Common)",
     "description": "a2ping: 将图像转换为 EPS 或 PDF 文件。 (将额外的参数传递给外部程序（如 `pdftops`）)",
     "tags": [
@@ -49194,6 +49464,126 @@
     "tags": [
       "common",
       "jco",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-0",
+    "type": "command",
+    "title": "dig - 查询与某主机名关联的 IP 地址（A 记录）",
+    "content": "dig +short {{example.com}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (查询与某主机名关联的 IP 地址（A 记录）)",
+    "tags": [
+      "common",
+      "dig",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-1",
+    "type": "command",
+    "title": "dig - 获取指定域名的详细应答（A 记录）",
+    "content": "dig +noall +answer {{example.com}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (获取指定域名的详细应答（A 记录）)",
+    "tags": [
+      "common",
+      "dig",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-2",
+    "type": "command",
+    "title": "dig - 查询指定域名下特定类型的 DNS 记录",
+    "content": "dig +short {{example.com}} {{A|MX|TXT|CNAME|NS}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (查询指定域名下特定类型的 DNS 记录)",
+    "tags": [
+      "common",
+      "dig",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-3",
+    "type": "command",
+    "title": "dig - 指定备用 DNS 服务器进行查询，并可选择使用 DNS over TLS（DoT）",
+    "content": "dig {{+tls}} @{{1.1.1.1|8.8.8.8|9.9.9.9|...}} {{example.com}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (指定备用 DNS 服务器进行查询，并可选择使用 DNS over TLS（DoT）)",
+    "tags": [
+      "common",
+      "dig",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-4",
+    "type": "command",
+    "title": "dig - 对 IP 地址执行反向 DNS 查询（PTR 记录）",
+    "content": "dig -x {{8.8.8.8}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (对 IP 地址执行反向 DNS 查询（PTR 记录）)",
+    "tags": [
+      "common",
+      "dig",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-5",
+    "type": "command",
+    "title": "dig - 查找某区域的权威名称服务器并显示 SOA 记录",
+    "content": "dig +nssearch {{example.com}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (查找某区域的权威名称服务器并显示 SOA 记录)",
+    "tags": [
+      "common",
+      "dig",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-6",
+    "type": "command",
+    "title": "dig - 执行迭代查询并显示解析域名的完整追踪路径",
+    "content": "dig +trace {{example.com}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (执行迭代查询并显示解析域名的完整追踪路径)",
+    "tags": [
+      "common",
+      "dig",
+      "tldr",
+      "zh"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-zh-common-dig-7",
+    "type": "command",
+    "title": "dig - 使用 TCP 协议在非标准端口（[p]ort）上查询 DNS 服务器",
+    "content": "dig +tcp -p {{端口}} @{{DNS服务器IP}} {{example.com}}",
+    "group": "通用工具 (Common)",
+    "description": "dig: DNS 查询工具。 另请参阅：`resolvectl`, `nslookup`, `host`。 (使用 TCP 协议在非标准端口（[p]ort）上查询 DNS 服务器)",
+    "tags": [
+      "common",
+      "dig",
       "tldr",
       "zh"
     ],
@@ -49533,7 +49923,7 @@
     "id": "tldr-zh-common-uv-pip-0",
     "type": "command",
     "title": "uv-pip - 安装一个包",
-    "content": "uv pip install {{包名}}",
+    "content": "uv pip install {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "uv-pip: 提供类似 pip 的命令，用于安装、卸载和管理程序包。 (安装一个包)",
     "tags": [
@@ -49578,7 +49968,7 @@
     "id": "tldr-zh-common-uv-pip-3",
     "type": "command",
     "title": "uv-pip - 卸载一个包",
-    "content": "uv pip uninstall {{包名}}",
+    "content": "uv pip uninstall {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "uv-pip: 提供类似 pip 的命令，用于安装、卸载和管理程序包。 (卸载一个包)",
     "tags": [
@@ -49623,7 +50013,7 @@
     "id": "tldr-zh-common-uv-pip-6",
     "type": "command",
     "title": "uv-pip - 展示关于某个已安装包的信息",
-    "content": "uv pip show {{包名}}",
+    "content": "uv pip show {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "uv-pip: 提供类似 pip 的命令，用于安装、卸载和管理程序包。 (展示关于某个已安装包的信息)",
     "tags": [
@@ -49968,7 +50358,7 @@
     "id": "tldr-zh-common-base32-3",
     "type": "command",
     "title": "base32 - 从标准输入编码",
-    "content": "{{某指令}} | base32",
+    "content": "{{命令}} | base32",
     "group": "通用工具 (Common)",
     "description": "base32: 将文件或标准输入编码到 Base32 或从 Base32 解码为标准输出。 (从标准输入编码)",
     "tags": [
@@ -49983,7 +50373,7 @@
     "id": "tldr-zh-common-base32-4",
     "type": "command",
     "title": "base32 - 将标准输入解码",
-    "content": "{{某指令}} | base32 {{[-d|--decode]}}",
+    "content": "{{命令}} | base32 {{[-d|--decode]}}",
     "group": "通用工具 (Common)",
     "description": "base32: 将文件或标准输入编码到 Base32 或从 Base32 解码为标准输出。 (将标准输入解码)",
     "tags": [
@@ -50493,7 +50883,7 @@
     "id": "tldr-zh-common-write-0",
     "type": "command",
     "title": "write - 向指定的终端 ID 上的指定用户写入信息",
-    "content": "write {{username}} {{terminal_id}}",
+    "content": "write {{用户名}} {{terminal_id}}",
     "group": "通用工具 (Common)",
     "description": "write: 向某个终端上的特定用户的屏幕写入信息（`` 来停止写入）。 使用 `who` 命令来获取所有活动用户的终端 id。 另请参阅：`mesg`。 (向指定的终端 ID 上的指定用户写入信息)",
     "tags": [
@@ -50613,7 +51003,7 @@
     "id": "tldr-zh-common-uv-add-0",
     "type": "command",
     "title": "uv-add - 添加一个包（最新版本）",
-    "content": "uv add {{包名}}",
+    "content": "uv add {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "uv-add: 将包依赖添加到 `pyproject.toml` 文件。 包的详细解释，请参考 。 (添加一个包（最新版本）)",
     "tags": [
@@ -50628,7 +51018,7 @@
     "id": "tldr-zh-common-uv-add-1",
     "type": "command",
     "title": "uv-add - 添加多个包",
-    "content": "uv add {{包1 包2 ...}}",
+    "content": "uv add {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "uv-add: 将包依赖添加到 `pyproject.toml` 文件。 包的详细解释，请参考 。 (添加多个包)",
     "tags": [
@@ -50658,7 +51048,7 @@
     "id": "tldr-zh-common-uv-add-3",
     "type": "command",
     "title": "uv-add - 将包添加到可选依赖组，并在发布时包含在内",
-    "content": "uv add --optional {{可选依赖组}} {{包1 包2 ...}}",
+    "content": "uv add --optional {{可选依赖组}} {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "uv-add: 将包依赖添加到 `pyproject.toml` 文件。 包的详细解释，请参考 。 (将包添加到可选依赖组，并在发布时包含在内)",
     "tags": [
@@ -50673,7 +51063,7 @@
     "id": "tldr-zh-common-uv-add-4",
     "type": "command",
     "title": "uv-add - 将包添加到本地依赖组，发布时不会包含在内",
-    "content": "uv add --group {{本地依赖组}} {{package1 package2 ...}}",
+    "content": "uv add --group {{本地依赖组}} {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "uv-add: 将包依赖添加到 `pyproject.toml` 文件。 包的详细解释，请参考 。 (将包添加到本地依赖组，发布时不会包含在内)",
     "tags": [
@@ -50688,7 +51078,7 @@
     "id": "tldr-zh-common-uv-add-5",
     "type": "command",
     "title": "uv-add - 将包添加到 dev 本地依赖组，作为 `--group dev` 的简写",
-    "content": "uv add --dev {{包1 包2 ...}}",
+    "content": "uv add --dev {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "uv-add: 将包依赖添加到 `pyproject.toml` 文件。 包的详细解释，请参考 。 (将包添加到 dev 本地依赖组，作为 `--group dev` 的简写)",
     "tags": [
@@ -50718,7 +51108,7 @@
     "id": "tldr-zh-common-uv-add-7",
     "type": "command",
     "title": "uv-add - 安装包时，启用一个附加功能（可以多次提供该参数）",
-    "content": "uv add {{包名}} --extra {{附加_功能}}",
+    "content": "uv add {{软件包}} --extra {{附加_功能}}",
     "group": "通用工具 (Common)",
     "description": "uv-add: 将包依赖添加到 `pyproject.toml` 文件。 包的详细解释，请参考 。 (安装包时，启用一个附加功能（可以多次提供该参数）)",
     "tags": [
@@ -51333,7 +51723,7 @@
     "id": "tldr-zh-common-tar-4",
     "type": "command",
     "title": "tar - 将（压缩的）存档文件解压缩到目标目录中",
-    "content": "tar xf {{源文件.tar.ext}} {{[-C|--directory]}} {{目标目录}}",
+    "content": "tar xf {{源文件.tar.ext}} {{[-C|--directory]}} {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "tar: 归档实用程序。 通常与压缩方法结合使用，例如 `gzip` 或 `bzip2`。 (将（压缩的）存档文件解压缩到目标目录中)",
     "tags": [
@@ -52683,7 +53073,7 @@
     "id": "tldr-zh-common-git-commit-3",
     "type": "command",
     "title": "git-commit - 提交暂存的文件，并使用指定的 GPG 密钥签名（若未指定参数则使用配置文件中的设定）",
-    "content": "git commit {{[-S|--gpg-sign]}} {{密钥id}} {{[-m|--message]}} \"{{信息}}\"",
+    "content": "git commit {{[-S|--gpg-sign=]}}{{密钥id}} {{[-m|--message]}} \"{{信息}}\"",
     "group": "通用工具 (Common)",
     "description": "git-commit: 将文件提交到仓库。 (提交暂存的文件，并使用指定的 GPG 密钥签名（若未指定参数则使用配置文件中的设定）)",
     "tags": [
@@ -52773,7 +53163,7 @@
     "id": "tldr-zh-common-espanso-2",
     "type": "command",
     "title": "espanso - 从 hub 商店（<https://hub.espanso.org/>）安装一个软件包",
-    "content": "espanso install {{软件包的名字}}",
+    "content": "espanso install {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "espanso: 用 Rust 编写的跨平台文本扩展器。 (从 hub 商店（<https://hub.espanso.org/>）安装一个软件包)",
     "tags": [
@@ -52908,7 +53298,7 @@
     "id": "tldr-zh-common-yarn-why-0",
     "type": "command",
     "title": "yarn-why - 打印安装这个 Yarn 软件包的原因",
-    "content": "yarn-why {{package_name}}",
+    "content": "yarn-why {{软件包}}",
     "group": "通用工具 (Common)",
     "description": "yarn-why: 确认安装这个 Yarn 软件包的原因。 (打印安装这个 Yarn 软件包的原因)",
     "tags": [
@@ -54078,7 +54468,7 @@
     "id": "tldr-zh-common-nix-shell.2-3",
     "type": "command",
     "title": "nix-shell.2 - 从 nixpkgs 加载包后启动 shell",
-    "content": "nix-shell {{[-p|--packages]}} {{包1 包2 ...}}",
+    "content": "nix-shell {{[-p|--packages]}} {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "nix-shell.2: 基于一个 Nix 表达式启动交互式 shell。 另请参阅：`nix shell.3`。 (从 nixpkgs 加载包后启动 shell)",
     "tags": [
@@ -54093,7 +54483,7 @@
     "id": "tldr-zh-common-nix-shell.2-4",
     "type": "command",
     "title": "nix-shell.2 - 通过指定的 nixpkgs 版本加载包后启动 shell",
-    "content": "nix-shell {{[-p|--packages]}} {{包1 包2 ...}} {{[-I|--include]}} nixpkgs={{https://github.com/NixOS/nixpkgs/archive/nixpkgs版本号.tar.gz}}",
+    "content": "nix-shell {{[-p|--packages]}} {{软件包1 软件包2 ...}} {{[-I|--include]}} nixpkgs={{https://github.com/NixOS/nixpkgs/archive/nixpkgs版本号.tar.gz}}",
     "group": "通用工具 (Common)",
     "description": "nix-shell.2: 基于一个 Nix 表达式启动交互式 shell。 另请参阅：`nix shell.3`。 (通过指定的 nixpkgs 版本加载包后启动 shell)",
     "tags": [
@@ -54108,7 +54498,7 @@
     "id": "tldr-zh-common-nix-shell.2-5",
     "type": "command",
     "title": "nix-shell.2 - 在特定的解释器中执行脚本文件的其余部分，（适用于 `#!-scripts`，详见 <https://nixos.org/manual/nix/stable/#use-as-a-interpreter>）",
-    "content": "nix-shell -i {{解释器}} {{[-p|--packages]}} {{包1 包2 ...}}",
+    "content": "nix-shell -i {{解释器}} {{[-p|--packages]}} {{软件包1 软件包2 ...}}",
     "group": "通用工具 (Common)",
     "description": "nix-shell.2: 基于一个 Nix 表达式启动交互式 shell。 另请参阅：`nix shell.3`。 (在特定的解释器中执行脚本文件的其余部分，（适用于 `#!-scripts`，详见 <https://nixos.org/manual/nix/stable/#use-as-a-interpreter>）)",
     "tags": [
@@ -56238,7 +56628,7 @@
     "id": "tldr-zh-common-git-bugreport-1",
     "type": "command",
     "title": "git-bugreport - 在指定目录创建新的问题报告文件（如目录不存在则自动创建）",
-    "content": "git bugreport {{[-o|--output-directory]}} {{path/to/directory}}",
+    "content": "git bugreport {{[-o|--output-directory]}} {{路径/到/目录}}",
     "group": "通用工具 (Common)",
     "description": "git-bugreport: 收集系统和用户的调试信息，生成文本文件以帮助报告 Git 中的问题。 (在指定目录创建新的问题报告文件（如目录不存在则自动创建）)",
     "tags": [
@@ -57498,7 +57888,7 @@
     "id": "tldr-zh-common-where-0",
     "type": "command",
     "title": "where - 报告所有已知命令入口",
-    "content": "where {{command}}",
+    "content": "where {{命令}}",
     "group": "通用工具 (Common)",
     "description": "where: 报告所有已知的命令入口。 它可以是一个在`$PATH`中的可执行文件，一个别名，或者一个 shell 內建命令。 (报告所有已知命令入口)",
     "tags": [

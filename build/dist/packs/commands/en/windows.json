@@ -8628,7 +8628,7 @@
     "id": "tldr-en-windows-more-4",
     "type": "command",
     "title": "more - Display the output starting at line 5",
-    "content": "more {{path\\to\\file}} +{{5}}",
+    "content": "more {{path\\to\\file}} +5",
     "group": "Windows",
     "description": "more: Display paginated output from `stdin` or a file. (Display the output starting at line 5)",
     "tags": [

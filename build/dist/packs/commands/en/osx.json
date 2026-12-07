@@ -9662,10 +9662,10 @@
   {
     "id": "tldr-en-osx-log-0",
     "type": "command",
-    "title": "log - Stream live system logs",
-    "content": "log stream",
+    "title": "log - Show logs from the past 30 minutes in a compact format",
+    "content": "log show --last 30m --style compact",
     "group": "macOS",
-    "description": "log: View, export, and configure logging systems. (Stream live system logs)",
+    "description": "log: View, export, and configure macOS unified logs. (Show logs from the past 30 minutes in a compact format)",
     "tags": [
       "osx",
       "log",
@@ -9677,10 +9677,10 @@
   {
     "id": "tldr-en-osx-log-1",
     "type": "command",
-    "title": "log - Stream logs sent to `syslog` from the process with a specific PID",
-    "content": "log stream --process {{process_id}}",
+    "title": "log - Show logs from a specific process during the past hour",
+    "content": "log show --last 1h --predicate 'process == \"{{process_name}}\"'",
     "group": "macOS",
-    "description": "log: View, export, and configure logging systems. (Stream logs sent to `syslog` from the process with a specific PID)",
+    "description": "log: View, export, and configure macOS unified logs. (Show logs from a specific process during the past hour)",
     "tags": [
       "osx",
       "log",
@@ -9692,10 +9692,10 @@
   {
     "id": "tldr-en-osx-log-2",
     "type": "command",
-    "title": "log - Show logs sent to syslog from a process with a specific name",
-    "content": "log show --predicate \"process == '{{process_name}}'\"",
+    "title": "log - Search messages from the past hour for text, ignoring case and including info and debug messages",
+    "content": "log show --info --debug --last 1h --predicate 'eventMessage CONTAINS[c] \"{{search_text}}\"'",
     "group": "macOS",
-    "description": "log: View, export, and configure logging systems. (Show logs sent to syslog from a process with a specific name)",
+    "description": "log: View, export, and configure macOS unified logs. (Search messages from the past hour for text, ignoring case and including info and debug messages)",
     "tags": [
       "osx",
       "log",
@@ -9707,10 +9707,55 @@
   {
     "id": "tldr-en-osx-log-3",
     "type": "command",
-    "title": "log - Export all logs to disk for the past hour",
-    "content": "sudo log collect --last {{1h}} --output {{path/to/file.logarchive}}",
+    "title": "log - Show logs between two dates and times",
+    "content": "log show --start \"{{YYYY-MM-DD HH:MM:SS}}\" --end \"{{YYYY-MM-DD HH:MM:SS}}\"",
     "group": "macOS",
-    "description": "log: View, export, and configure logging systems. (Export all logs to disk for the past hour)",
+    "description": "log: View, export, and configure macOS unified logs. (Show logs between two dates and times)",
+    "tags": [
+      "osx",
+      "log",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-osx-log-4",
+    "type": "command",
+    "title": "log - Stream live system logs",
+    "content": "log stream",
+    "group": "macOS",
+    "description": "log: View, export, and configure macOS unified logs. (Stream live system logs)",
+    "tags": [
+      "osx",
+      "log",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-osx-log-5",
+    "type": "command",
+    "title": "log - Stream live logs from a process with a specific PID",
+    "content": "log stream --process {{process_id}}",
+    "group": "macOS",
+    "description": "log: View, export, and configure macOS unified logs. (Stream live logs from a process with a specific PID)",
+    "tags": [
+      "osx",
+      "log",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-osx-log-6",
+    "type": "command",
+    "title": "log - Export logs from the past hour to an archive",
+    "content": "sudo log collect --last 1h --output {{path/to/file.logarchive}}",
+    "group": "macOS",
+    "description": "log: View, export, and configure macOS unified logs. (Export logs from the past hour to an archive)",
     "tags": [
       "osx",
       "log",

@@ -1515,6 +1515,66 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-virt-convert-0",
+    "type": "command",
+    "title": "virt-convert - Convert an OVA archive into a libvirt guest and start it",
+    "content": "virt-convert {{path/to/vm.ova}}",
+    "group": "Linux Ops",
+    "description": "virt-convert: Convert VMX or OVF virtual machines to native libvirt guests. Note: This command was removed in virt-manager 3.0.0, use `virt-v2v` instead. (Convert an OVA archive into a libvirt guest and start it)",
+    "tags": [
+      "linux",
+      "virt-convert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-convert-1",
+    "type": "command",
+    "title": "virt-convert - Convert an extracted virtual machine containing `.vmx` and `.vmdk` files to qcow2 format",
+    "content": "virt-convert {{path/to/directory}} {{[-D|--disk-format]}} qcow2",
+    "group": "Linux Ops",
+    "description": "virt-convert: Convert VMX or OVF virtual machines to native libvirt guests. Note: This command was removed in virt-manager 3.0.0, use `virt-v2v` instead. (Convert an extracted virtual machine containing `.vmx` and `.vmdk` files to qcow2 format)",
+    "tags": [
+      "linux",
+      "virt-convert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-convert-2",
+    "type": "command",
+    "title": "virt-convert - Copy disk images to a destination directory without converting their formats",
+    "content": "virt-convert {{path/to/vm.vmx}} {{[-D|--disk-format]}} none --destination {{path/to/directory}}",
+    "group": "Linux Ops",
+    "description": "virt-convert: Convert VMX or OVF virtual machines to native libvirt guests. Note: This command was removed in virt-manager 3.0.0, use `virt-v2v` instead. (Copy disk images to a destination directory without converting their formats)",
+    "tags": [
+      "linux",
+      "virt-convert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-convert-3",
+    "type": "command",
+    "title": "virt-convert - Preview the generated libvirt XML without performing the conversion",
+    "content": "virt-convert {{path/to/vm.vmx}} --print-xml",
+    "group": "Linux Ops",
+    "description": "virt-convert: Convert VMX or OVF virtual machines to native libvirt guests. Note: This command was removed in virt-manager 3.0.0, use `virt-v2v` instead. (Preview the generated libvirt XML without performing the conversion)",
+    "tags": [
+      "linux",
+      "virt-convert",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-sar-0",
     "type": "command",
     "title": "sar - Report I/O and transfer rate issued to physical devices, one per second (press `<Ctrl c>` to quit)",
@@ -9000,6 +9060,111 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-kbdinfo-0",
+    "type": "command",
+    "title": "kbdinfo - Show the current virtual console mode",
+    "content": "kbdinfo getmode",
+    "group": "Linux Ops",
+    "description": "kbdinfo: Display information about keyboard settings and virtual console modes. (Show the current virtual console mode)",
+    "tags": [
+      "linux",
+      "kbdinfo",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbdinfo-1",
+    "type": "command",
+    "title": "kbdinfo - Check whether the virtual console is in text mode (returns an exit status)",
+    "content": "kbdinfo getmode text",
+    "group": "Linux Ops",
+    "description": "kbdinfo: Display information about keyboard settings and virtual console modes. (Check whether the virtual console is in text mode (returns an exit status))",
+    "tags": [
+      "linux",
+      "kbdinfo",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbdinfo-2",
+    "type": "command",
+    "title": "kbdinfo - Show the current keyboard mode",
+    "content": "kbdinfo gkbmode",
+    "group": "Linux Ops",
+    "description": "kbdinfo: Display information about keyboard settings and virtual console modes. (Show the current keyboard mode)",
+    "tags": [
+      "linux",
+      "kbdinfo",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbdinfo-3",
+    "type": "command",
+    "title": "kbdinfo - Check whether the keyboard is using Unicode mode",
+    "content": "kbdinfo gkbmode unicode",
+    "group": "Linux Ops",
+    "description": "kbdinfo: Display information about keyboard settings and virtual console modes. (Check whether the keyboard is using Unicode mode)",
+    "tags": [
+      "linux",
+      "kbdinfo",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbdinfo-4",
+    "type": "command",
+    "title": "kbdinfo - Show the current Meta key handling mode",
+    "content": "kbdinfo gkbmeta",
+    "group": "Linux Ops",
+    "description": "kbdinfo: Display information about keyboard settings and virtual console modes. (Show the current Meta key handling mode)",
+    "tags": [
+      "linux",
+      "kbdinfo",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbdinfo-5",
+    "type": "command",
+    "title": "kbdinfo - Show the current Caps Lock, Num Lock, and Scroll Lock states",
+    "content": "kbdinfo gkbled",
+    "group": "Linux Ops",
+    "description": "kbdinfo: Display information about keyboard settings and virtual console modes. (Show the current Caps Lock, Num Lock, and Scroll Lock states)",
+    "tags": [
+      "linux",
+      "kbdinfo",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbdinfo-6",
+    "type": "command",
+    "title": "kbdinfo - Get keyboard information from a specific console",
+    "content": "kbdinfo -C {{/dev/ttyN}} {{getmode|gkbmode|gkbmeta|gkbled}}",
+    "group": "Linux Ops",
+    "description": "kbdinfo: Display information about keyboard settings and virtual console modes. (Get keyboard information from a specific console)",
+    "tags": [
+      "linux",
+      "kbdinfo",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-pdbedit-0",
     "type": "command",
     "title": "pdbedit - List all Samba users",
@@ -11178,7 +11343,7 @@
     "id": "tldr-en-linux-homectl-6",
     "type": "command",
     "title": "homectl - Change the disk space assigned to a specific home directory to 100 GiB",
-    "content": "sudo homectl resize {{username}} {{100G}}",
+    "content": "sudo homectl resize {{username}} 100G",
     "group": "Linux Ops",
     "description": "homectl: Create, remove, change, or inspect home directories using the systemd-homed service. (Change the disk space assigned to a specific home directory to 100 GiB)",
     "tags": [
@@ -13539,6 +13704,66 @@
     "tags": [
       "linux",
       "secon",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-repair-0",
+    "type": "command",
+    "title": "flatpak-repair - Repair the system-wide installation",
+    "content": "sudo flatpak repair",
+    "group": "Linux Ops",
+    "description": "flatpak-repair: Check a Flatpak installation for problems and fix them. Note: Without root privileges, repairing the system installation only reports problems, as if `--dry-run` were used. (Repair the system-wide installation)",
+    "tags": [
+      "linux",
+      "flatpak-repair",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-repair-1",
+    "type": "command",
+    "title": "flatpak-repair - Repair the current user installation",
+    "content": "flatpak repair {{[-u|--user]}}",
+    "group": "Linux Ops",
+    "description": "flatpak-repair: Check a Flatpak installation for problems and fix them. Note: Without root privileges, repairing the system installation only reports problems, as if `--dry-run` were used. (Repair the current user installation)",
+    "tags": [
+      "linux",
+      "flatpak-repair",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-repair-2",
+    "type": "command",
+    "title": "flatpak-repair - Only report problems without making any changes",
+    "content": "flatpak repair --dry-run",
+    "group": "Linux Ops",
+    "description": "flatpak-repair: Check a Flatpak installation for problems and fix them. Note: Without root privileges, repairing the system installation only reports problems, as if `--dry-run` were used. (Only report problems without making any changes)",
+    "tags": [
+      "linux",
+      "flatpak-repair",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-repair-3",
+    "type": "command",
+    "title": "flatpak-repair - Reinstall all applications and runtimes",
+    "content": "sudo flatpak repair --reinstall-all",
+    "group": "Linux Ops",
+    "description": "flatpak-repair: Check a Flatpak installation for problems and fix them. Note: Without root privileges, repairing the system installation only reports problems, as if `--dry-run` were used. (Reinstall all applications and runtimes)",
+    "tags": [
+      "linux",
+      "flatpak-repair",
       "tldr",
       "en"
     ],
@@ -16599,6 +16824,51 @@
     "tags": [
       "linux",
       "lnav",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-permissions-0",
+    "type": "command",
+    "title": "flatpak-permissions - List all permission entries",
+    "content": "flatpak permissions",
+    "group": "Linux Ops",
+    "description": "flatpak-permissions: List permissions that applications have been granted in the permission store, such as for notifications or screenshots. (List all permission entries)",
+    "tags": [
+      "linux",
+      "flatpak-permissions",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-permissions-1",
+    "type": "command",
+    "title": "flatpak-permissions - List permission entries in a specific table",
+    "content": "flatpak permissions {{notifications|screenshot|background|...}}",
+    "group": "Linux Ops",
+    "description": "flatpak-permissions: List permissions that applications have been granted in the permission store, such as for notifications or screenshots. (List permission entries in a specific table)",
+    "tags": [
+      "linux",
+      "flatpak-permissions",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-permissions-2",
+    "type": "command",
+    "title": "flatpak-permissions - List permission entries for a specific ID in a table",
+    "content": "flatpak permissions {{notifications|screenshot|background|...}} {{id}}",
+    "group": "Linux Ops",
+    "description": "flatpak-permissions: List permissions that applications have been granted in the permission store, such as for notifications or screenshots. (List permission entries for a specific ID in a table)",
+    "tags": [
+      "linux",
+      "flatpak-permissions",
       "tldr",
       "en"
     ],
@@ -21849,6 +22119,111 @@
     "tags": [
       "linux",
       "gnuenv",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbd_mode-0",
+    "type": "command",
+    "title": "kbd_mode - Show the current keyboard mode",
+    "content": "kbd_mode",
+    "group": "Linux Ops",
+    "description": "kbd_mode: Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH). (Show the current keyboard mode)",
+    "tags": [
+      "linux",
+      "kbd_mode",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbd_mode-1",
+    "type": "command",
+    "title": "kbd_mode - Set the keyboard to ASCII mode (XLATE)",
+    "content": "kbd_mode {{[-a|--ascii]}}",
+    "group": "Linux Ops",
+    "description": "kbd_mode: Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH). (Set the keyboard to ASCII mode (XLATE))",
+    "tags": [
+      "linux",
+      "kbd_mode",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbd_mode-2",
+    "type": "command",
+    "title": "kbd_mode - Set the keyboard to Unicode mode (UNICODE)",
+    "content": "kbd_mode {{[-u|--unicode]}}",
+    "group": "Linux Ops",
+    "description": "kbd_mode: Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH). (Set the keyboard to Unicode mode (UNICODE))",
+    "tags": [
+      "linux",
+      "kbd_mode",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbd_mode-3",
+    "type": "command",
+    "title": "kbd_mode - Set the keyboard to keycode mode (MEDIUMRAW)",
+    "content": "kbd_mode {{[-k|--keycode]}}",
+    "group": "Linux Ops",
+    "description": "kbd_mode: Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH). (Set the keyboard to keycode mode (MEDIUMRAW))",
+    "tags": [
+      "linux",
+      "kbd_mode",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbd_mode-4",
+    "type": "command",
+    "title": "kbd_mode - Set the keyboard to scancode mode (RAW)",
+    "content": "kbd_mode {{[-s|--scancode]}}",
+    "group": "Linux Ops",
+    "description": "kbd_mode: Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH). (Set the keyboard to scancode mode (RAW))",
+    "tags": [
+      "linux",
+      "kbd_mode",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbd_mode-5",
+    "type": "command",
+    "title": "kbd_mode - Set the keyboard mode of a specific console",
+    "content": "sudo kbd_mode {{[-C|--console]}} {{/dev/ttyN}} {{[-u|--unicode]}}",
+    "group": "Linux Ops",
+    "description": "kbd_mode: Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH). (Set the keyboard mode of a specific console)",
+    "tags": [
+      "linux",
+      "kbd_mode",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-kbd_mode-6",
+    "type": "command",
+    "title": "kbd_mode - Force a keyboard mode change even if it makes the keyboard unusable",
+    "content": "kbd_mode {{[-f|--force]}} {{[-u|--unicode]}}",
+    "group": "Linux Ops",
+    "description": "kbd_mode: Note: Changing to a mode other than ASCII or Unicode may make the keyboard unusable, so this command is mainly intended for recovering from an incorrect keyboard state (e.g. over SSH). (Force a keyboard mode change even if it makes the keyboard unusable)",
+    "tags": [
+      "linux",
+      "kbd_mode",
       "tldr",
       "en"
     ],
@@ -27303,7 +27678,7 @@
     "id": "tldr-en-linux-cryptsetup-0",
     "type": "command",
     "title": "cryptsetup - Initialize a LUKS volume with a passphrase (overwrites all data on the partition)",
-    "content": "cryptsetup luksFormat {{/dev/sdXY}}",
+    "content": "sudo cryptsetup luksFormat {{/dev/sdXY}}",
     "group": "Linux Ops",
     "description": "cryptsetup: Manage plain `dm-crypt` and LUKS (Linux Unified Key Setup) encrypted volumes. Some subcommands such as `luksFormat` have their own usage documentation. (Initialize a LUKS volume with a passphrase (overwrites all data on the partition))",
     "tags": [
@@ -27318,7 +27693,7 @@
     "id": "tldr-en-linux-cryptsetup-1",
     "type": "command",
     "title": "cryptsetup - Open a LUKS volume and create a decrypted mapping at `/dev/mapper/mapping_name`",
-    "content": "cryptsetup open {{/dev/sdXY}} {{mapping_name}}",
+    "content": "sudo cryptsetup open {{/dev/sdXY}} {{mapping_name}}",
     "group": "Linux Ops",
     "description": "cryptsetup: Manage plain `dm-crypt` and LUKS (Linux Unified Key Setup) encrypted volumes. Some subcommands such as `luksFormat` have their own usage documentation. (Open a LUKS volume and create a decrypted mapping at `/dev/mapper/mapping_name`)",
     "tags": [
@@ -27333,7 +27708,7 @@
     "id": "tldr-en-linux-cryptsetup-2",
     "type": "command",
     "title": "cryptsetup - Display information about a mapping",
-    "content": "cryptsetup status {{mapping_name}}",
+    "content": "sudo cryptsetup status {{mapping_name}}",
     "group": "Linux Ops",
     "description": "cryptsetup: Manage plain `dm-crypt` and LUKS (Linux Unified Key Setup) encrypted volumes. Some subcommands such as `luksFormat` have their own usage documentation. (Display information about a mapping)",
     "tags": [
@@ -27348,7 +27723,7 @@
     "id": "tldr-en-linux-cryptsetup-3",
     "type": "command",
     "title": "cryptsetup - Remove an existing mapping",
-    "content": "cryptsetup close {{mapping_name}}",
+    "content": "sudo cryptsetup close {{mapping_name}}",
     "group": "Linux Ops",
     "description": "cryptsetup: Manage plain `dm-crypt` and LUKS (Linux Unified Key Setup) encrypted volumes. Some subcommands such as `luksFormat` have their own usage documentation. (Remove an existing mapping)",
     "tags": [
@@ -27363,7 +27738,7 @@
     "id": "tldr-en-linux-cryptsetup-4",
     "type": "command",
     "title": "cryptsetup - Change a LUKS volume's passphrase",
-    "content": "cryptsetup luksChangeKey {{/dev/sdXY}}",
+    "content": "sudo cryptsetup luksChangeKey {{/dev/sdXY}}",
     "group": "Linux Ops",
     "description": "cryptsetup: Manage plain `dm-crypt` and LUKS (Linux Unified Key Setup) encrypted volumes. Some subcommands such as `luksFormat` have their own usage documentation. (Change a LUKS volume's passphrase)",
     "tags": [
@@ -27378,7 +27753,7 @@
     "id": "tldr-en-linux-cryptsetup-5",
     "type": "command",
     "title": "cryptsetup - Display LUKS header information and key slot metadata of an encrypted device",
-    "content": "cryptsetup luksDump {{/dev/sdXY}}",
+    "content": "sudo cryptsetup luksDump {{/dev/sdXY}}",
     "group": "Linux Ops",
     "description": "cryptsetup: Manage plain `dm-crypt` and LUKS (Linux Unified Key Setup) encrypted volumes. Some subcommands such as `luksFormat` have their own usage documentation. (Display LUKS header information and key slot metadata of an encrypted device)",
     "tags": [
@@ -35508,7 +35883,7 @@
     "id": "tldr-en-linux-http_load-0",
     "type": "command",
     "title": "http_load - Emulate 20 requests based on a given URL list file per second for 60 seconds",
-    "content": "http_load -rate {{20}} -seconds {{60}} {{path/to/urls.txt}}",
+    "content": "http_load -rate 20 -seconds 60 {{path/to/urls.txt}}",
     "group": "Linux Ops",
     "description": "http_load: An HTTP benchmarking tool. Runs multiple HTTP fetches in parallel to test the throughput of a web server. (Emulate 20 requests based on a given URL list file per second for 60 seconds)",
     "tags": [
@@ -35523,7 +35898,7 @@
     "id": "tldr-en-linux-http_load-1",
     "type": "command",
     "title": "http_load - Emulate 5 concurrent requests based on a given URL list file for 60 seconds",
-    "content": "http_load -parallel {{5}} -seconds {{60}} {{path/to/urls.txt}}",
+    "content": "http_load -parallel 5 -seconds 60 {{path/to/urls.txt}}",
     "group": "Linux Ops",
     "description": "http_load: An HTTP benchmarking tool. Runs multiple HTTP fetches in parallel to test the throughput of a web server. (Emulate 5 concurrent requests based on a given URL list file for 60 seconds)",
     "tags": [
@@ -35538,7 +35913,7 @@
     "id": "tldr-en-linux-http_load-2",
     "type": "command",
     "title": "http_load - Emulate 1000 requests at 20 requests per second, based on a given URL list file",
-    "content": "http_load -rate {{20}} -fetches {{1000}} {{path/to/urls.txt}}",
+    "content": "http_load -rate 20 -fetches 1000 {{path/to/urls.txt}}",
     "group": "Linux Ops",
     "description": "http_load: An HTTP benchmarking tool. Runs multiple HTTP fetches in parallel to test the throughput of a web server. (Emulate 1000 requests at 20 requests per second, based on a given URL list file)",
     "tags": [
@@ -35553,7 +35928,7 @@
     "id": "tldr-en-linux-http_load-3",
     "type": "command",
     "title": "http_load - Emulate 1000 requests at 5 concurrent requests at a time, based on a given URL list file",
-    "content": "http_load -parallel {{5}} -fetches {{1000}} {{path/to/urls.txt}}",
+    "content": "http_load -parallel 5 -fetches 1000 {{path/to/urls.txt}}",
     "group": "Linux Ops",
     "description": "http_load: An HTTP benchmarking tool. Runs multiple HTTP fetches in parallel to test the throughput of a web server. (Emulate 1000 requests at 5 concurrent requests at a time, based on a given URL list file)",
     "tags": [
@@ -37800,6 +38175,66 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-garrys-mod-0",
+    "type": "command",
+    "title": "garrys-mod - Start the server",
+    "content": "{{path/to}}/srcds_run",
+    "group": "Linux Ops",
+    "description": "garrys-mod: Start a headless Garry's Mod server. (Start the server)",
+    "tags": [
+      "linux",
+      "garrys-mod",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-garrys-mod-1",
+    "type": "command",
+    "title": "garrys-mod - Start a server with a specific map",
+    "content": "{{path/to}}/srcds_run +map {{gm_flatgrass}}",
+    "group": "Linux Ops",
+    "description": "garrys-mod: Start a headless Garry's Mod server. (Start a server with a specific map)",
+    "tags": [
+      "linux",
+      "garrys-mod",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-garrys-mod-2",
+    "type": "command",
+    "title": "garrys-mod - Set the maximum player count",
+    "content": "{{path/to}}/srcds_run +maxplayers {{12}}",
+    "group": "Linux Ops",
+    "description": "garrys-mod: Start a headless Garry's Mod server. (Set the maximum player count)",
+    "tags": [
+      "linux",
+      "garrys-mod",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-garrys-mod-3",
+    "type": "command",
+    "title": "garrys-mod - Start the server with a Game Server Login Token",
+    "content": "{{path/to}}/srcds_run +sv_setsteamaccount {{token}}",
+    "group": "Linux Ops",
+    "description": "garrys-mod: Start a headless Garry's Mod server. (Start the server with a Game Server Login Token)",
+    "tags": [
+      "linux",
+      "garrys-mod",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-xhost-0",
     "type": "command",
     "title": "xhost - Display the current access control list",
@@ -38822,10 +39257,10 @@
   {
     "id": "tldr-en-linux-wmctrl-0",
     "type": "command",
-    "title": "wmctrl - List all windows, managed by the window manager",
+    "title": "wmctrl - [l]ist all windows, managed by the window manager",
     "content": "wmctrl -l",
     "group": "Linux Ops",
-    "description": "wmctrl: CLI for X Window Manager. (List all windows, managed by the window manager)",
+    "description": "wmctrl: CLI for X Window Manager. ([l]ist all windows, managed by the window manager)",
     "tags": [
       "linux",
       "wmctrl",
@@ -38836,6 +39271,21 @@
   },
   {
     "id": "tldr-en-linux-wmctrl-1",
+    "type": "command",
+    "title": "wmctrl - List all virtual [d]esktops (workspaces), marking the current one with an asterisk",
+    "content": "wmctrl -d",
+    "group": "Linux Ops",
+    "description": "wmctrl: CLI for X Window Manager. (List all virtual [d]esktops (workspaces), marking the current one with an asterisk)",
+    "tags": [
+      "linux",
+      "wmctrl",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-wmctrl-2",
     "type": "command",
     "title": "wmctrl - Switch to the first window whose (partial) title matches",
     "content": "wmctrl -a {{window_title}}",
@@ -38850,27 +39300,12 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-linux-wmctrl-2",
-    "type": "command",
-    "title": "wmctrl - Move a window to the current workspace, raise it, and give it focus",
-    "content": "wmctrl -R {{window_title}}",
-    "group": "Linux Ops",
-    "description": "wmctrl: CLI for X Window Manager. (Move a window to the current workspace, raise it, and give it focus)",
-    "tags": [
-      "linux",
-      "wmctrl",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
     "id": "tldr-en-linux-wmctrl-3",
     "type": "command",
-    "title": "wmctrl - Switch to a workspace",
-    "content": "wmctrl -s {{workspace_number}}",
+    "title": "wmctrl - Move a window to the current workspace, [R]aise it, and give it focus",
+    "content": "wmctrl -R {{window_title}}",
     "group": "Linux Ops",
-    "description": "wmctrl: CLI for X Window Manager. (Switch to a workspace)",
+    "description": "wmctrl: CLI for X Window Manager. (Move a window to the current workspace, [R]aise it, and give it focus)",
     "tags": [
       "linux",
       "wmctrl",
@@ -38881,6 +39316,21 @@
   },
   {
     "id": "tldr-en-linux-wmctrl-4",
+    "type": "command",
+    "title": "wmctrl - [s]witch to a workspace",
+    "content": "wmctrl -s {{workspace_number}}",
+    "group": "Linux Ops",
+    "description": "wmctrl: CLI for X Window Manager. ([s]witch to a workspace)",
+    "tags": [
+      "linux",
+      "wmctrl",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-wmctrl-5",
     "type": "command",
     "title": "wmctrl - Select a window and toggle fullscreen",
     "content": "wmctrl -r {{window_title}} -b toggle,fullscreen",
@@ -38895,12 +39345,27 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-linux-wmctrl-5",
+    "id": "tldr-en-linux-wmctrl-6",
     "type": "command",
     "title": "wmctrl - Select a window and move it to a workspace",
     "content": "wmctrl -r {{window_title}} -t {{workspace_number}}",
     "group": "Linux Ops",
     "description": "wmctrl: CLI for X Window Manager. (Select a window and move it to a workspace)",
+    "tags": [
+      "linux",
+      "wmctrl",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-wmctrl-7",
+    "type": "command",
+    "title": "wmctrl - [c]lose a window gracefully",
+    "content": "wmctrl -c {{window_title}}",
+    "group": "Linux Ops",
+    "description": "wmctrl: CLI for X Window Manager. ([c]lose a window gracefully)",
     "tags": [
       "linux",
       "wmctrl",
@@ -57843,7 +58308,7 @@
     "id": "tldr-en-linux-lvreduce-0",
     "type": "command",
     "title": "lvreduce - Reduce a volume's size to 120 GB",
-    "content": "sudo lvreduce {{[-L|--size]}} {{120G}} {{logical_volume}}",
+    "content": "sudo lvreduce {{[-L|--size]}} 120G {{logical_volume}}",
     "group": "Linux Ops",
     "description": "lvreduce: Reduce the size of a logical volume. (Reduce a volume's size to 120 GB)",
     "tags": [
@@ -57858,7 +58323,7 @@
     "id": "tldr-en-linux-lvreduce-1",
     "type": "command",
     "title": "lvreduce - Reduce a volume's size by 40 GB as well as the underlying filesystem",
-    "content": "sudo lvreduce {{[-L|--size]}} -{{40G}} {{[-r|--resizefs]}} {{logical_volume}}",
+    "content": "sudo lvreduce {{[-L|--size]}} -40G {{[-r|--resizefs]}} {{logical_volume}}",
     "group": "Linux Ops",
     "description": "lvreduce: Reduce the size of a logical volume. (Reduce a volume's size by 40 GB as well as the underlying filesystem)",
     "tags": [
@@ -65079,6 +65544,126 @@
     "tags": [
       "linux",
       "swupd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-0",
+    "type": "command",
+    "title": "lxd - Initialize LXD interactively",
+    "content": "sudo lxd init",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Initialize LXD interactively)",
+    "tags": [
+      "linux",
+      "lxd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-1",
+    "type": "command",
+    "title": "lxd - Initialize LXD with a default configuration",
+    "content": "sudo lxd init --minimal",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Initialize LXD with a default configuration)",
+    "tags": [
+      "linux",
+      "lxd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-2",
+    "type": "command",
+    "title": "lxd - Initialize LXD non-interactively from a preseed file",
+    "content": "sudo lxd init --preseed <{{path/to/preseed.yaml}}",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Initialize LXD non-interactively from a preseed file)",
+    "tags": [
+      "linux",
+      "lxd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-3",
+    "type": "command",
+    "title": "lxd - Start the daemon and allow members of a specific group to talk to it",
+    "content": "sudo lxd --group {{group}}",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Start the daemon and allow members of a specific group to talk to it)",
+    "tags": [
+      "linux",
+      "lxd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-4",
+    "type": "command",
+    "title": "lxd - Wait until the daemon is ready to handle requests",
+    "content": "sudo lxd waitready",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Wait until the daemon is ready to handle requests)",
+    "tags": [
+      "linux",
+      "lxd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-5",
+    "type": "command",
+    "title": "lxd - Stop all instances and shut down the daemon",
+    "content": "sudo lxd shutdown",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Stop all instances and shut down the daemon)",
+    "tags": [
+      "linux",
+      "lxd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-6",
+    "type": "command",
+    "title": "lxd - Display help",
+    "content": "lxd {{[-h|--help]}}",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Display help)",
+    "tags": [
+      "linux",
+      "lxd",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-lxd-7",
+    "type": "command",
+    "title": "lxd - Display version",
+    "content": "lxd --version",
+    "group": "Linux Ops",
+    "description": "lxd: The LXD daemon, a manager for containers and virtual machines. Usually started by the init system and used through `lxc`. (Display version)",
+    "tags": [
+      "linux",
+      "lxd",
       "tldr",
       "en"
     ],
@@ -77088,7 +77673,7 @@
     "id": "tldr-en-linux-parted.interactive-3",
     "type": "command",
     "title": "parted.interactive - [Interactive] Create a 16 GB partition with the specified filesystem in interactive mode (`GPT` partition table)",
-    "content": "mkpart {{partition_name}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} {{16G}}",
+    "content": "mkpart {{partition_name}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} 16G",
     "group": "Linux Ops",
     "description": "parted.interactive: A partition manipulation program. ([Interactive] Create a 16 GB partition with the specified filesystem in interactive mode (`GPT` partition table))",
     "tags": [
@@ -77103,7 +77688,7 @@
     "id": "tldr-en-linux-parted.interactive-4",
     "type": "command",
     "title": "parted.interactive - [Interactive] Create a 16 GB partition with the specified filesystem in interactive mode (`MBR` partition table)",
-    "content": "mkpart {{primary|logical|extended}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} {{16G}}",
+    "content": "mkpart {{primary|logical|extended}} {{btrfs|ext2|ext3|ext4|fat16|fat32|hfs|hfs+|linux-swap|ntfs|reiserfs|udf|xfs}} {{0%}} 16G",
     "group": "Linux Ops",
     "description": "parted.interactive: A partition manipulation program. ([Interactive] Create a 16 GB partition with the specified filesystem in interactive mode (`MBR` partition table))",
     "tags": [
@@ -79968,7 +80553,7 @@
     "id": "tldr-en-linux-firewall-cmd-1",
     "type": "command",
     "title": "firewall-cmd - Permanently move the interface into the block zone, effectively blocking all communication",
-    "content": "firewall-cmd --permanent --zone {{block}} --change-interface {{enp1s0}}",
+    "content": "firewall-cmd --permanent --zone block --change-interface {{enp1s0}}",
     "group": "Linux Ops",
     "description": "firewall-cmd: The firewalld client. View and adapt the runtime or permanent firewall configuration state. (Permanently move the interface into the block zone, effectively blocking all communication)",
     "tags": [
@@ -81588,7 +82173,7 @@
     "id": "tldr-en-linux-dropbearkey-0",
     "type": "command",
     "title": "dropbearkey - Generate an SSH key of [t]ype ed25519 and write it to key [f]ile",
-    "content": "dropbearkey -t {{ed25519}} -f {{path/to/key_file}}",
+    "content": "dropbearkey -t ed25519 -f {{path/to/key_file}}",
     "group": "Linux Ops",
     "description": "dropbearkey: Generate SSH keys in Dropbear format. (Generate an SSH key of [t]ype ed25519 and write it to key [f]ile)",
     "tags": [
@@ -81603,7 +82188,7 @@
     "id": "tldr-en-linux-dropbearkey-1",
     "type": "command",
     "title": "dropbearkey - Generate an SSH key of [t]ype ecdsa and write it to key [f]ile",
-    "content": "dropbearkey -t {{ecdsa}} -f {{path/to/key_file}}",
+    "content": "dropbearkey -t ecdsa -f {{path/to/key_file}}",
     "group": "Linux Ops",
     "description": "dropbearkey: Generate SSH keys in Dropbear format. (Generate an SSH key of [t]ype ecdsa and write it to key [f]ile)",
     "tags": [
@@ -81618,7 +82203,7 @@
     "id": "tldr-en-linux-dropbearkey-2",
     "type": "command",
     "title": "dropbearkey - Generate an SSH key of [t]ype RSA with 4096-bit key [s]ize and write it to key [f]ile",
-    "content": "dropbearkey -t {{rsa}} -s {{4096}} -f {{path/to/key_file}}",
+    "content": "dropbearkey -t rsa -s 4096 -f {{path/to/key_file}}",
     "group": "Linux Ops",
     "description": "dropbearkey: Generate SSH keys in Dropbear format. (Generate an SSH key of [t]ype RSA with 4096-bit key [s]ize and write it to key [f]ile)",
     "tags": [
@@ -83388,7 +83973,7 @@
     "id": "tldr-en-linux-phpdismod-0",
     "type": "command",
     "title": "phpdismod - Disable the JSON extension for every SAPI of every PHP version",
-    "content": "sudo phpdismod {{json}}",
+    "content": "sudo phpdismod json",
     "group": "Linux Ops",
     "description": "phpdismod: Disable PHP extensions on Debian-based OSes. (Disable the JSON extension for every SAPI of every PHP version)",
     "tags": [
@@ -83403,7 +83988,7 @@
     "id": "tldr-en-linux-phpdismod-1",
     "type": "command",
     "title": "phpdismod - Disable the JSON extension for PHP 7.3 with the cli SAPI",
-    "content": "sudo phpdismod -v {{7.3}} -s {{cli}} {{json}}",
+    "content": "sudo phpdismod -v 7.3 -s cli json",
     "group": "Linux Ops",
     "description": "phpdismod: Disable PHP extensions on Debian-based OSes. (Disable the JSON extension for PHP 7.3 with the cli SAPI)",
     "tags": [
@@ -83822,10 +84407,10 @@
   {
     "id": "tldr-en-linux-aur-7",
     "type": "command",
-    "title": "aur - Remove a package form the repository metadata (does not remove the package file itself)",
+    "title": "aur - Remove a package from the repository metadata (does not remove the package file itself)",
     "content": "repo-remove {{path/to/database.db.tar.gz}} {{package}}",
     "group": "Linux Ops",
-    "description": "aur: Build packages from the AUR and manage local repositories. Note: A local repository needs to be defined in `/etc/pacman.conf` and `vifm` needs to be installed for this to fully function. (Remove a package form the repository metadata (does not remove the package file itself))",
+    "description": "aur: Build packages from the AUR and manage local repositories. Note: A local repository needs to be defined in `/etc/pacman.conf` and `vifm` needs to be installed for this to fully function. (Remove a package from the repository metadata (does not remove the package file itself))",
     "tags": [
       "linux",
       "aur",
@@ -89270,7 +89855,7 @@
     "title": "fuseiso - Mount an ISO image to a given directory",
     "content": "fuseiso {{path/to/image.iso}} {{path/to/mount_point}}",
     "group": "Linux Ops",
-    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF and IMG filesystem images. (Mount an ISO image to a given directory)",
+    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF, and IMG filesystem images. (Mount an ISO image to a given directory)",
     "tags": [
       "linux",
       "fuseiso",
@@ -89285,7 +89870,7 @@
     "title": "fuseiso - Mount an ISO image, automatically creating the mount point if it doesn't exist (and deleting it on unmount)",
     "content": "fuseiso -p {{path/to/image.iso}} {{path/to/mount_point}}",
     "group": "Linux Ops",
-    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF and IMG filesystem images. (Mount an ISO image, automatically creating the mount point if it doesn't exist (and deleting it on unmount))",
+    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF, and IMG filesystem images. (Mount an ISO image, automatically creating the mount point if it doesn't exist (and deleting it on unmount))",
     "tags": [
       "linux",
       "fuseiso",
@@ -89300,7 +89885,7 @@
     "title": "fuseiso - Mount an ISO image in the foreground (useful for debugging)",
     "content": "fuseiso -f {{path/to/image.iso}} {{path/to/mount_point}}",
     "group": "Linux Ops",
-    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF and IMG filesystem images. (Mount an ISO image in the foreground (useful for debugging))",
+    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF, and IMG filesystem images. (Mount an ISO image in the foreground (useful for debugging))",
     "tags": [
       "linux",
       "fuseiso",
@@ -89315,7 +89900,7 @@
     "title": "fuseiso - Unmount an image using the standard FUSE unmount utility",
     "content": "fusermount -u {{path/to/mount_point}}",
     "group": "Linux Ops",
-    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF and IMG filesystem images. (Unmount an image using the standard FUSE unmount utility)",
+    "description": "fuseiso: FUSE module to mount ISO, BIN, NRG, MDF, and IMG filesystem images. (Unmount an image using the standard FUSE unmount utility)",
     "tags": [
       "linux",
       "fuseiso",
@@ -100050,6 +100635,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-bootctl-7",
+    "type": "command",
+    "title": "bootctl - Check whether `systemd-boot` is installed in the EFI system partition",
+    "content": "sudo bootctl is-installed",
+    "group": "Linux Ops",
+    "description": "bootctl: Control EFI firmware boot settings and manage boot loader. (Check whether `systemd-boot` is installed in the EFI system partition)",
+    "tags": [
+      "linux",
+      "bootctl",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-qm-guest-exec-0",
     "type": "command",
     "title": "qm-guest-exec - Execute a specific command via a guest agent",
@@ -100083,7 +100683,7 @@
     "id": "tldr-en-linux-qm-guest-exec-2",
     "type": "command",
     "title": "qm-guest-exec - Execute a specific command via a guest agent with a specified timeout of 10 seconds",
-    "content": "qm {{[g|guest]}} exec {{100}} {{argument1 argument2...}} --timeout {{10}}",
+    "content": "qm {{[g|guest]}} exec {{100}} {{argument1 argument2...}} --timeout 10",
     "group": "Linux Ops",
     "description": "qm-guest-exec: Execute a specific command via a guest agent. (Execute a specific command via a guest agent with a specified timeout of 10 seconds)",
     "tags": [
@@ -114198,7 +114798,7 @@
     "id": "tldr-en-linux-virt-install-0",
     "type": "command",
     "title": "virt-install - Create a virtual machine with 1 GB RAM and 12 GB storage and start a Debian installation",
-    "content": "virt-install {{[-n|--name]}} {{vm_name}} --memory {{1024}} --disk path={{path/to/image.qcow2}},size={{12}} {{[-c|--cdrom]}} {{path/to/debian.iso}}",
+    "content": "virt-install {{[-n|--name]}} {{vm_name}} --memory 1024 --disk path={{path/to/image.qcow2}},size=12 {{[-c|--cdrom]}} {{path/to/debian.iso}}",
     "group": "Linux Ops",
     "description": "virt-install: Create virtual machines with libvirt and begin OS installation. Note: You may need to pass `--connect URI` to the commands or set up the URI in `$XDG_CONFIG_HOME/libvirt/libvirt.conf`. (Create a virtual machine with 1 GB RAM and 12 GB storage and start a Debian installation)",
     "tags": [
@@ -114213,7 +114813,7 @@
     "id": "tldr-en-linux-virt-install-1",
     "type": "command",
     "title": "virt-install - Create a x86-64, KVM-accelerated, UEFI-based virtual machine with the Q35 chipset, 4 GiB RAM, 16 GiB RAW storage, and start a Fedora installation",
-    "content": "virt-install {{[-n|--name]}} {{vm_name}} --arch {{x86_64}} --virt-type {{kvm}} --machine {{q35}} --boot {{uefi}} --memory {{4096}} --disk path={{path/to/image.raw}},size={{16}} {{[-c|--cdrom]}} {{path/to/fedora.iso}}",
+    "content": "virt-install {{[-n|--name]}} {{vm_name}} --arch x86_64 --virt-type kvm --machine q35 --boot uefi --memory 4096 --disk path={{path/to/image.raw}},size=16 {{[-c|--cdrom]}} {{path/to/fedora.iso}}",
     "group": "Linux Ops",
     "description": "virt-install: Create virtual machines with libvirt and begin OS installation. Note: You may need to pass `--connect URI` to the commands or set up the URI in `$XDG_CONFIG_HOME/libvirt/libvirt.conf`. (Create a x86-64, KVM-accelerated, UEFI-based virtual machine with the Q35 chipset, 4 GiB RAM, 16 GiB RAW storage, and start a Fedora installation)",
     "tags": [
@@ -114243,7 +114843,7 @@
     "id": "tldr-en-linux-virt-install-3",
     "type": "command",
     "title": "virt-install - Create a virtual machine with 16 GiB RAM, 250 GiB storage, 8 cores with hyperthreading, a specific CPU topology, and a CPU model that shares most features with the host CPU",
-    "content": "virt-install {{[-n|--name]}} {{vm_name}} --cpu {{host-model}},topology.sockets={{1}},topology.cores={{4}},topology.threads={{2}} --memory {{16384}} --disk path={{path/to/image.qcow2}},size={{250}} {{[-c|--cdrom]}} {{path/to/debian.iso}}",
+    "content": "virt-install {{[-n|--name]}} {{vm_name}} --cpu {{host-model}},topology.sockets=1,topology.cores=4,topology.threads=2 --memory 16384 --disk path={{path/to/image.qcow2}},size=250 {{[-c|--cdrom]}} {{path/to/debian.iso}}",
     "group": "Linux Ops",
     "description": "virt-install: Create virtual machines with libvirt and begin OS installation. Note: You may need to pass `--connect URI` to the commands or set up the URI in `$XDG_CONFIG_HOME/libvirt/libvirt.conf`. (Create a virtual machine with 16 GiB RAM, 250 GiB storage, 8 cores with hyperthreading, a specific CPU topology, and a CPU model that shares most features with the host CPU)",
     "tags": [
@@ -117930,6 +118530,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-linux-dont-starve-together-0",
+    "type": "command",
+    "title": "dont-starve-together - Start the server in LAN mode",
+    "content": "{{path/to}}/dontstarve_dedicated_server_nullrenderer_x64 -lan",
+    "group": "Linux Ops",
+    "description": "dont-starve-together: Start a headless Don't Starve Together server. (Start the server in LAN mode)",
+    "tags": [
+      "linux",
+      "dont-starve-together",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-linux-ip-route-0",
     "type": "command",
     "title": "ip-route - Display the `main` routing table",
@@ -118742,10 +119357,10 @@
   {
     "id": "tldr-en-linux-lvscan-1",
     "type": "command",
-    "title": "lvscan - List only active logical volumes",
-    "content": "sudo lvscan --active",
+    "title": "lvscan - List logical volumes, including internal ones such as mirror components",
+    "content": "sudo lvscan {{[-a|--all]}}",
     "group": "Linux Ops",
-    "description": "lvscan: Scan (list) all logical volumes in the system. Part of the LVM (Logical Volume Manager) suite. (List only active logical volumes)",
+    "description": "lvscan: Scan (list) all logical volumes in the system. Part of the LVM (Logical Volume Manager) suite. (List logical volumes, including internal ones such as mirror components)",
     "tags": [
       "linux",
       "lvscan",
@@ -118756,21 +119371,6 @@
   },
   {
     "id": "tldr-en-linux-lvscan-2",
-    "type": "command",
-    "title": "lvscan - List only inactive logical volumes",
-    "content": "sudo lvscan --inactive",
-    "group": "Linux Ops",
-    "description": "lvscan: Scan (list) all logical volumes in the system. Part of the LVM (Logical Volume Manager) suite. (List only inactive logical volumes)",
-    "tags": [
-      "linux",
-      "lvscan",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-linux-lvscan-3",
     "type": "command",
     "title": "lvscan - Display logical volumes in JSON format",
     "content": "sudo lvscan --reportformat json",
@@ -121743,7 +122343,7 @@
     "id": "tldr-en-linux-blkdiscard-0",
     "type": "command",
     "title": "blkdiscard - Discard all sectors on a device, removing all data",
-    "content": "blkdiscard {{/dev/device}}",
+    "content": "sudo blkdiscard {{/dev/device}}",
     "group": "Linux Ops",
     "description": "blkdiscard: Discard device sectors on storage devices. Useful for SSDs. (Discard all sectors on a device, removing all data)",
     "tags": [
@@ -121758,7 +122358,7 @@
     "id": "tldr-en-linux-blkdiscard-1",
     "type": "command",
     "title": "blkdiscard - Securely discard all blocks on a device, removing all data",
-    "content": "blkdiscard {{[-s|--secure]}} {{/dev/device}}",
+    "content": "sudo blkdiscard {{[-s|--secure]}} {{/dev/device}}",
     "group": "Linux Ops",
     "description": "blkdiscard: Discard device sectors on storage devices. Useful for SSDs. (Securely discard all blocks on a device, removing all data)",
     "tags": [
@@ -121773,7 +122373,7 @@
     "id": "tldr-en-linux-blkdiscard-2",
     "type": "command",
     "title": "blkdiscard - Discard the first 100 MB of a device",
-    "content": "blkdiscard {{[-l|--length]}} 100MB {{/dev/device}}",
+    "content": "sudo blkdiscard {{[-l|--length]}} 100MB {{/dev/device}}",
     "group": "Linux Ops",
     "description": "blkdiscard: Discard device sectors on storage devices. Useful for SSDs. (Discard the first 100 MB of a device)",
     "tags": [
@@ -122544,6 +123144,96 @@
     "tags": [
       "linux",
       "mkhomedir_helper",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-admin-0",
+    "type": "command",
+    "title": "virt-admin - Start the interactive administration shell",
+    "content": "virt-admin",
+    "group": "Linux Ops",
+    "description": "virt-admin: Manage and monitor the libvirt daemon, including connected clients, server settings, logging, and daemon behaviour. (Start the interactive administration shell)",
+    "tags": [
+      "linux",
+      "virt-admin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-admin-1",
+    "type": "command",
+    "title": "virt-admin - Connect to a specific daemon and print the version",
+    "content": "virt-admin {{[-c|--connect]}} {{virtqemud:///system}} version",
+    "group": "Linux Ops",
+    "description": "virt-admin: Manage and monitor the libvirt daemon, including connected clients, server settings, logging, and daemon behaviour. (Connect to a specific daemon and print the version)",
+    "tags": [
+      "linux",
+      "virt-admin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-admin-2",
+    "type": "command",
+    "title": "virt-admin - Display clients connected to a server",
+    "content": "sudo virt-admin client-list {{server}}",
+    "group": "Linux Ops",
+    "description": "virt-admin: Manage and monitor the libvirt daemon, including connected clients, server settings, logging, and daemon behaviour. (Display clients connected to a server)",
+    "tags": [
+      "linux",
+      "virt-admin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-admin-3",
+    "type": "command",
+    "title": "virt-admin - Display information about a specific connected client",
+    "content": "sudo virt-admin client-info {{server}} {{client_id}}",
+    "group": "Linux Ops",
+    "description": "virt-admin: Manage and monitor the libvirt daemon, including connected clients, server settings, logging, and daemon behaviour. (Display information about a specific connected client)",
+    "tags": [
+      "linux",
+      "virt-admin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-admin-4",
+    "type": "command",
+    "title": "virt-admin - Instruct the daemon to exit gracefully",
+    "content": "sudo virt-admin daemon-shutdown",
+    "group": "Linux Ops",
+    "description": "virt-admin: Manage and monitor the libvirt daemon, including connected clients, server settings, logging, and daemon behaviour. (Instruct the daemon to exit gracefully)",
+    "tags": [
+      "linux",
+      "virt-admin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-virt-admin-5",
+    "type": "command",
+    "title": "virt-admin - Display help",
+    "content": "virt-admin help",
+    "group": "Linux Ops",
+    "description": "virt-admin: Manage and monitor the libvirt daemon, including connected clients, server settings, logging, and daemon behaviour. (Display help)",
+    "tags": [
+      "linux",
+      "virt-admin",
       "tldr",
       "en"
     ],
@@ -133614,6 +134304,66 @@
     "tags": [
       "linux",
       "alsamixer",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-pin-0",
+    "type": "command",
+    "title": "flatpak-pin - List pinned patterns",
+    "content": "flatpak pin",
+    "group": "Linux Ops",
+    "description": "flatpak-pin: Pin runtimes so they are not removed automatically when they become unused. (List pinned patterns)",
+    "tags": [
+      "linux",
+      "flatpak-pin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-pin-1",
+    "type": "command",
+    "title": "flatpak-pin - Pin runtimes matching a pattern",
+    "content": "flatpak pin {{org.freedesktop.Platform//24.08}}",
+    "group": "Linux Ops",
+    "description": "flatpak-pin: Pin runtimes so they are not removed automatically when they become unused. (Pin runtimes matching a pattern)",
+    "tags": [
+      "linux",
+      "flatpak-pin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-pin-2",
+    "type": "command",
+    "title": "flatpak-pin - Pin a runtime in the current user installation",
+    "content": "flatpak pin {{[-u|--user]}} {{org.freedesktop.Platform//24.08}}",
+    "group": "Linux Ops",
+    "description": "flatpak-pin: Pin runtimes so they are not removed automatically when they become unused. (Pin a runtime in the current user installation)",
+    "tags": [
+      "linux",
+      "flatpak-pin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-linux-flatpak-pin-3",
+    "type": "command",
+    "title": "flatpak-pin - Remove a pin (the pattern must match exactly as shown by `flatpak pin`)",
+    "content": "flatpak pin --remove {{org.freedesktop.Platform//24.08}}",
+    "group": "Linux Ops",
+    "description": "flatpak-pin: Pin runtimes so they are not removed automatically when they become unused. (Remove a pin (the pattern must match exactly as shown by `flatpak pin`))",
+    "tags": [
+      "linux",
+      "flatpak-pin",
       "tldr",
       "en"
     ],

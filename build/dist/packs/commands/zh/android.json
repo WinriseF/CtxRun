@@ -468,7 +468,7 @@
     "id": "tldr-zh-android-pm-6",
     "type": "command",
     "title": "pm - 为应用授予权限",
-    "content": "pm grant {{包名}} {{android.permission.CAMERA|android.permission.ACCESS_FINE_LOCATION|android.permission.READ_CONTACTS|...}}",
+    "content": "pm grant {{软件包}} {{android.permission.CAMERA|android.permission.ACCESS_FINE_LOCATION|android.permission.READ_CONTACTS|...}}",
     "group": "Android 开发",
     "description": "pm: 安卓软件包管理工具。 (为应用授予权限)",
     "tags": [
@@ -483,7 +483,7 @@
     "id": "tldr-zh-android-pm-7",
     "type": "command",
     "title": "pm - 撤销应用权限",
-    "content": "pm revoke {{包名}} {{android.permission.CAMERA|android.permission.ACCESS_FINE_LOCATION|android.permission.READ_CONTACTS|...}}",
+    "content": "pm revoke {{软件包}} {{android.permission.CAMERA|android.permission.ACCESS_FINE_LOCATION|android.permission.READ_CONTACTS|...}}",
     "group": "Android 开发",
     "description": "pm: 安卓软件包管理工具。 (撤销应用权限)",
     "tags": [
@@ -663,7 +663,7 @@
     "id": "tldr-zh-android-logcat-4",
     "type": "command",
     "title": "logcat - 显示特定包的进程日志",
-    "content": "logcat --pid $(pidof -s {{包}})",
+    "content": "logcat --pid $(pidof -s {{软件包}})",
     "group": "Android 开发",
     "description": "logcat: 转储系统消息日志，包括发生错误时的堆栈跟踪信息，以及应用程序记录的信息消息。 (显示特定包的进程日志)",
     "tags": [

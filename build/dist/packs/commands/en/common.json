@@ -16230,6 +16230,111 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-podman-rm-0",
+    "type": "command",
+    "title": "podman-rm - Remove one or more stopped containers",
+    "content": "podman rm {{container_name1 container_name2 ...}}",
+    "group": "Common Tools",
+    "description": "podman-rm: Remove one or more containers. (Remove one or more stopped containers)",
+    "tags": [
+      "common",
+      "podman-rm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-rm-1",
+    "type": "command",
+    "title": "podman-rm - Force remove a running or paused container",
+    "content": "podman rm {{[-f|--force]}} {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-rm: Remove one or more containers. (Force remove a running or paused container)",
+    "tags": [
+      "common",
+      "podman-rm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-rm-2",
+    "type": "command",
+    "title": "podman-rm - Remove a container and its anonymous volumes",
+    "content": "podman rm {{[-v|--volumes]}} {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-rm: Remove one or more containers. (Remove a container and its anonymous volumes)",
+    "tags": [
+      "common",
+      "podman-rm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-rm-3",
+    "type": "command",
+    "title": "podman-rm - Remove a container and all containers that depend on it",
+    "content": "podman rm --depend {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-rm: Remove one or more containers. (Remove a container and all containers that depend on it)",
+    "tags": [
+      "common",
+      "podman-rm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-rm-4",
+    "type": "command",
+    "title": "podman-rm - Remove all exited containers",
+    "content": "podman rm --filter status=exited",
+    "group": "Common Tools",
+    "description": "podman-rm: Remove one or more containers. (Remove all exited containers)",
+    "tags": [
+      "common",
+      "podman-rm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-rm-5",
+    "type": "command",
+    "title": "podman-rm - Force remove all containers, regardless of their state",
+    "content": "podman rm {{[-f|--force]}} {{[-a|--all]}}",
+    "group": "Common Tools",
+    "description": "podman-rm: Remove one or more containers. (Force remove all containers, regardless of their state)",
+    "tags": [
+      "common",
+      "podman-rm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-rm-6",
+    "type": "command",
+    "title": "podman-rm - Remove containers without failing if they do not exist",
+    "content": "podman rm {{[-i|--ignore]}} {{container_name1 container_name2 ...}}",
+    "group": "Common Tools",
+    "description": "podman-rm: Remove one or more containers. (Remove containers without failing if they do not exist)",
+    "tags": [
+      "common",
+      "podman-rm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-pg_verifybackup-0",
     "type": "command",
     "title": "pg_verifybackup - Verify a backup stored in a specific directory",
@@ -22710,6 +22815,111 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-podman-logs-0",
+    "type": "command",
+    "title": "podman-logs - Display the logs of a container",
+    "content": "podman logs {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-logs: Display the logs of one or more containers. (Display the logs of a container)",
+    "tags": [
+      "common",
+      "podman-logs",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-logs-1",
+    "type": "command",
+    "title": "podman-logs - Display the logs of a container and follow log output",
+    "content": "podman logs {{[-f|--follow]}} {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-logs: Display the logs of one or more containers. (Display the logs of a container and follow log output)",
+    "tags": [
+      "common",
+      "podman-logs",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-logs-2",
+    "type": "command",
+    "title": "podman-logs - Display the last 10 lines of logs",
+    "content": "podman logs --tail 10 {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-logs: Display the logs of one or more containers. (Display the last 10 lines of logs)",
+    "tags": [
+      "common",
+      "podman-logs",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-logs-3",
+    "type": "command",
+    "title": "podman-logs - Display the logs with timestamps",
+    "content": "podman logs {{[-t|--timestamps]}} {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-logs: Display the logs of one or more containers. (Display the logs with timestamps)",
+    "tags": [
+      "common",
+      "podman-logs",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-logs-4",
+    "type": "command",
+    "title": "podman-logs - Display the logs generated in the last 10 minutes",
+    "content": "podman logs --since 10m {{container_name}}",
+    "group": "Common Tools",
+    "description": "podman-logs: Display the logs of one or more containers. (Display the logs generated in the last 10 minutes)",
+    "tags": [
+      "common",
+      "podman-logs",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-logs-5",
+    "type": "command",
+    "title": "podman-logs - Display the logs of multiple containers, prefixed with the container name",
+    "content": "podman logs {{[-n|--names]}} {{container_name1 container_name2 ...}}",
+    "group": "Common Tools",
+    "description": "podman-logs: Display the logs of one or more containers. (Display the logs of multiple containers, prefixed with the container name)",
+    "tags": [
+      "common",
+      "podman-logs",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-logs-6",
+    "type": "command",
+    "title": "podman-logs - Display the logs of the latest created container",
+    "content": "podman logs {{[-l|--latest]}}",
+    "group": "Common Tools",
+    "description": "podman-logs: Display the logs of one or more containers. (Display the logs of the latest created container)",
+    "tags": [
+      "common",
+      "podman-logs",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-virsh-pool-define-as-0",
     "type": "command",
     "title": "virsh-pool-define-as - Create the configuration file for a storage pool called pool_name using `/var/vms` as the underlying storage system",
@@ -23853,7 +24063,7 @@
     "id": "tldr-en-common-openssl-0",
     "type": "command",
     "title": "openssl - Generate a private key and encrypt the output file using AES-256",
-    "content": "openssl genpkey -algorithm {{rsa|ec}} -out {{path/to/private.key}} -aes256",
+    "content": "openssl genpkey -algorithm {{rsa|ed25519|...}} -out {{path/to/private.key}} -aes256",
     "group": "Common Tools",
     "description": "openssl: OpenSSL cryptographic toolkit. Some subcommands such as `req` have their own usage documentation. (Generate a private key and encrypt the output file using AES-256)",
     "tags": [
@@ -24024,6 +24234,126 @@
     "tags": [
       "common",
       "salt",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-0",
+    "type": "command",
+    "title": "docker-buildx-history - List build records for the current builder",
+    "content": "docker buildx history ls",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (List build records for the current builder)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-1",
+    "type": "command",
+    "title": "docker-buildx-history - List only failed builds",
+    "content": "docker buildx history ls --filter status=error",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (List only failed builds)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-2",
+    "type": "command",
+    "title": "docker-buildx-history - Show details of the most recent build",
+    "content": "docker buildx history inspect",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (Show details of the most recent build)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-3",
+    "type": "command",
+    "title": "docker-buildx-history - Show details of a build in a specific format",
+    "content": "docker buildx history inspect {{build_id}} --format {{pretty|json}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (Show details of a build in a specific format)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-4",
+    "type": "command",
+    "title": "docker-buildx-history - Print the logs of the build before the most recent one",
+    "content": "docker buildx history logs ^1",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (Print the logs of the build before the most recent one)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-5",
+    "type": "command",
+    "title": "docker-buildx-history - Export a build record to a file",
+    "content": "docker buildx history export {{build_id}} {{[-o|--output]}} {{path/to/file.dockerbuild}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (Export a build record to a file)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-6",
+    "type": "command",
+    "title": "docker-buildx-history - Remove specific build records",
+    "content": "docker buildx history rm {{build_id1 build_id2 ...}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (Remove specific build records)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-history-7",
+    "type": "command",
+    "title": "docker-buildx-history - Remove all build records of the current builder",
+    "content": "docker buildx history rm --all",
+    "group": "Common Tools",
+    "description": "docker-buildx-history: Work with build records of a builder. (Remove all build records of the current builder)",
+    "tags": [
+      "common",
+      "docker-buildx-history",
       "tldr",
       "en"
     ],
@@ -25773,7 +26103,7 @@
     "id": "tldr-en-common-grafana-cli-admin-0",
     "type": "command",
     "title": "grafana-cli-admin - Reset the admin password",
-    "content": "grafana cli admin reset-admin-password {{new_password}}",
+    "content": "sudo grafana cli admin reset-admin-password {{new_password}}",
     "group": "Common Tools",
     "description": "grafana-cli-admin: Manage Grafana administrator commands. (Reset the admin password)",
     "tags": [
@@ -25788,7 +26118,7 @@
     "id": "tldr-en-common-grafana-cli-admin-1",
     "type": "command",
     "title": "grafana-cli-admin - Reset the password for a specific user",
-    "content": "grafana cli admin reset-admin-password --user-id {{user_id}} {{new_password}}",
+    "content": "sudo grafana cli admin reset-admin-password --user-id {{user_id}} {{new_password}}",
     "group": "Common Tools",
     "description": "grafana-cli-admin: Manage Grafana administrator commands. (Reset the password for a specific user)",
     "tags": [
@@ -25803,7 +26133,7 @@
     "id": "tldr-en-common-grafana-cli-admin-2",
     "type": "command",
     "title": "grafana-cli-admin - Reset the password using a specific Grafana home directory",
-    "content": "grafana cli --homepath {{path/to/grafana}} admin reset-admin-password {{new_password}}",
+    "content": "sudo grafana cli --homepath {{path/to/grafana}} admin reset-admin-password {{new_password}}",
     "group": "Common Tools",
     "description": "grafana-cli-admin: Manage Grafana administrator commands. (Reset the password using a specific Grafana home directory)",
     "tags": [
@@ -25821,21 +26151,6 @@
     "content": "grafana cli admin {{[-h|--help]}}",
     "group": "Common Tools",
     "description": "grafana-cli-admin: Manage Grafana administrator commands. (Display help)",
-    "tags": [
-      "common",
-      "grafana-cli-admin",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-common-grafana-cli-admin-4",
-    "type": "command",
-    "title": "grafana-cli-admin - Display version",
-    "content": "grafana cli admin {{[-v|--version]}}",
-    "group": "Common Tools",
-    "description": "grafana-cli-admin: Manage Grafana administrator commands. (Display version)",
     "tags": [
       "common",
       "grafana-cli-admin",
@@ -27410,7 +27725,7 @@
     "title": "prowler - Run an AWS, Azure, GCP, Kubernetes - as provider - audit with default checks",
     "content": "prowler {{provider}}",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Run an AWS, Azure, GCP, Kubernetes - as provider - audit with default checks)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Run an AWS, Azure, GCP, Kubernetes - as provider - audit with default checks)",
     "tags": [
       "common",
       "prowler",
@@ -27425,7 +27740,7 @@
     "title": "prowler - Show all available checks for a specific provider",
     "content": "prowler {{provider}} {{[-l|--list-checks]}}",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Show all available checks for a specific provider)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Show all available checks for a specific provider)",
     "tags": [
       "common",
       "prowler",
@@ -27440,7 +27755,7 @@
     "title": "prowler - Show all available services for a specific provider",
     "content": "prowler {{provider}} --list-services",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Show all available services for a specific provider)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Show all available services for a specific provider)",
     "tags": [
       "common",
       "prowler",
@@ -27455,7 +27770,7 @@
     "title": "prowler - Generate output in multiple formats, including JSON-ASFF for AWS Security Hub",
     "content": "prowler {{provider}} --output-modes {{csv,json-asff,html,...}}",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Generate output in multiple formats, including JSON-ASFF for AWS Security Hub)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Generate output in multiple formats, including JSON-ASFF for AWS Security Hub)",
     "tags": [
       "common",
       "prowler",
@@ -27470,7 +27785,7 @@
     "title": "prowler - Execute in verbose mode",
     "content": "prowler {{provider}} --verbose",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Execute in verbose mode)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Execute in verbose mode)",
     "tags": [
       "common",
       "prowler",
@@ -27485,7 +27800,7 @@
     "title": "prowler - Filter findings by status",
     "content": "prowler {{provider}} --status {{PASS,FAIL,MANUAL}}",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Filter findings by status)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Filter findings by status)",
     "tags": [
       "common",
       "prowler",
@@ -27500,7 +27815,7 @@
     "title": "prowler - Display help",
     "content": "prowler --help",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Display help)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Display help)",
     "tags": [
       "common",
       "prowler",
@@ -27515,7 +27830,7 @@
     "title": "prowler - Display version",
     "content": "prowler {{[-v|--version]}}",
     "group": "Common Tools",
-    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as  `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Display version)",
+    "description": "prowler: Perform security best practices assessments, audits, and compliance checks across AWS, Azure, Google Cloud, and Kubernetes. Some subcommands such as `azure`, `gcp`, `kubernetes`, etc. have their own usage documentation. (Display version)",
     "tags": [
       "common",
       "prowler",
@@ -35949,6 +36264,96 @@
     "tags": [
       "common",
       "nslookup",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-exec-0",
+    "type": "command",
+    "title": "podman-exec - Open an interactive shell inside a running container",
+    "content": "podman exec {{[-it|--interactive --tty]}} {{container_name}} {{sh}}",
+    "group": "Common Tools",
+    "description": "podman-exec: Execute a command in a running container. (Open an interactive shell inside a running container)",
+    "tags": [
+      "common",
+      "podman-exec",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-exec-1",
+    "type": "command",
+    "title": "podman-exec - Run a command in the background (detached) inside a running container",
+    "content": "podman exec {{[-d|--detach]}} {{container_name}} {{command}}",
+    "group": "Common Tools",
+    "description": "podman-exec: Execute a command in a running container. (Run a command in the background (detached) inside a running container)",
+    "tags": [
+      "common",
+      "podman-exec",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-exec-2",
+    "type": "command",
+    "title": "podman-exec - Run a command in a specific working directory",
+    "content": "podman exec {{[-it|--interactive --tty]}} {{[-w|--workdir]}} {{path/to/directory}} {{container_name}} {{command}}",
+    "group": "Common Tools",
+    "description": "podman-exec: Execute a command in a running container. (Run a command in a specific working directory)",
+    "tags": [
+      "common",
+      "podman-exec",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-exec-3",
+    "type": "command",
+    "title": "podman-exec - Run a command as a specific user",
+    "content": "podman exec {{[-u|--user]}} {{user}} {{container_name}} {{command}}",
+    "group": "Common Tools",
+    "description": "podman-exec: Execute a command in a running container. (Run a command as a specific user)",
+    "tags": [
+      "common",
+      "podman-exec",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-exec-4",
+    "type": "command",
+    "title": "podman-exec - Run a command with an environment variable set",
+    "content": "podman exec {{[-e|--env]}} {{variable_name}}={{value}} {{container_name}} {{command}}",
+    "group": "Common Tools",
+    "description": "podman-exec: Execute a command in a running container. (Run a command with an environment variable set)",
+    "tags": [
+      "common",
+      "podman-exec",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-podman-exec-5",
+    "type": "command",
+    "title": "podman-exec - Run a command in the latest created container (not available on macOS and Windows)",
+    "content": "podman exec {{[-l|--latest]}} {{command}}",
+    "group": "Common Tools",
+    "description": "podman-exec: Execute a command in a running container. (Run a command in the latest created container (not available on macOS and Windows))",
+    "tags": [
+      "common",
+      "podman-exec",
       "tldr",
       "en"
     ],
@@ -79935,6 +80340,126 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-glab-config-0",
+    "type": "command",
+    "title": "glab-config - Display the value of a specific configuration key",
+    "content": "glab config get {{key}}",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Display the value of a specific configuration key)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-config-1",
+    "type": "command",
+    "title": "glab-config - Open the global configuration file in the default text editor",
+    "content": "glab config edit",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Open the global configuration file in the default text editor)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-config-2",
+    "type": "command",
+    "title": "glab-config - Display the value of a configuration key for a specific host",
+    "content": "glab config get {{key}} --host {{host}}",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Display the value of a configuration key for a specific host)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-config-3",
+    "type": "command",
+    "title": "glab-config - Set a configuration key in the current repository's configuration",
+    "content": "glab config set {{key}} \"{{value}}\"",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Set a configuration key in the current repository's configuration)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-config-4",
+    "type": "command",
+    "title": "glab-config - Set a configuration key globally",
+    "content": "glab config set {{key}} \"{{value}}\" {{[-g|--global]}}",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Set a configuration key globally)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-config-5",
+    "type": "command",
+    "title": "glab-config - Set a configuration key for a specific host",
+    "content": "glab config set {{key}} \"{{value}}\" --host {{host}}",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Set a configuration key for a specific host)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-config-6",
+    "type": "command",
+    "title": "glab-config - Open the local configuration file in the default text editor",
+    "content": "glab config edit {{[-l|--local]}}",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Open the local configuration file in the default text editor)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-config-7",
+    "type": "command",
+    "title": "glab-config - Display the path to the global configuration file",
+    "content": "glab config path",
+    "group": "Common Tools",
+    "description": "glab-config: Manage configuration settings for the GitLab CLI. (Display the path to the global configuration file)",
+    "tags": [
+      "common",
+      "glab-config",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-tgcloud-0",
     "type": "command",
     "title": "tgcloud - Upload a file to a chat with a caption",
@@ -84750,6 +85275,96 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-tripwire-0",
+    "type": "command",
+    "title": "tripwire - Initialize the database using the configured policy",
+    "content": "sudo tripwire {{[-m i|--init]}}",
+    "group": "Common Tools",
+    "description": "tripwire: Monitor file and directory integrity. Requires configuration, signing keys, and a policy before initializing the database. (Initialize the database using the configured policy)",
+    "tags": [
+      "common",
+      "tripwire",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tripwire-1",
+    "type": "command",
+    "title": "tripwire - Check monitored files and directories for changes",
+    "content": "sudo tripwire {{[-m c|--check]}}",
+    "group": "Common Tools",
+    "description": "tripwire: Monitor file and directory integrity. Requires configuration, signing keys, and a policy before initializing the database. (Check monitored files and directories for changes)",
+    "tags": [
+      "common",
+      "tripwire",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tripwire-2",
+    "type": "command",
+    "title": "tripwire - Check a specific file or directory listed in the policy",
+    "content": "sudo tripwire {{[-m c|--check]}} {{path/to/file_or_directory}}",
+    "group": "Common Tools",
+    "description": "tripwire: Monitor file and directory integrity. Requires configuration, signing keys, and a policy before initializing the database. (Check a specific file or directory listed in the policy)",
+    "tags": [
+      "common",
+      "tripwire",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tripwire-3",
+    "type": "command",
+    "title": "tripwire - Update the database using an integrity report",
+    "content": "sudo tripwire {{[-m u|--update]}} {{[-r|--twrfile]}} {{path/to/report.twr}}",
+    "group": "Common Tools",
+    "description": "tripwire: Monitor file and directory integrity. Requires configuration, signing keys, and a policy before initializing the database. (Update the database using an integrity report)",
+    "tags": [
+      "common",
+      "tripwire",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tripwire-4",
+    "type": "command",
+    "title": "tripwire - Update the policy using a text policy file",
+    "content": "sudo tripwire {{[-m p|--update-policy]}} {{path/to/policy.txt}}",
+    "group": "Common Tools",
+    "description": "tripwire: Monitor file and directory integrity. Requires configuration, signing keys, and a policy before initializing the database. (Update the policy using a text policy file)",
+    "tags": [
+      "common",
+      "tripwire",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-tripwire-5",
+    "type": "command",
+    "title": "tripwire - Display help",
+    "content": "tripwire --help",
+    "group": "Common Tools",
+    "description": "tripwire: Monitor file and directory integrity. Requires configuration, signing keys, and a policy before initializing the database. (Display help)",
+    "tags": [
+      "common",
+      "tripwire",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-pnmtotiff-0",
     "type": "command",
     "title": "pnmtotiff - View documentation for the current command",
@@ -86148,7 +86763,7 @@
     "id": "tldr-en-common-grafana-cli-0",
     "type": "command",
     "title": "grafana-cli - Install plugins",
-    "content": "grafana cli plugins install {{plugin_id1 plugin_id2 ...}}",
+    "content": "sudo grafana cli plugins install {{plugin_id1 plugin_id2 ...}}",
     "group": "Common Tools",
     "description": "grafana-cli: Administer Grafana. (Install plugins)",
     "tags": [
@@ -86163,7 +86778,7 @@
     "id": "tldr-en-common-grafana-cli-1",
     "type": "command",
     "title": "grafana-cli - Specify a homepath when installing a plugin",
-    "content": "grafana cli --homepath {{/usr/share/grafana}} plugins install {{plugin_id}}",
+    "content": "sudo grafana cli --homepath {{/usr/share/grafana}} plugins install {{plugin_id}}",
     "group": "Common Tools",
     "description": "grafana-cli: Administer Grafana. (Specify a homepath when installing a plugin)",
     "tags": [
@@ -86178,7 +86793,7 @@
     "id": "tldr-en-common-grafana-cli-2",
     "type": "command",
     "title": "grafana-cli - Update plugins",
-    "content": "grafana cli plugins update {{plugin_id1 plugin_id2 ...}}",
+    "content": "sudo grafana cli plugins update {{plugin_id1 plugin_id2 ...}}",
     "group": "Common Tools",
     "description": "grafana-cli: Administer Grafana. (Update plugins)",
     "tags": [
@@ -86193,7 +86808,7 @@
     "id": "tldr-en-common-grafana-cli-3",
     "type": "command",
     "title": "grafana-cli - Remove plugins",
-    "content": "grafana cli plugins remove {{plugin_id1 plugin_id2 ...}}",
+    "content": "sudo grafana cli plugins remove {{plugin_id1 plugin_id2 ...}}",
     "group": "Common Tools",
     "description": "grafana-cli: Administer Grafana. (Remove plugins)",
     "tags": [
@@ -91860,6 +92475,96 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-bcftools-norm-0",
+    "type": "command",
+    "title": "bcftools-norm - Left-align and normalize indels against a reference genome",
+    "content": "bcftools norm {{[-f|--fasta-ref]}} {{path/to/reference.fa}} {{path/to/input.vcf.gz}} {{[-o|--output]}} {{path/to/output.vcf}}",
+    "group": "Common Tools",
+    "description": "bcftools-norm: Left-align and normalize indels, check reference alleles, and split or join multiallelic sites in VCF and BCF files. (Left-align and normalize indels against a reference genome)",
+    "tags": [
+      "common",
+      "bcftools-norm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-norm-1",
+    "type": "command",
+    "title": "bcftools-norm - Split multiallelic sites into multiple biallelic records",
+    "content": "bcftools norm {{[-m|--multiallelics]}} -both {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-norm: Left-align and normalize indels, check reference alleles, and split or join multiallelic sites in VCF and BCF files. (Split multiallelic sites into multiple biallelic records)",
+    "tags": [
+      "common",
+      "bcftools-norm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-norm-2",
+    "type": "command",
+    "title": "bcftools-norm - Join biallelic records at the same position into multiallelic sites, keeping SNPs and indels separate",
+    "content": "bcftools norm {{[-m|--multiallelics]}} +both {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-norm: Left-align and normalize indels, check reference alleles, and split or join multiallelic sites in VCF and BCF files. (Join biallelic records at the same position into multiallelic sites, keeping SNPs and indels separate)",
+    "tags": [
+      "common",
+      "bcftools-norm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-norm-3",
+    "type": "command",
+    "title": "bcftools-norm - Normalize indels and exclude sites whose reference allele does not match the reference genome",
+    "content": "bcftools norm {{[-f|--fasta-ref]}} {{path/to/reference.fa}} {{[-c|--check-ref]}} x {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-norm: Left-align and normalize indels, check reference alleles, and split or join multiallelic sites in VCF and BCF files. (Normalize indels and exclude sites whose reference allele does not match the reference genome)",
+    "tags": [
+      "common",
+      "bcftools-norm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-norm-4",
+    "type": "command",
+    "title": "bcftools-norm - Remove exact duplicate records",
+    "content": "bcftools norm {{[-d|--rm-dup]}} exact {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-norm: Left-align and normalize indels, check reference alleles, and split or join multiallelic sites in VCF and BCF files. (Remove exact duplicate records)",
+    "tags": [
+      "common",
+      "bcftools-norm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-norm-5",
+    "type": "command",
+    "title": "bcftools-norm - Split multiallelic sites, normalize, and write a compressed VCF file",
+    "content": "bcftools norm {{[-m|--multiallelics]}} -both {{[-f|--fasta-ref]}} {{path/to/reference.fa}} {{path/to/input.vcf.gz}} {{[-O|--output-type]}} z {{[-o|--output]}} {{path/to/output.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-norm: Left-align and normalize indels, check reference alleles, and split or join multiallelic sites in VCF and BCF files. (Split multiallelic sites, normalize, and write a compressed VCF file)",
+    "tags": [
+      "common",
+      "bcftools-norm",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-resticprofile-0",
     "type": "command",
     "title": "resticprofile - List all saved snapshots",
@@ -96894,6 +97599,126 @@
     "tags": [
       "common",
       "virsh-help",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-0",
+    "type": "command",
+    "title": "bcftools-view - Display a VCF or BCF file without its header",
+    "content": "bcftools view {{[-H|--no-header]}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Display a VCF or BCF file without its header)",
+    "tags": [
+      "common",
+      "bcftools-view",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-1",
+    "type": "command",
+    "title": "bcftools-view - Display only the header of a file",
+    "content": "bcftools view {{[-h|--header-only]}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Display only the header of a file)",
+    "tags": [
+      "common",
+      "bcftools-view",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-2",
+    "type": "command",
+    "title": "bcftools-view - Convert a VCF file to a compressed BCF file",
+    "content": "bcftools view {{path/to/input.vcf}} {{[-O|--output-type]}} b {{[-o|--output]}} {{path/to/output.bcf}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Convert a VCF file to a compressed BCF file)",
+    "tags": [
+      "common",
+      "bcftools-view",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-3",
+    "type": "command",
+    "title": "bcftools-view - Extract variants in a specific region from an indexed file",
+    "content": "bcftools view {{[-r|--regions]}} {{chr1:10000-20000}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Extract variants in a specific region from an indexed file)",
+    "tags": [
+      "common",
+      "bcftools-view",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-4",
+    "type": "command",
+    "title": "bcftools-view - Keep only specific samples",
+    "content": "bcftools view {{[-s|--samples]}} {{sample1,sample2,...}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Keep only specific samples)",
+    "tags": [
+      "common",
+      "bcftools-view",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-5",
+    "type": "command",
+    "title": "bcftools-view - Keep only sites containing SNPs",
+    "content": "bcftools view {{[-v|--types]}} snps {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Keep only sites containing SNPs)",
+    "tags": [
+      "common",
+      "bcftools-view",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-6",
+    "type": "command",
+    "title": "bcftools-view - Keep only sites matching an expression",
+    "content": "bcftools view {{[-i|--include]}} '{{QUAL>=30 && INFO/DP>10}}' {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Keep only sites matching an expression)",
+    "tags": [
+      "common",
+      "bcftools-view",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-view-7",
+    "type": "command",
+    "title": "bcftools-view - Keep only biallelic sites and write a compressed VCF file",
+    "content": "bcftools view {{[-m|--min-alleles]}} 2 {{[-M|--max-alleles]}} 2 {{path/to/input.vcf.gz}} {{[-O|--output-type]}} z {{[-o|--output]}} {{path/to/output.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-view: View, subset, filter, and convert VCF and BCF files. (Keep only biallelic sites and write a compressed VCF file)",
+    "tags": [
+      "common",
+      "bcftools-view",
       "tldr",
       "en"
     ],
@@ -107250,6 +108075,21 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-git-reflog-3",
+    "type": "command",
+    "title": "git-reflog - Mark all reflog entries for deletion via garbage collection",
+    "content": "git reflog --all --expire now",
+    "group": "Common Tools",
+    "description": "git-reflog: Show a log of changes to local references like HEAD, branches, or tags. (Mark all reflog entries for deletion via garbage collection)",
+    "tags": [
+      "common",
+      "git-reflog",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-crane-cp-0",
     "type": "command",
     "title": "crane-cp - View documentation for the original command",
@@ -112650,6 +113490,96 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-glab-snippet-0",
+    "type": "command",
+    "title": "glab-snippet - Create a new project snippet from a file",
+    "content": "glab snippet create {{path/to/file}} {{[-t|--title]}} \"{{title}}\"",
+    "group": "Common Tools",
+    "description": "glab-snippet: Create GitLab snippets. (Create a new project snippet from a file)",
+    "tags": [
+      "common",
+      "glab-snippet",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-snippet-1",
+    "type": "command",
+    "title": "glab-snippet - Create a new personal snippet",
+    "content": "glab snippet create {{[-p|--personal]}} {{path/to/file}} {{[-t|--title]}} \"{{title}}\"",
+    "group": "Common Tools",
+    "description": "glab-snippet: Create GitLab snippets. (Create a new personal snippet)",
+    "tags": [
+      "common",
+      "glab-snippet",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-snippet-2",
+    "type": "command",
+    "title": "glab-snippet - Create a snippet with a description",
+    "content": "glab snippet create {{path/to/file}} {{[-t|--title]}} \"{{title}}\" {{[-d|--description]}} \"{{description}}\"",
+    "group": "Common Tools",
+    "description": "glab-snippet: Create GitLab snippets. (Create a snippet with a description)",
+    "tags": [
+      "common",
+      "glab-snippet",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-snippet-3",
+    "type": "command",
+    "title": "glab-snippet - Create a snippet with a specific visibility level",
+    "content": "glab snippet create {{path/to/file}} {{[-t|--title]}} \"{{title}}\" {{[-v|--visibility]}} {{public|internal|private}}",
+    "group": "Common Tools",
+    "description": "glab-snippet: Create GitLab snippets. (Create a snippet with a specific visibility level)",
+    "tags": [
+      "common",
+      "glab-snippet",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-snippet-4",
+    "type": "command",
+    "title": "glab-snippet - Create a snippet from `stdin`",
+    "content": "echo \"{{code}}\" | glab snippet create {{[-t|--title]}} \"{{title}}\" {{[-f|--filename]}} \"{{filename}}\"",
+    "group": "Common Tools",
+    "description": "glab-snippet: Create GitLab snippets. (Create a snippet from `stdin`)",
+    "tags": [
+      "common",
+      "glab-snippet",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-glab-snippet-5",
+    "type": "command",
+    "title": "glab-snippet - Create a snippet for a specific repository",
+    "content": "glab snippet create {{[-R|--repo]}} {{owner}}/{{repository}} {{path/to/file}} {{[-t|--title]}} \"{{title}}\"",
+    "group": "Common Tools",
+    "description": "glab-snippet: Create GitLab snippets. (Create a snippet for a specific repository)",
+    "tags": [
+      "common",
+      "glab-snippet",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-testssl-0",
     "type": "command",
     "title": "testssl - Test a server (run every check) on port 443",
@@ -113469,6 +114399,126 @@
     "tags": [
       "common",
       "kind",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-0",
+    "type": "command",
+    "title": "aws-dms - Create a replication instance",
+    "content": "aws dms create-replication-instance --replication-instance-identifier {{instance_id}} --replication-instance-class {{instance_class}}",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (Create a replication instance)",
+    "tags": [
+      "common",
+      "aws-dms",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-1",
+    "type": "command",
+    "title": "aws-dms - List all replication instances",
+    "content": "aws dms describe-replication-instances",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (List all replication instances)",
+    "tags": [
+      "common",
+      "aws-dms",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-2",
+    "type": "command",
+    "title": "aws-dms - Create a source or target endpoint",
+    "content": "aws dms create-endpoint --endpoint-identifier {{endpoint_id}} --endpoint-type {{source|target}} --engine-name {{engine_name}}",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (Create a source or target endpoint)",
+    "tags": [
+      "common",
+      "aws-dms",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-3",
+    "type": "command",
+    "title": "aws-dms - List all endpoints",
+    "content": "aws dms describe-endpoints",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (List all endpoints)",
+    "tags": [
+      "common",
+      "aws-dms",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-4",
+    "type": "command",
+    "title": "aws-dms - Test the connection between a replication instance and an endpoint",
+    "content": "aws dms test-connection --replication-instance-arn {{instance_arn}} --endpoint-arn {{endpoint_arn}}",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (Test the connection between a replication instance and an endpoint)",
+    "tags": [
+      "common",
+      "aws-dms",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-5",
+    "type": "command",
+    "title": "aws-dms - List all replication tasks",
+    "content": "aws dms describe-replication-tasks",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (List all replication tasks)",
+    "tags": [
+      "common",
+      "aws-dms",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-6",
+    "type": "command",
+    "title": "aws-dms - Start a replication task",
+    "content": "aws dms start-replication-task --replication-task-arn {{task_arn}} --start-replication-task-type {{start-replication|resume-processing|reload-target}}",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (Start a replication task)",
+    "tags": [
+      "common",
+      "aws-dms",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-aws-dms-7",
+    "type": "command",
+    "title": "aws-dms - Stop a replication task",
+    "content": "aws dms stop-replication-task --replication-task-arn {{task_arn}}",
+    "group": "Common Tools",
+    "description": "aws-dms: Manage AWS Database Migration Service (DMS) to migrate databases to and from AWS. (Stop a replication task)",
+    "tags": [
+      "common",
+      "aws-dms",
       "tldr",
       "en"
     ],
@@ -118674,6 +119724,96 @@
     "tags": [
       "common",
       "git-authors",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-index-0",
+    "type": "command",
+    "title": "bcftools-index - Create a CSI index (`.csi`) for a compressed VCF or BCF file",
+    "content": "bcftools index {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-index: Index bgzip-compressed VCF and BCF files for fast random access. (Create a CSI index (`.csi`) for a compressed VCF or BCF file)",
+    "tags": [
+      "common",
+      "bcftools-index",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-index-1",
+    "type": "command",
+    "title": "bcftools-index - Create a TBI index (`.tbi`) for a compressed VCF file",
+    "content": "bcftools index {{[-t|--tbi]}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-index: Index bgzip-compressed VCF and BCF files for fast random access. (Create a TBI index (`.tbi`) for a compressed VCF file)",
+    "tags": [
+      "common",
+      "bcftools-index",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-index-2",
+    "type": "command",
+    "title": "bcftools-index - Overwrite an existing index",
+    "content": "bcftools index {{[-f|--force]}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-index: Index bgzip-compressed VCF and BCF files for fast random access. (Overwrite an existing index)",
+    "tags": [
+      "common",
+      "bcftools-index",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-index-3",
+    "type": "command",
+    "title": "bcftools-index - Write the index to a specific file",
+    "content": "bcftools index {{[-o|--output]}} {{path/to/index.csi}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-index: Index bgzip-compressed VCF and BCF files for fast random access. (Write the index to a specific file)",
+    "tags": [
+      "common",
+      "bcftools-index",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-index-4",
+    "type": "command",
+    "title": "bcftools-index - Print the number of records per contig using an existing index",
+    "content": "bcftools index {{[-s|--stats]}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-index: Index bgzip-compressed VCF and BCF files for fast random access. (Print the number of records per contig using an existing index)",
+    "tags": [
+      "common",
+      "bcftools-index",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-index-5",
+    "type": "command",
+    "title": "bcftools-index - Print the total number of records using an existing index",
+    "content": "bcftools index {{[-n|--nrecords]}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-index: Index bgzip-compressed VCF and BCF files for fast random access. (Print the total number of records using an existing index)",
+    "tags": [
+      "common",
+      "bcftools-index",
       "tldr",
       "en"
     ],
@@ -130847,10 +131987,10 @@
   {
     "id": "tldr-en-common-gh-auth-5",
     "type": "command",
-    "title": "gh-auth - Refresh the session to ensure authentication credentials have the correct minimum scopes (removes additional scopes requested previously)",
+    "title": "gh-auth - Refresh stored credentials while keeping previously added scopes",
     "content": "gh auth refresh",
     "group": "Common Tools",
-    "description": "gh-auth: Authenticate with a GitHub host. (Refresh the session to ensure authentication credentials have the correct minimum scopes (removes additional scopes requested previously))",
+    "description": "gh-auth: Authenticate with a GitHub host. (Refresh stored credentials while keeping previously added scopes)",
     "tags": [
       "common",
       "gh-auth",
@@ -169683,7 +170823,7 @@
     "id": "tldr-en-common-eza-4",
     "type": "command",
     "title": "eza - Display a tree of files, three levels deep",
-    "content": "eza {{[-lT|--long --tree]}} {{[-L|--level]}} {{3}}",
+    "content": "eza {{[-lT|--long --tree]}} {{[-L|--level]}} 3",
     "group": "Common Tools",
     "description": "eza: Modern, maintained replacement for `ls`, built on `exa`. (Display a tree of files, three levels deep)",
     "tags": [
@@ -176883,7 +178023,7 @@
     "id": "tldr-en-common-blender-3",
     "type": "command",
     "title": "blender - Render the second last frame in an animation as a JPEG image, saved to an existing directory (relative path)",
-    "content": "blender {{[-b|--background]}} {{path/to/file.blend}} {{[-o|--render-output]}} //{{path/to/output_directory}} {{[-f|--render-frame]}} JPEG {{[-f|--render-frame]}} -2",
+    "content": "blender {{[-b|--background]}} {{path/to/file.blend}} {{[-o|--render-output]}} //{{path/to/output_directory}} {{[-F|--render-format]}} JPEG {{[-f|--render-frame]}} -2",
     "group": "Common Tools",
     "description": "blender: Command-line interface to the Blender 3D computer graphics application. Arguments are executed in the order they are given. (Render the second last frame in an animation as a JPEG image, saved to an existing directory (relative path))",
     "tags": [
@@ -183339,6 +184479,126 @@
     "tags": [
       "common",
       "rcsdiff",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-0",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Show details of an image in a registry, including its platforms",
+    "content": "docker buildx imagetools inspect {{image:tag}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Show details of an image in a registry, including its platforms)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-1",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Show the raw JSON manifest of an image",
+    "content": "docker buildx imagetools inspect --raw {{image:tag}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Show the raw JSON manifest of an image)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-2",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Show the manifest of an image as JSON using a Go template",
+    "content": "docker buildx imagetools inspect --format \"\\{\\{json .Manifest\\}\\}\" {{image:tag}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Show the manifest of an image as JSON using a Go template)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-3",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Create a multi-platform image from existing single-platform images in a registry",
+    "content": "docker buildx imagetools create {{[-t|--tag]}} {{image:tag}} {{image:tag_amd64}} {{image:tag_arm64}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Create a multi-platform image from existing single-platform images in a registry)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-4",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Copy an image to another tag or registry without pulling it",
+    "content": "docker buildx imagetools create {{[-t|--tag]}} {{registry.example.com/image:tag}} {{image:tag}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Copy an image to another tag or registry without pulling it)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-5",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Show the resulting manifest without pushing it",
+    "content": "docker buildx imagetools create --dry-run {{[-t|--tag]}} {{image:tag}} {{source_image1:tag source_image2:tag ...}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Show the resulting manifest without pushing it)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-6",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Append new sources to an existing multi-platform image",
+    "content": "docker buildx imagetools create --append {{[-t|--tag]}} {{image:tag}} {{source_image:tag}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Append new sources to an existing multi-platform image)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-docker-buildx-imagetools-7",
+    "type": "command",
+    "title": "docker-buildx-imagetools - Create an image with only specific platforms of a multi-platform source image",
+    "content": "docker buildx imagetools create {{[-p|--platform]}} {{linux/amd64,linux/arm64,...}} {{[-t|--tag]}} {{image:tag}} {{source_image:tag}}",
+    "group": "Common Tools",
+    "description": "docker-buildx-imagetools: Work on images in a registry, such as combining single-platform images into a multi-platform one. (Create an image with only specific platforms of a multi-platform source image)",
+    "tags": [
+      "common",
+      "docker-buildx-imagetools",
       "tldr",
       "en"
     ],
@@ -206043,7 +207303,7 @@
     "id": "tldr-en-common-rsync-6",
     "type": "command",
     "title": "rsync - Transfer a directory from a remote host running `rsyncd` and delete files on the destination that do not exist on the source",
-    "content": "rsync {{[-r|--recursive]}} --delete rsync://{{host}}:{{path/to/source}} {{path/to/destination}}",
+    "content": "rsync {{[-r|--recursive]}} --delete rsync://{{host}}/{{path/to/source}} {{path/to/destination}}",
     "group": "Common Tools",
     "description": "rsync: Transfer files either to or from a remote host (but not between two remote hosts), by default using SSH. To specify a remote path, use `user@host:path/to/file_or_directory`. (Transfer a directory from a remote host running `rsyncd` and delete files on the destination that do not exist on the source)",
     "tags": [
@@ -206058,7 +207318,7 @@
     "id": "tldr-en-common-rsync-7",
     "type": "command",
     "title": "rsync - Transfer a file over SSH using a different port than the default (22) and show global progress",
-    "content": "rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info=progress2 {{host}}:{{path/to/source}} {{path/to/destination}}",
+    "content": "rsync {{[-e|--rsh]}} 'ssh -p {{port}}' --info progress2 {{host}}:{{path/to/source}} {{path/to/destination}}",
     "group": "Common Tools",
     "description": "rsync: Transfer files either to or from a remote host (but not between two remote hosts), by default using SSH. To specify a remote path, use `user@host:path/to/file_or_directory`. (Transfer a file over SSH using a different port than the default (22) and show global progress)",
     "tags": [
@@ -218850,6 +220110,36 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-terraform-force-unlock-0",
+    "type": "command",
+    "title": "terraform-force-unlock - Unlock a state using the lock ID shown in the lock error message",
+    "content": "terraform force-unlock {{lock_id}}",
+    "group": "Common Tools",
+    "description": "terraform-force-unlock: Manually remove a stuck Terraform state lock without modifying infrastructure. (Unlock a state using the lock ID shown in the lock error message)",
+    "tags": [
+      "common",
+      "terraform-force-unlock",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-force-unlock-1",
+    "type": "command",
+    "title": "terraform-force-unlock - Unlock a state without prompting for confirmation",
+    "content": "terraform force-unlock -force {{lock_id}}",
+    "group": "Common Tools",
+    "description": "terraform-force-unlock: Manually remove a stuck Terraform state lock without modifying infrastructure. (Unlock a state without prompting for confirmation)",
+    "tags": [
+      "common",
+      "terraform-force-unlock",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-enable-0",
     "type": "command",
     "title": "enable - Print the list of builtins",
@@ -219789,6 +221079,96 @@
     "tags": [
       "common",
       "mozillavpn",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-state-0",
+    "type": "command",
+    "title": "terraform-state - List all resources in the state",
+    "content": "terraform state list",
+    "group": "Common Tools",
+    "description": "terraform-state: Perform advanced state management in Terraform. (List all resources in the state)",
+    "tags": [
+      "common",
+      "terraform-state",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-state-1",
+    "type": "command",
+    "title": "terraform-state - Show the attributes of a single resource in the state",
+    "content": "terraform state show {{resource_type.resource_name}}",
+    "group": "Common Tools",
+    "description": "terraform-state: Perform advanced state management in Terraform. (Show the attributes of a single resource in the state)",
+    "tags": [
+      "common",
+      "terraform-state",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-state-2",
+    "type": "command",
+    "title": "terraform-state - Move a resource to a new address",
+    "content": "terraform state mv {{source_resource}} {{destination_resource}}",
+    "group": "Common Tools",
+    "description": "terraform-state: Perform advanced state management in Terraform. (Move a resource to a new address)",
+    "tags": [
+      "common",
+      "terraform-state",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-state-3",
+    "type": "command",
+    "title": "terraform-state - Remove a resource from the state without destroying the real infrastructure",
+    "content": "terraform state rm {{resource_type.resource_name}}",
+    "group": "Common Tools",
+    "description": "terraform-state: Perform advanced state management in Terraform. (Remove a resource from the state without destroying the real infrastructure)",
+    "tags": [
+      "common",
+      "terraform-state",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-state-4",
+    "type": "command",
+    "title": "terraform-state - Pull the current state and output it to `stdout`",
+    "content": "terraform state pull",
+    "group": "Common Tools",
+    "description": "terraform-state: Perform advanced state management in Terraform. (Pull the current state and output it to `stdout`)",
+    "tags": [
+      "common",
+      "terraform-state",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-state-5",
+    "type": "command",
+    "title": "terraform-state - Upload a local state file to the configured backend",
+    "content": "terraform state push {{path/to/terraform.tfstate}}",
+    "group": "Common Tools",
+    "description": "terraform-state: Perform advanced state management in Terraform. (Upload a local state file to the configured backend)",
+    "tags": [
+      "common",
+      "terraform-state",
       "tldr",
       "en"
     ],
@@ -248595,6 +249975,126 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-grafana-cli-plugins-0",
+    "type": "command",
+    "title": "grafana-cli-plugins - List installed plugins (excluding core plugins)",
+    "content": "grafana cli plugins ls",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (List installed plugins (excluding core plugins))",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-grafana-cli-plugins-1",
+    "type": "command",
+    "title": "grafana-cli-plugins - List all available plugins from the remote repository",
+    "content": "grafana cli plugins list-remote",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (List all available plugins from the remote repository)",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-grafana-cli-plugins-2",
+    "type": "command",
+    "title": "grafana-cli-plugins - List available versions for a specific plugin",
+    "content": "grafana cli plugins list-versions {{plugin_id}}",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (List available versions for a specific plugin)",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-grafana-cli-plugins-3",
+    "type": "command",
+    "title": "grafana-cli-plugins - Install the latest version of a plugin",
+    "content": "sudo grafana cli plugins install {{plugin_id}}",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (Install the latest version of a plugin)",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-grafana-cli-plugins-4",
+    "type": "command",
+    "title": "grafana-cli-plugins - Install a specific version of a plugin",
+    "content": "sudo grafana cli plugins install {{plugin_id}} {{version}}",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (Install a specific version of a plugin)",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-grafana-cli-plugins-5",
+    "type": "command",
+    "title": "grafana-cli-plugins - Update all installed plugins",
+    "content": "sudo grafana cli plugins update-all",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (Update all installed plugins)",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-grafana-cli-plugins-6",
+    "type": "command",
+    "title": "grafana-cli-plugins - Update a specific plugin",
+    "content": "sudo grafana cli plugins update {{plugin_id}}",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (Update a specific plugin)",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-grafana-cli-plugins-7",
+    "type": "command",
+    "title": "grafana-cli-plugins - Remove a specific plugin",
+    "content": "sudo grafana cli plugins remove {{plugin_id}}",
+    "group": "Common Tools",
+    "description": "grafana-cli-plugins: Manage plugins for Grafana. (Remove a specific plugin)",
+    "tags": [
+      "common",
+      "grafana-cli-plugins",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-nokogiri-0",
     "type": "command",
     "title": "nokogiri - Parse the contents of a URL or file",
@@ -268569,6 +270069,111 @@
     "tags": [
       "common",
       "amass",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-stats-0",
+    "type": "command",
+    "title": "bcftools-stats - Generate statistics for a file and save them",
+    "content": "bcftools stats {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}",
+    "group": "Common Tools",
+    "description": "bcftools-stats: Generate statistics from VCF and BCF files, which can be plotted with `plot-vcfstats`. (Generate statistics for a file and save them)",
+    "tags": [
+      "common",
+      "bcftools-stats",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-stats-1",
+    "type": "command",
+    "title": "bcftools-stats - Display the summary numbers (samples, records, SNPs, indels, etc.)",
+    "content": "bcftools stats {{path/to/input.vcf.gz}} | grep '^SN'",
+    "group": "Common Tools",
+    "description": "bcftools-stats: Generate statistics from VCF and BCF files, which can be plotted with `plot-vcfstats`. (Display the summary numbers (samples, records, SNPs, indels, etc.))",
+    "tags": [
+      "common",
+      "bcftools-stats",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-stats-2",
+    "type": "command",
+    "title": "bcftools-stats - Include per-sample statistics for all samples",
+    "content": "bcftools stats {{[-s|--samples]}} - {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}",
+    "group": "Common Tools",
+    "description": "bcftools-stats: Generate statistics from VCF and BCF files, which can be plotted with `plot-vcfstats`. (Include per-sample statistics for all samples)",
+    "tags": [
+      "common",
+      "bcftools-stats",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-stats-3",
+    "type": "command",
+    "title": "bcftools-stats - Compare two indexed files, reporting statistics for shared and unique sites",
+    "content": "bcftools stats {{path/to/a.vcf.gz}} {{path/to/b.vcf.gz}} > {{path/to/stats.txt}}",
+    "group": "Common Tools",
+    "description": "bcftools-stats: Generate statistics from VCF and BCF files, which can be plotted with `plot-vcfstats`. (Compare two indexed files, reporting statistics for shared and unique sites)",
+    "tags": [
+      "common",
+      "bcftools-stats",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-stats-4",
+    "type": "command",
+    "title": "bcftools-stats - Generate statistics only for sites whose `FILTER` column is `PASS`",
+    "content": "bcftools stats {{[-f|--apply-filters]}} PASS {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}",
+    "group": "Common Tools",
+    "description": "bcftools-stats: Generate statistics from VCF and BCF files, which can be plotted with `plot-vcfstats`. (Generate statistics only for sites whose `FILTER` column is `PASS`)",
+    "tags": [
+      "common",
+      "bcftools-stats",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-stats-5",
+    "type": "command",
+    "title": "bcftools-stats - Generate statistics with a reference genome to report indel context",
+    "content": "bcftools stats {{[-F|--fasta-ref]}} {{path/to/reference.fa}} {{path/to/input.vcf.gz}} > {{path/to/stats.txt}}",
+    "group": "Common Tools",
+    "description": "bcftools-stats: Generate statistics from VCF and BCF files, which can be plotted with `plot-vcfstats`. (Generate statistics with a reference genome to report indel context)",
+    "tags": [
+      "common",
+      "bcftools-stats",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-stats-6",
+    "type": "command",
+    "title": "bcftools-stats - Plot the statistics into a directory of charts",
+    "content": "plot-vcfstats {{[-p|--prefix]}} {{path/to/output_directory}} {{path/to/stats.txt}}",
+    "group": "Common Tools",
+    "description": "bcftools-stats: Generate statistics from VCF and BCF files, which can be plotted with `plot-vcfstats`. (Plot the statistics into a directory of charts)",
+    "tags": [
+      "common",
+      "bcftools-stats",
       "tldr",
       "en"
     ],
@@ -297405,6 +299010,96 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-terraform-test-0",
+    "type": "command",
+    "title": "terraform-test - Run all tests in the current configuration",
+    "content": "terraform test",
+    "group": "Common Tools",
+    "description": "terraform-test: Execute integration and unit tests for Terraform configurations. Note: Tests can create real infrastructure and incur costs. (Run all tests in the current configuration)",
+    "tags": [
+      "common",
+      "terraform-test",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-test-1",
+    "type": "command",
+    "title": "terraform-test - Run tests from a specific directory",
+    "content": "terraform test -test-directory {{path/to/directory}}",
+    "group": "Common Tools",
+    "description": "terraform-test: Execute integration and unit tests for Terraform configurations. Note: Tests can create real infrastructure and incur costs. (Run tests from a specific directory)",
+    "tags": [
+      "common",
+      "terraform-test",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-test-2",
+    "type": "command",
+    "title": "terraform-test - Run only tests in a specific test file",
+    "content": "terraform test -filter {{path/to/test_file.tftest.hcl}}",
+    "group": "Common Tools",
+    "description": "terraform-test: Execute integration and unit tests for Terraform configurations. Note: Tests can create real infrastructure and incur costs. (Run only tests in a specific test file)",
+    "tags": [
+      "common",
+      "terraform-test",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-test-3",
+    "type": "command",
+    "title": "terraform-test - Output test results in JSON format",
+    "content": "terraform test -json",
+    "group": "Common Tools",
+    "description": "terraform-test: Execute integration and unit tests for Terraform configurations. Note: Tests can create real infrastructure and incur costs. (Output test results in JSON format)",
+    "tags": [
+      "common",
+      "terraform-test",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-test-4",
+    "type": "command",
+    "title": "terraform-test - Generate a test report in JUnit XML format",
+    "content": "terraform test -junit-xml {{path/to/results.xml}}",
+    "group": "Common Tools",
+    "description": "terraform-test: Execute integration and unit tests for Terraform configurations. Note: Tests can create real infrastructure and incur costs. (Generate a test report in JUnit XML format)",
+    "tags": [
+      "common",
+      "terraform-test",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-terraform-test-5",
+    "type": "command",
+    "title": "terraform-test - Display the plan or state for each test run",
+    "content": "terraform test -verbose",
+    "group": "Common Tools",
+    "description": "terraform-test: Execute integration and unit tests for Terraform configurations. Note: Tests can create real infrastructure and incur costs. (Display the plan or state for each test run)",
+    "tags": [
+      "common",
+      "terraform-test",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-gh-project-0",
     "type": "command",
     "title": "gh-project - List projects owned by the currently authenticated user",
@@ -313035,6 +314730,96 @@
     "source": "official"
   },
   {
+    "id": "tldr-en-common-bcftools-query-0",
+    "type": "command",
+    "title": "bcftools-query - Print the chromosome, position, reference allele, and alternate alleles of each site",
+    "content": "bcftools query {{[-f|--format]}} '%CHROM\\t%POS\\t%REF\\t%ALT\\n' {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-query: Extract fields from VCF and BCF files in a user-defined format. (Print the chromosome, position, reference allele, and alternate alleles of each site)",
+    "tags": [
+      "common",
+      "bcftools-query",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-query-1",
+    "type": "command",
+    "title": "bcftools-query - Print the genotype of every sample at each site",
+    "content": "bcftools query {{[-f|--format]}} '%CHROM\\t%POS[\\t%GT]\\n' {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-query: Extract fields from VCF and BCF files in a user-defined format. (Print the genotype of every sample at each site)",
+    "tags": [
+      "common",
+      "bcftools-query",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-query-2",
+    "type": "command",
+    "title": "bcftools-query - Print a header line naming the output columns",
+    "content": "bcftools query {{[-H|--print-header]}} {{[-f|--format]}} '%CHROM\\t%POS[\\t%GT]\\n' {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-query: Extract fields from VCF and BCF files in a user-defined format. (Print a header line naming the output columns)",
+    "tags": [
+      "common",
+      "bcftools-query",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-query-3",
+    "type": "command",
+    "title": "bcftools-query - List the sample names in a file",
+    "content": "bcftools query {{[-l|--list-samples]}} {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-query: Extract fields from VCF and BCF files in a user-defined format. (List the sample names in a file)",
+    "tags": [
+      "common",
+      "bcftools-query",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-query-4",
+    "type": "command",
+    "title": "bcftools-query - Print fields only for sites matching an expression",
+    "content": "bcftools query {{[-i|--include]}} '{{INFO/DP>20}}' {{[-f|--format]}} '%CHROM\\t%POS\\t%INFO/DP\\n' {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-query: Extract fields from VCF and BCF files in a user-defined format. (Print fields only for sites matching an expression)",
+    "tags": [
+      "common",
+      "bcftools-query",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-common-bcftools-query-5",
+    "type": "command",
+    "title": "bcftools-query - Print fields for specific samples in a specific region of an indexed file",
+    "content": "bcftools query {{[-r|--regions]}} {{chr1:10000-20000}} {{[-s|--samples]}} {{sample1,sample2,...}} {{[-f|--format]}} '%POS[\\t%GT]\\n' {{path/to/input.vcf.gz}}",
+    "group": "Common Tools",
+    "description": "bcftools-query: Extract fields from VCF and BCF files in a user-defined format. (Print fields for specific samples in a specific region of an indexed file)",
+    "tags": [
+      "common",
+      "bcftools-query",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
     "id": "tldr-en-common-pnmmargin-0",
     "type": "command",
     "title": "pnmmargin - Add a border of the specified size to a PNM image",
@@ -326853,7 +328638,7 @@
     "id": "tldr-en-common-lwp-request-2",
     "type": "command",
     "title": "lwp-request - Make a request with a custom user agent",
-    "content": "lwp-request -H 'User-Agent: {{user_agent}} -m {{METHOD}} {{http://example.com/some/path}}",
+    "content": "lwp-request -H 'User-Agent: {{user_agent}}' -m {{METHOD}} {{http://example.com/some/path}}",
     "group": "Common Tools",
     "description": "lwp-request: Simple HTTP client. Built with libwww-perl. (Make a request with a custom user agent)",
     "tags": [
@@ -327272,10 +329057,10 @@
   {
     "id": "tldr-en-common-git-show-2",
     "type": "command",
-    "title": "git-show - Show only the list of added, renamed, or deleted files",
+    "title": "git-show - Show a summary of changes in a specific commit",
     "content": "git show --summary {{commit}}",
     "group": "Common Tools",
-    "description": "git-show: Show various types of Git objects (commits, tags, etc.). (Show only the list of added, renamed, or deleted files)",
+    "description": "git-show: Show various types of Git objects (commits, tags, etc.). (Show a summary of changes in a specific commit)",
     "tags": [
       "common",
       "git-show",

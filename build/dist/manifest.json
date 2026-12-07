@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796019177708,
+  "updated_at": 1796624126657,
   "version": "2.1.0",
   "packages": [
     {
@@ -40,9 +40,9 @@
       "language": "zh",
       "platform": "common",
       "name": "通用工具 (Common) (ZH)",
-      "description": "Contains 3924 zh commands for common.",
-      "count": 3924,
-      "size_kb": 1919,
+      "description": "Contains 3950 zh commands for common.",
+      "count": 3950,
+      "size_kb": 1932,
       "url": "packs/commands/zh/common.json",
       "category": "command"
     },
@@ -64,7 +64,7 @@
       "name": "macOS (ZH)",
       "description": "Contains 462 zh commands for osx.",
       "count": 462,
-      "size_kb": 194,
+      "size_kb": 195,
       "url": "packs/commands/zh/osx.json",
       "category": "command"
     },
@@ -84,9 +84,9 @@
       "language": "zh",
       "platform": "linux",
       "name": "Linux 运维 (ZH)",
-      "description": "Contains 787 zh commands for linux.",
-      "count": 787,
-      "size_kb": 354,
+      "description": "Contains 789 zh commands for linux.",
+      "count": 789,
+      "size_kb": 355,
       "url": "packs/commands/zh/linux.json",
       "category": "command"
     },
@@ -150,9 +150,9 @@
       "language": "en",
       "platform": "common",
       "name": "Common Tools (EN)",
-      "description": "Contains 21966 en commands for common.",
-      "count": 21966,
-      "size_kb": 10640,
+      "description": "Contains 22085 en commands for common.",
+      "count": 22085,
+      "size_kb": 10702,
       "url": "packs/commands/en/common.json",
       "category": "command"
     },
@@ -172,9 +172,9 @@
       "language": "en",
       "platform": "osx",
       "name": "macOS (EN)",
-      "description": "Contains 1012 en commands for osx.",
-      "count": 1012,
-      "size_kb": 450,
+      "description": "Contains 1015 en commands for osx.",
+      "count": 1015,
+      "size_kb": 452,
       "url": "packs/commands/en/osx.json",
       "category": "command"
     },
@@ -194,9 +194,9 @@
       "language": "en",
       "platform": "linux",
       "name": "Linux Ops (EN)",
-      "description": "Contains 8909 en commands for linux.",
-      "count": 8909,
-      "size_kb": 4219,
+      "description": "Contains 8959 en commands for linux.",
+      "count": 8959,
+      "size_kb": 4244,
       "url": "packs/commands/en/linux.json",
       "category": "command"
     },
