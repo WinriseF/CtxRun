@@ -15,90 +15,15 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-netbsd-chpass-0",
+    "id": "tldr-en-netbsd-chsh-0",
     "type": "command",
-    "title": "chpass - Set a specific login shell for the current user interactively",
-    "content": "chpass",
+    "title": "chsh - View documentation for the original command",
+    "content": "tldr chpass",
     "group": "Netbsd",
-    "description": "chpass: Add or change user database information, including login shell and password. (Set a specific login shell for the current user interactively)",
+    "description": "chsh: This command is an alias of `chpass`. (View documentation for the original command)",
     "tags": [
       "netbsd",
-      "chpass",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-chpass-1",
-    "type": "command",
-    "title": "chpass - Set a specific login [s]hell for the current user",
-    "content": "chpass -s {{path/to/shell}}",
-    "group": "Netbsd",
-    "description": "chpass: Add or change user database information, including login shell and password. (Set a specific login [s]hell for the current user)",
-    "tags": [
-      "netbsd",
-      "chpass",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-chpass-2",
-    "type": "command",
-    "title": "chpass - Set a login [s]hell for a specific user",
-    "content": "chpass -s {{path/to/shell}} {{username}}",
-    "group": "Netbsd",
-    "description": "chpass: Add or change user database information, including login shell and password. (Set a login [s]hell for a specific user)",
-    "tags": [
-      "netbsd",
-      "chpass",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-chpass-3",
-    "type": "command",
-    "title": "chpass - Specify a user database entry in the `passwd` file format",
-    "content": "su -c 'chpass -a {{username:encrypted_password:user_id:group_id:...}} -s {{path/to/shell}}' {{username}}",
-    "group": "Netbsd",
-    "description": "chpass: Add or change user database information, including login shell and password. (Specify a user database entry in the `passwd` file format)",
-    "tags": [
-      "netbsd",
-      "chpass",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-chpass-4",
-    "type": "command",
-    "title": "chpass - Only update the [l]ocal password file",
-    "content": "su -c 'chpass -l -s {{path/to/shell}}' {{username}}",
-    "group": "Netbsd",
-    "description": "chpass: Add or change user database information, including login shell and password. (Only update the [l]ocal password file)",
-    "tags": [
-      "netbsd",
-      "chpass",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-chpass-5",
-    "type": "command",
-    "title": "chpass - Forcedly change the database [y]P password database entry",
-    "content": "su -c 'chpass -y -s {{path/to/shell}}' {{username}}",
-    "group": "Netbsd",
-    "description": "chpass: Add or change user database information, including login shell and password. (Forcedly change the database [y]P password database entry)",
-    "tags": [
-      "netbsd",
-      "chpass",
+      "chsh",
       "tldr",
       "en"
     ],
@@ -174,96 +99,6 @@
     "tags": [
       "netbsd",
       "sockstat",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-pkgin-0",
-    "type": "command",
-    "title": "pkgin - Install a package",
-    "content": "pkgin install {{package}}",
-    "group": "Netbsd",
-    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Install a package)",
-    "tags": [
-      "netbsd",
-      "pkgin",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-pkgin-1",
-    "type": "command",
-    "title": "pkgin - Remove a package and its dependencies",
-    "content": "pkgin remove {{package}}",
-    "group": "Netbsd",
-    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Remove a package and its dependencies)",
-    "tags": [
-      "netbsd",
-      "pkgin",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-pkgin-2",
-    "type": "command",
-    "title": "pkgin - Upgrade all packages",
-    "content": "pkgin full-upgrade",
-    "group": "Netbsd",
-    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Upgrade all packages)",
-    "tags": [
-      "netbsd",
-      "pkgin",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-pkgin-3",
-    "type": "command",
-    "title": "pkgin - Search for a package",
-    "content": "pkgin search {{keyword}}",
-    "group": "Netbsd",
-    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Search for a package)",
-    "tags": [
-      "netbsd",
-      "pkgin",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-pkgin-4",
-    "type": "command",
-    "title": "pkgin - List installed packages",
-    "content": "pkgin list",
-    "group": "Netbsd",
-    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (List installed packages)",
-    "tags": [
-      "netbsd",
-      "pkgin",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-pkgin-5",
-    "type": "command",
-    "title": "pkgin - Remove unneeded dependencies",
-    "content": "pkgin autoremove",
-    "group": "Netbsd",
-    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Remove unneeded dependencies)",
-    "tags": [
-      "netbsd",
-      "pkgin",
       "tldr",
       "en"
     ],
@@ -375,15 +210,285 @@
     "source": "official"
   },
   {
-    "id": "tldr-en-netbsd-chsh-0",
+    "id": "tldr-en-netbsd-df-0",
     "type": "command",
-    "title": "chsh - View documentation for the original command",
-    "content": "tldr chpass",
+    "title": "df - Display all filesystems and their disk usage (using 512-byte units)",
+    "content": "df",
     "group": "Netbsd",
-    "description": "chsh: This command is an alias of `chpass`. (View documentation for the original command)",
+    "description": "df: Display an overview of the filesystem disk space usage. (Display all filesystems and their disk usage (using 512-byte units))",
     "tags": [
       "netbsd",
-      "chsh",
+      "df",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-df-1",
+    "type": "command",
+    "title": "df - Use [h]uman-readable units (based on powers of 1024)",
+    "content": "df -h",
+    "group": "Netbsd",
+    "description": "df: Display an overview of the filesystem disk space usage. (Use [h]uman-readable units (based on powers of 1024))",
+    "tags": [
+      "netbsd",
+      "df",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-df-2",
+    "type": "command",
+    "title": "df - Display all the fields of the structure(s) returned by `statvfs`",
+    "content": "df -G",
+    "group": "Netbsd",
+    "description": "df: Display an overview of the filesystem disk space usage. (Display all the fields of the structure(s) returned by `statvfs`)",
+    "tags": [
+      "netbsd",
+      "df",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-df-3",
+    "type": "command",
+    "title": "df - Display the filesystem containing the specified file or directory",
+    "content": "df {{path/to/file_or_directory}}",
+    "group": "Netbsd",
+    "description": "df: Display an overview of the filesystem disk space usage. (Display the filesystem containing the specified file or directory)",
+    "tags": [
+      "netbsd",
+      "df",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-df-4",
+    "type": "command",
+    "title": "df - Include statistics on the number of free and used [i]nodes",
+    "content": "df -i",
+    "group": "Netbsd",
+    "description": "df: Display an overview of the filesystem disk space usage. (Include statistics on the number of free and used [i]nodes)",
+    "tags": [
+      "netbsd",
+      "df",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-df-5",
+    "type": "command",
+    "title": "df - Use [k]ibibyte (1024 byte) units when showing size figures",
+    "content": "df -k",
+    "group": "Netbsd",
+    "description": "df: Display an overview of the filesystem disk space usage. (Use [k]ibibyte (1024 byte) units when showing size figures)",
+    "tags": [
+      "netbsd",
+      "df",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-df-6",
+    "type": "command",
+    "title": "df - Display information in a [P]ortable way",
+    "content": "df -P",
+    "group": "Netbsd",
+    "description": "df: Display an overview of the filesystem disk space usage. (Display information in a [P]ortable way)",
+    "tags": [
+      "netbsd",
+      "df",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-pkgin-0",
+    "type": "command",
+    "title": "pkgin - Install a package",
+    "content": "pkgin install {{package}}",
+    "group": "Netbsd",
+    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Install a package)",
+    "tags": [
+      "netbsd",
+      "pkgin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-pkgin-1",
+    "type": "command",
+    "title": "pkgin - Remove a package and its dependencies",
+    "content": "pkgin remove {{package}}",
+    "group": "Netbsd",
+    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Remove a package and its dependencies)",
+    "tags": [
+      "netbsd",
+      "pkgin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-pkgin-2",
+    "type": "command",
+    "title": "pkgin - Upgrade all packages",
+    "content": "pkgin full-upgrade",
+    "group": "Netbsd",
+    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Upgrade all packages)",
+    "tags": [
+      "netbsd",
+      "pkgin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-pkgin-3",
+    "type": "command",
+    "title": "pkgin - Search for a package",
+    "content": "pkgin search {{keyword}}",
+    "group": "Netbsd",
+    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Search for a package)",
+    "tags": [
+      "netbsd",
+      "pkgin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-pkgin-4",
+    "type": "command",
+    "title": "pkgin - List installed packages",
+    "content": "pkgin list",
+    "group": "Netbsd",
+    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (List installed packages)",
+    "tags": [
+      "netbsd",
+      "pkgin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-pkgin-5",
+    "type": "command",
+    "title": "pkgin - Remove unneeded dependencies",
+    "content": "pkgin autoremove",
+    "group": "Netbsd",
+    "description": "pkgin: Manage `pkgsrc` binary packages on NetBSD. (Remove unneeded dependencies)",
+    "tags": [
+      "netbsd",
+      "pkgin",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-chpass-0",
+    "type": "command",
+    "title": "chpass - Set a specific login shell for the current user interactively",
+    "content": "chpass",
+    "group": "Netbsd",
+    "description": "chpass: Add or change user database information, including login shell and password. (Set a specific login shell for the current user interactively)",
+    "tags": [
+      "netbsd",
+      "chpass",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-chpass-1",
+    "type": "command",
+    "title": "chpass - Set a specific login [s]hell for the current user",
+    "content": "chpass -s {{path/to/shell}}",
+    "group": "Netbsd",
+    "description": "chpass: Add or change user database information, including login shell and password. (Set a specific login [s]hell for the current user)",
+    "tags": [
+      "netbsd",
+      "chpass",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-chpass-2",
+    "type": "command",
+    "title": "chpass - Set a login [s]hell for a specific user",
+    "content": "chpass -s {{path/to/shell}} {{username}}",
+    "group": "Netbsd",
+    "description": "chpass: Add or change user database information, including login shell and password. (Set a login [s]hell for a specific user)",
+    "tags": [
+      "netbsd",
+      "chpass",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-chpass-3",
+    "type": "command",
+    "title": "chpass - Specify a user database entry in the `passwd` file format",
+    "content": "su -c 'chpass -a {{username:encrypted_password:user_id:group_id:...}} -s {{path/to/shell}}' {{username}}",
+    "group": "Netbsd",
+    "description": "chpass: Add or change user database information, including login shell and password. (Specify a user database entry in the `passwd` file format)",
+    "tags": [
+      "netbsd",
+      "chpass",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-chpass-4",
+    "type": "command",
+    "title": "chpass - Only update the [l]ocal password file",
+    "content": "su -c 'chpass -l -s {{path/to/shell}}' {{username}}",
+    "group": "Netbsd",
+    "description": "chpass: Add or change user database information, including login shell and password. (Only update the [l]ocal password file)",
+    "tags": [
+      "netbsd",
+      "chpass",
+      "tldr",
+      "en"
+    ],
+    "source": "official"
+  },
+  {
+    "id": "tldr-en-netbsd-chpass-5",
+    "type": "command",
+    "title": "chpass - Forcedly change the database [y]P password database entry",
+    "content": "su -c 'chpass -y -s {{path/to/shell}}' {{username}}",
+    "group": "Netbsd",
+    "description": "chpass: Add or change user database information, including login shell and password. (Forcedly change the database [y]P password database entry)",
+    "tags": [
+      "netbsd",
+      "chpass",
       "tldr",
       "en"
     ],
@@ -504,111 +609,6 @@
     "tags": [
       "netbsd",
       "cal",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-df-0",
-    "type": "command",
-    "title": "df - Display all filesystems and their disk usage (using 512-byte units)",
-    "content": "df",
-    "group": "Netbsd",
-    "description": "df: Display an overview of the filesystem disk space usage. (Display all filesystems and their disk usage (using 512-byte units))",
-    "tags": [
-      "netbsd",
-      "df",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-df-1",
-    "type": "command",
-    "title": "df - Use [h]uman-readable units (based on powers of 1024)",
-    "content": "df -h",
-    "group": "Netbsd",
-    "description": "df: Display an overview of the filesystem disk space usage. (Use [h]uman-readable units (based on powers of 1024))",
-    "tags": [
-      "netbsd",
-      "df",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-df-2",
-    "type": "command",
-    "title": "df - Display all the fields of the structure(s) returned by `statvfs`",
-    "content": "df -G",
-    "group": "Netbsd",
-    "description": "df: Display an overview of the filesystem disk space usage. (Display all the fields of the structure(s) returned by `statvfs`)",
-    "tags": [
-      "netbsd",
-      "df",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-df-3",
-    "type": "command",
-    "title": "df - Display the filesystem containing the specified file or directory",
-    "content": "df {{path/to/file_or_directory}}",
-    "group": "Netbsd",
-    "description": "df: Display an overview of the filesystem disk space usage. (Display the filesystem containing the specified file or directory)",
-    "tags": [
-      "netbsd",
-      "df",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-df-4",
-    "type": "command",
-    "title": "df - Include statistics on the number of free and used [i]nodes",
-    "content": "df -i",
-    "group": "Netbsd",
-    "description": "df: Display an overview of the filesystem disk space usage. (Include statistics on the number of free and used [i]nodes)",
-    "tags": [
-      "netbsd",
-      "df",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-df-5",
-    "type": "command",
-    "title": "df - Use [k]ibibyte (1024 byte) units when showing size figures",
-    "content": "df -k",
-    "group": "Netbsd",
-    "description": "df: Display an overview of the filesystem disk space usage. (Use [k]ibibyte (1024 byte) units when showing size figures)",
-    "tags": [
-      "netbsd",
-      "df",
-      "tldr",
-      "en"
-    ],
-    "source": "official"
-  },
-  {
-    "id": "tldr-en-netbsd-df-6",
-    "type": "command",
-    "title": "df - Display information in a [P]ortable way",
-    "content": "df -P",
-    "group": "Netbsd",
-    "description": "df: Display an overview of the filesystem disk space usage. (Display information in a [P]ortable way)",
-    "tags": [
-      "netbsd",
-      "df",
       "tldr",
       "en"
     ],
